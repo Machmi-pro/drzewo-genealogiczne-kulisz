@@ -179,6 +179,9 @@ footer{border-top:1px solid var(--rule);padding-top:1.25rem;display:flex;flex-wr
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
+/* mały plik portretu: mniejsza ramka, żeby zdjęcie nie było rozmyte */
+.person figure button.zoom:has(.portrait.maly){display:block;width:10rem;max-width:100%;margin-inline:auto}
+
 /* strona bez portretu: sam podpis osoby, bez ramki na zdjęcie */
 .person figure.noportrait figcaption{margin-top:0}
 

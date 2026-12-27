@@ -205,7 +205,7 @@ def person(o, fem):
     pt = o.get("portret")
     if pt:
         cap = pt.get("podpis", nm)
-        inner = (f'<div class="portrait"><img src="{e(pt["plik"])}" alt="{e(cap)}"></div>')
+        inner = (f'<div class="portrait{" maly" if pt.get("maly") else ""}"><img src="{e(pt["plik"])}" alt="{e(cap)}"></div>')
         data = f'data-cap="{e(cap)}" data-src="{e(pt.get("zrodlo", ""))}"'
     else:
         # strony bez portretu: bez ramki na zdjęcie profilowe

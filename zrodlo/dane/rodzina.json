@@ -2,8 +2,14 @@
   "rodzina": "Drzewo genealogiczne Kulisz",
   "podtytul": "Historia rodziny • Zenon i Irma",
   "strona_glowna": "zenon-i-irma",
-  "kolejnosc": ["on", "ona"],
-  "linie": {"his": "linia Zenona", "her": "linia Irmy"},
+  "kolejnosc": [
+    "on",
+    "ona"
+  ],
+  "linie": {
+    "his": "linia Zenona",
+    "her": "linia Irmy"
+  },
   "pokolenia": {
     "1": "Pokolenie 1",
     "1.5": "Rodzeństwo Zenona i Irmy",
@@ -17,8 +23,37 @@
     {
       "id": "zenon-i-irma",
       "pokolenie": 1,
-      "on": {"imie": "Zenon", "nazwisko": "Kulisz", "ur": "1922", "zm": "1973", "ojciec": "Mieczysław Kulisz", "matka": "Władysława z d. Frezewitte", "rodzice": "mieczyslaw-i-wladyslawa"},
-      "ona": {"imie": "Irma", "nazwisko": "Kulisz", "ur": "1923", "zm": "2004"},
+      "on": {
+        "imie": "Zenon",
+        "nazwisko": "Kulisz",
+        "ur": "1922",
+        "zm": "1973",
+        "ojciec": "Mieczysław Kulisz",
+        "matka": "Władysława z d. Frezewitte",
+        "rodzice": "mieczyslaw-i-wladyslawa"
+      },
+      "ona": {
+        "imie": "Irma",
+        "nazwisko": "Schliefke",
+        "ur": "1923",
+        "zm": "2004",
+        "zm_data": "25 stycznia 2004",
+        "zm_miejsce": "Łódź",
+        "ojciec": "Reinhold Schliefke",
+        "matka": "Olga z d. Dawid",
+        "rodzice": "reinhold-i-olga",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Kulisz"
+          ],
+          [
+            "Ślub",
+            "przed 1948 (MyHeritage)"
+          ]
+        ],
+        "uwaga": "Rok urodzenia według nagrobka. W MyHeritage: 15 lutego 1924, Nowa Wola (Łask). Data i miejsce śmierci według MyHeritage."
+      },
       "lista_dzieci": [
         {
           "imie": "Waldemar",
@@ -76,8 +111,48 @@
             {
               "tytul": "Nagrobek Zenona i Irmy",
               "elementy": [
-                {"zdjecie": {"plik": "zdjecia/nagrobek-zenon-i-irma.jpg", "podpis": "Nagrobek Zenona i Irmy Kulisz", "szeroko": true}},
-                {"transkrypcja": {"naglowek": "Napis na nagrobku", "linie": ["Ś.P.", "Zenon Kulisz", "1922–1973", "Irma Kulisz", "1923–2004", "Pokój ich duszom"]}}
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/nagrobek-zenon-i-irma.jpg",
+                    "podpis": "Nagrobek Zenona i Irmy Kulisz",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Napis na nagrobku",
+                    "linie": [
+                      "Ś.P.",
+                      "Zenon Kulisz",
+                      "1922–1973",
+                      "Irma Kulisz",
+                      "1923–2004",
+                      "Pokój ich duszom"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Rok urodzenia Irmy",
+          "historie": [
+            {
+              "tytul": "1923 czy 1924?",
+              "elementy": [
+                {
+                  "akapit": "Źródła podają różne daty. Na nagrobku Irmy jest rok 1923, a w drzewie w MyHeritage 15 lutego 1924 roku, z miejscem urodzenia Nowa Wola (Łask)."
+                },
+                {
+                  "akapit": "Jej rodzice, Reinhold Schliefke i Olga Dawid, wzięli ślub 17 października 1924 roku, czyli po obu tych datach. Rozstrzygnąć może akt urodzenia Irmy, którego na razie nie ma."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "MyHeritage, drzewo prowadzone przez użytkownika serwisu"
+                  }
+                }
               ]
             }
           ]
@@ -257,6 +332,174 @@
                   "przypis": {
                     "etykieta": "Źródło:",
                     "tekst": "BillionGraves, wyniki wyszukiwania: Mieczysław Kulisz, Władysława Kulisz (Frezewitte)"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reinhold-i-olga",
+      "pokolenie": 2,
+      "linia": "her",
+      "on": {
+        "imie": "Reinhold",
+        "nazwisko": "Schliefke",
+        "ur": "1902",
+        "ur_data": "26 listopada 1902",
+        "ur_miejsce": "Pożdżenice",
+        "zm": "1983",
+        "zm_data": "22 grudnia 1983",
+        "zm_miejsce": "Schköna, Saksonia-Anhalt",
+        "ojciec": "Martin Schliefke",
+        "matka": "Karoline z d. Schulz",
+        "fakty": [
+          [
+            "Wiek",
+            "81 lat"
+          ],
+          [
+            "Ślub",
+            "17 października 1924, Pożdżenice"
+          ],
+          [
+            "Mieszkał",
+            "Zelów (1924)"
+          ],
+          [
+            "Wyznanie",
+            "ewangelickie"
+          ],
+          [
+            "W akcie ślubu",
+            "Rajnhold Gustaw"
+          ]
+        ],
+        "uwaga": "Daty urodzenia i śmierci według MyHeritage.",
+        "portret": {
+          "plik": "zdjecia/reinhold-schliefke.jpg",
+          "podpis": "Reinhold Gustav Schliefke",
+          "maly": true
+        }
+      },
+      "ona": {
+        "imie": "Olga",
+        "nazwisko": "Dawid",
+        "ur": "1903",
+        "ur_data": "16 kwietnia 1903",
+        "ur_miejsce": "Pożdżenice",
+        "zm": "1984",
+        "zm_data": "3 stycznia 1984",
+        "zm_miejsce": "Oranienbaum, Saksonia-Anhalt",
+        "ojciec": "Jan Dawid",
+        "matka": "Emilia z d. Eichelt",
+        "fakty": [
+          [
+            "Wiek",
+            "80 lat"
+          ],
+          [
+            "Ślub",
+            "17 października 1924, Pożdżenice"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Schliefke"
+          ],
+          [
+            "Mieszkała",
+            "Pożdżenice (1924)"
+          ],
+          [
+            "Wyznanie",
+            "ewangelickie"
+          ]
+        ],
+        "uwaga": "Daty urodzenia i śmierci według MyHeritage, które przy urodzeniu wskazuje akt nr 20/1903 z Pożdżenic.",
+        "portret": {
+          "plik": "zdjecia/olga-schliefke.jpg",
+          "podpis": "Olga Schliefke z d. Dawid",
+          "maly": true
+        }
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Irma",
+          "strona": "zenon-i-irma",
+          "opis": "ur. 1923 (nagrobek) lub 15 lutego 1924 (MyHeritage), zm. 25 stycznia 2004; po mężu Kulisz"
+        },
+        {
+          "imie": "Gustav",
+          "opis": "1931–2015 (MyHeritage)"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Ślub",
+          "lata": "17 października 1924",
+          "historie": [
+            {
+              "tytul": "Akt ślubu Reinholda i Olgi",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/reinhold-i-olga-akt-slubu-1924.jpg",
+                    "podpis": "Akt ślubu Reinholda i Olgi, w języku polskim",
+                    "zrodlo": "Parafia ewangelicka Pożdżenice, akt nr 13/1924",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Akt spisano w Pożdżenicach 17 października 1924 roku o drugiej po południu. Tego dnia zawarto małżeństwo religijne."
+                },
+                {
+                  "akapit": "Rajnhold Gustaw Schliefke, kawaler, ewangelik, lat 22, urodził się w Pożdżenicach i mieszkał w Zelowie. Był synem Marcina i jego zmarłej żony Karoliny z Schulzów."
+                },
+                {
+                  "akapit": "Olga Dawid, panna, ewangeliczka, lat 22, urodziła się i mieszkała w Pożdżenicach. Była córką zmarłego Jana Dawida i żyjącej Emilii z Eicheltów."
+                },
+                {
+                  "akapit": "Świadkami byli Marcin Schliefke, wyrobnik z Zelowa, lat 52, i Wilhelm Fliegner, rolnik z Pożdżenic, lat 78. Pierwszą zapowiedź ogłoszono w Domu Modlitwy 31 sierpnia, a następne w dwie kolejne niedziele. Nowożeńcy nie zawarli umowy przedślubnej. Obecni byli niepiśmienni, więc akt podpisał tylko pastor."
+                },
+                {
+                  "akapit": "Według dat z MyHeritage oboje mieli w dniu ślubu 21 lat, a nie 22, jak zapisano w akcie."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Rodzice i rodzeństwo",
+          "historie": [
+            {
+              "tytul": "Rodzina Reinholda",
+              "elementy": [
+                {
+                  "akapit": "Rodzicami Reinholda byli Martin Schliefke (1872–1929) i Karoline z domu Schulz (1867–1910)."
+                },
+                {
+                  "akapit": "Rodzeństwo: Martha, po mężu Kautz (1894–1985), Lydia (1896–1896), Olga (1898–1901), Maria (1900–1902) i Alexander (1905–1970)."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "MyHeritage, drzewo prowadzone przez użytkownika serwisu"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Rodzina Olgi",
+              "elementy": [
+                {
+                  "akapit": "Rodzicami Olgi byli Jan Dawid (1866–1920) i Emilia z domu Eichelt. Dat Emilii nie podano. Z aktu ślubu wiadomo, że w październiku 1924 roku żyła."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "MyHeritage, drzewo prowadzone przez użytkownika serwisu"
                   }
                 }
               ]
