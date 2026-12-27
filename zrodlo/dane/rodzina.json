@@ -587,7 +587,8 @@
           "plik": "zdjecia/olga-schliefke.jpg",
           "podpis": "Olga Schliefke z d. Dawid",
           "maly": true
-        }
+        },
+        "rodzice": "jan-i-emilia"
       },
       "lista_dzieci": [
         {
@@ -646,20 +647,6 @@
                 },
                 {
                   "akapit": "Rodzeństwo: Martha, po mężu Kautz (1894–1985), Lydia (1896–1896), Olga (1898–1901), Maria (1900–1902) i Alexander (1905–1970)."
-                },
-                {
-                  "przypis": {
-                    "etykieta": "Źródło:",
-                    "tekst": "MyHeritage, drzewo prowadzone przez użytkownika serwisu"
-                  }
-                }
-              ]
-            },
-            {
-              "tytul": "Rodzina Olgi",
-              "elementy": [
-                {
-                  "akapit": "Rodzicami Olgi byli Jan Dawid (1866–1920) i Emilia z domu Eichelt. Dat Emilii nie podano. Z aktu ślubu wiadomo, że w październiku 1924 roku żyła."
                 },
                 {
                   "przypis": {
@@ -1610,6 +1597,75 @@
         "ona",
         "on"
       ]
+    },
+    {
+      "id": "jan-i-emilia",
+      "pokolenie": 3,
+      "on": {
+        "imie": "Jan",
+        "nazwisko": "Dawid",
+        "ur": "1866",
+        "zm": "1920",
+        "ojciec": "Wojciech Dawid",
+        "matka": "Marianna z d. Gotzlich",
+        "rodzice": "wojciech-i-marianna",
+        "uwaga": "Daty i rodzice według MyHeritage. Akt ślubu córki Olgi z 1924 roku potwierdza, że Jan był jej ojcem i już nie żył."
+      },
+      "ona": {
+        "imie": "Emilia",
+        "nazwisko": "Eichelt",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Dawid"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu córki Olgi. W październiku 1924 roku Emilia żyła."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Olga",
+          "strona": "reinhold-i-olga",
+          "opis": "ur. 16 kwietnia 1903, Pożdżenice, zm. 3 stycznia 1984; po mężu Schliefke"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "wojciech-i-marianna",
+      "pokolenie": 4,
+      "on": {
+        "imie": "Wojciech",
+        "nazwisko": "Dawid",
+        "ur": "1828",
+        "zm": "1904",
+        "uwaga": "Dane, także lista dzieci, według MyHeritage, bez potwierdzenia w aktach."
+      },
+      "ona": {
+        "imie": "Marianna",
+        "nazwisko": "Gotzlich",
+        "ur": "1845",
+        "zm": "1913",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Dawid"
+          ]
+        ],
+        "uwaga": "Dane według MyHeritage, bez potwierdzenia w aktach."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Karol",
+          "opis": "1860–1860"
+        },
+        {
+          "imie": "Jan",
+          "strona": "jan-i-emilia",
+          "opis": "1866–1920"
+        }
+      ],
+      "tresc": []
     }
   ]
 }
