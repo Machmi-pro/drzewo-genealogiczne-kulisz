@@ -172,6 +172,10 @@
             "59 lat"
           ],
           [
+            "Ślub",
+            "26 grudnia 1909, Zelów (MyHeritage)"
+          ],
+          [
             "Zawód",
             "sklepikarz, kupiec, gospodarz"
           ],
@@ -184,10 +188,13 @@
             "Kulisch"
           ]
         ],
-        "uwaga": "Daty według BillionGraves i nagrobka. W akcie ślubu córki Emilii: Emil Mieczysław.",
+        "uwaga": "Daty według BillionGraves i nagrobka. W akcie ślubu córki Emilii: Emil Mieczysław. Rodzice według MyHeritage.",
         "ur_data": "15 czerwca 1885",
         "zm": "1945",
-        "zm_data": "26 kwietnia 1945"
+        "zm_data": "26 kwietnia 1945",
+        "ojciec": "Michał Kulisz",
+        "matka": "Wilhelmina z d. Kwast",
+        "rodzice": "michal-i-wilhelmina"
       },
       "ona": {
         "imie": "Władysława",
@@ -199,6 +206,10 @@
             "58 lat"
           ],
           [
+            "Ślub",
+            "26 grudnia 1909, Zelów (MyHeritage)"
+          ],
+          [
             "Nazwisko po mężu",
             "Kulisz"
           ],
@@ -207,10 +218,13 @@
             "Frisewitte, Fryzewicz, Fresewit, Frösewitte"
           ]
         ],
-        "uwaga": "Daty według BillionGraves i nagrobka, nazwisko panieńskie według nagrobka. W każdym akcie nazwisko zapisano inaczej.",
+        "uwaga": "Daty według BillionGraves i nagrobka, nazwisko panieńskie według nagrobka. W każdym akcie nazwisko zapisano inaczej. Rodzice według MyHeritage.",
         "ur_data": "17 czerwca 1887",
         "zm": "1945",
-        "zm_data": "18 listopada 1945"
+        "zm_data": "18 listopada 1945",
+        "ojciec": "Julian Frezewitte",
+        "matka": "Amalia z d. Pospieszył",
+        "rodzice": "julian-i-amalia"
       },
       "lista_dzieci": [
         {
@@ -231,6 +245,21 @@
           "imie": "Zenon",
           "opis": "1922–1973",
           "strona": "zenon-i-irma"
+        },
+        {
+          "imie": "Ilona",
+          "opis": "ur. 18 października 1927, Wadlew, zm. 8 stycznia 1993, Łódź; po mężu Matys",
+          "elementy": [
+            {
+              "akapit": "Mąż: Blahoslav Alois Matys (1922–1964)."
+            },
+            {
+              "przypis": {
+                "etykieta": "Źródło:",
+                "tekst": "MyHeritage, drzewa prowadzone przez użytkowników serwisu"
+              }
+            }
+          ]
         }
       ],
       "tresc": [
@@ -332,6 +361,32 @@
                   "przypis": {
                     "etykieta": "Źródło:",
                     "tekst": "BillionGraves, wyniki wyszukiwania: Mieczysław Kulisz, Władysława Kulisz (Frezewitte)"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Różnice między źródłami",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Daty w MyHeritage",
+              "elementy": [
+                {
+                  "akapit": "Drzewa w MyHeritage podają dla Mieczysława i Władysławy inne daty niż nagrobek i BillionGraves. Na tej stronie zostały daty z nagrobka, bo różnic na razie nie da się rozstrzygnąć."
+                },
+                {
+                  "akapit": "Mieczysław urodził się według nagrobka 15 czerwca 1885 roku, a według MyHeritage 28 czerwca 1885 roku w Wadlewie. Zmarł według nagrobka 26 kwietnia 1945 roku, a według MyHeritage 21 kwietnia 1945 roku w Pożdżenicach."
+                },
+                {
+                  "akapit": "Władysława zmarła według nagrobka 18 listopada 1945 roku. W MyHeritage jeden wpis podaje rok 1945, a drugi 1946."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "MyHeritage, drzewa prowadzone przez użytkowników serwisu"
                   }
                 }
               ]
@@ -500,6 +555,179 @@
                   "przypis": {
                     "etykieta": "Źródło:",
                     "tekst": "MyHeritage, drzewo prowadzone przez użytkownika serwisu"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "michal-i-wilhelmina",
+      "pokolenie": 3,
+      "on": {
+        "imie": "Michał",
+        "nazwisko": "Kulisz",
+        "ur": "1843",
+        "zm": "1929",
+        "uwaga": "Dane według MyHeritage, bez potwierdzenia w aktach. Zapis w serwisie: Michal."
+      },
+      "ona": {
+        "imie": "Wilhelmina",
+        "nazwisko": "Kwast",
+        "ur": "1847",
+        "zm": "1930",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Kulisz"
+          ]
+        ],
+        "uwaga": "Dane według MyHeritage, bez potwierdzenia w aktach."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Mieczysław",
+          "strona": "mieczyslaw-i-wladyslawa",
+          "opis": "1885–1945"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "julian-i-amalia",
+      "pokolenie": 3,
+      "on": {
+        "imie": "Julian",
+        "nazwisko": "Frezewitte",
+        "ur": "1852",
+        "zm": "1936",
+        "ojciec": "Leopold Henryk Frezewitte",
+        "matka": "Elżbieta z d. Gąsiorowska",
+        "rodzice": "leopold-henryk-i-elzbieta",
+        "uwaga": "Dane, także lista dzieci, według MyHeritage, bez potwierdzenia w aktach."
+      },
+      "ona": {
+        "imie": "Amalia",
+        "nazwisko": "Pospieszył",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Frezewitte"
+          ]
+        ],
+        "uwaga": "Dane według MyHeritage, bez potwierdzenia w aktach. Dat nie podano."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Józef",
+          "opis": "1881–1918"
+        },
+        {
+          "imie": "Władysława",
+          "strona": "mieczyslaw-i-wladyslawa",
+          "opis": "1887–1945; po mężu Kulisz"
+        },
+        {
+          "imie": "Bronisława",
+          "opis": "1889–1972"
+        },
+        {
+          "imie": "Janina",
+          "opis": "1892–1975"
+        },
+        {
+          "imie": "Karol",
+          "opis": "1899–1964"
+        },
+        {
+          "imie": "Julian",
+          "opis": "zm. 1961"
+        },
+        {
+          "imie": "Bolesław",
+          "opis": "dat nie podano"
+        },
+        {
+          "imie": "Eugenia",
+          "opis": "dat nie podano; po mężu Walta"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Ślady w aktach",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Bronisława Frisewitte, 1910",
+              "elementy": [
+                {
+                  "akapit": "W akcie urodzenia Emilii, córki Władysławy, matką chrzestną jest Bronisława Frisewitte. Imię i nazwisko pasują do siostry Władysławy, ale akt nie mówi o pokrewieństwie."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Parafia ewangelicka Pożdżenice, akt nr 51/1910"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leopold-henryk-i-elzbieta",
+      "pokolenie": 4,
+      "on": {
+        "imie": "Leopold Henryk",
+        "nazwisko": "Frezewitte",
+        "ur": "1818",
+        "uwaga": "Dane, także lista dzieci, według MyHeritage, bez potwierdzenia w aktach."
+      },
+      "ona": {
+        "imie": "Elżbieta",
+        "nazwisko": "Gąsiorowska",
+        "ur": "1836",
+        "zm": "1926",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Frezewitte"
+          ]
+        ],
+        "uwaga": "Dane według MyHeritage, bez potwierdzenia w aktach."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Julian",
+          "strona": "julian-i-amalia",
+          "opis": "1852–1936"
+        },
+        {
+          "imie": "Henryk",
+          "opis": "dat nie znamy"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Do sprawdzenia",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Daty, które budzą wątpliwości",
+              "elementy": [
+                {
+                  "akapit": "Według MyHeritage Elżbieta urodziła się w 1836 roku, a jej syn Julian w 1852, więc miałaby wtedy około 16 lat. To możliwe, ale któraś z dat może być błędna."
+                },
+                {
+                  "akapit": "W serwisie jest też syn Władysław z rokiem urodzenia, który przy tych rodzicach jest niemożliwy. Dlatego nie ma go na liście dzieci."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "MyHeritage, drzewa prowadzone przez użytkowników serwisu"
                   }
                 }
               ]
@@ -690,11 +918,11 @@
         "uwaga": "Data śmierci według nagrobka i Grobonetu. Na nagrobku jest tylko drugie imię: Mieczysława."
       },
       "on": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
+        "imie": "Ignacy",
+        "nazwisko": "Zaborowski",
+        "ur": "1906",
+        "zm": "1940",
+        "uwaga": "Dane według MyHeritage, bez potwierdzenia w aktach."
       },
       "dzieci": [],
       "tresc": [
@@ -788,6 +1016,10 @@
             }
           ]
         }
+      ],
+      "kolejnosc": [
+        "ona",
+        "on"
       ]
     }
   ]
