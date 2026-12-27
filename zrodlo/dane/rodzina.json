@@ -95,6 +95,16 @@
         "Podpisy: Paweł Kimmer, Emilja Kulisz, Konstan. Walta, Leon Kulisz"
       ],
       "uwaga": "Znak ┌ w akcie pokazuje miejsce, w którym należy wstawić dopisane na końcu imię."
+    },
+    "jozef-1930": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Nr 31. Wadlew.",
+        "Działo się w Bełchatowie dnia dwudziestego dziewiątego maja tysiąc dziewięćset trzydziestego roku, o godzinie drugiej po południu. Stawili się Reinhold Kulisch, biuralista z Łodzi, lat pięćdziesiąt jeden, i Edward Dziora, tutejszy kościelny, lat trzydzieści ośm liczący, i oświadczyli Nam, iż w Wadlewie dnia wczorajszego, o godzinie w pół do jedenastej przed południem, zmarł, w Wadlewie urodzony, tamże przynależny, Józef Kulisch, lat pięćdziesiąt dziewięć liczący, kupiec w Wadlewie zamieszkały, syn Michała i Wilhelminy z domu Kwast, zmarłych małżonków Kulisch, kawaler.",
+        "Po naocznem przekonaniu się o zejściu Józefa Kulisch, akt ten stawającym przeczytany, przez Nas i przez nich podpisany został.",
+        "Urzędnik Stanu Cywilnego [podpis nieczytelny]",
+        "Podpisy: R. Kulisz, E. Dziora"
+      ]
     }
   },
   "pary": [
@@ -249,8 +259,8 @@
         "zm": "1945",
         "zm_data": "26 kwietnia 1945",
         "ojciec": "Michał Kulisz",
-        "matka": "Ernestyna z d. Kwast",
-        "rodzice": "michal-i-ernestyna"
+        "matka": "Wilhelmina z d. Kwast",
+        "rodzice": "michal-i-wilhelmina"
       },
       "ona": {
         "imie": "Władysława",
@@ -603,7 +613,7 @@
       ]
     },
     {
-      "id": "michal-i-ernestyna",
+      "id": "michal-i-wilhelmina",
       "pokolenie": 3,
       "on": {
         "imie": "Michał",
@@ -619,7 +629,7 @@
         ]
       },
       "ona": {
-        "imie": "Ernestyna",
+        "imie": "Wilhelmina",
         "nazwisko": "Kwast",
         "ur": "1847",
         "zm": "1930",
@@ -629,13 +639,18 @@
             "Kulisz"
           ],
           [
-            "W MyHeritage",
-            "Wilhelmina"
+            "W akcie z 1907",
+            "Ernestyna"
           ]
         ],
-        "uwaga": "Imię według aktu ślubu syna Reinholda, daty według MyHeritage."
+        "uwaga": "Imię według aktu zgonu syna Józefa, daty według MyHeritage."
       },
       "lista_dzieci": [
+        {
+          "imie": "Józef",
+          "strona": "jozef-kulisz",
+          "opis": "ur. ok. 1871, Wadlew, zm. 28 maja 1930, Wadlew"
+        },
         {
           "imie": "Reinhold",
           "strona": "reinhold-i-johanna",
@@ -746,6 +761,81 @@
       "tresc": []
     },
     {
+      "id": "jozef-kulisz",
+      "pokolenie": 2.5,
+      "linia": "his",
+      "on": {
+        "imie": "Józef",
+        "nazwisko": "Kulisz",
+        "ur": "ok. 1871",
+        "zm": "1930",
+        "ur_miejsce": "Wadlew",
+        "zm_data": "28 maja 1930",
+        "zm_miejsce": "Wadlew",
+        "ojciec": "Michał Kulisz",
+        "matka": "Wilhelmina z d. Kwast",
+        "rodzice": "michal-i-wilhelmina",
+        "fakty": [
+          [
+            "Wiek",
+            "59 lat"
+          ],
+          [
+            "Zawód",
+            "kupiec"
+          ],
+          [
+            "Mieszkał",
+            "Wadlew"
+          ],
+          [
+            "Stan cywilny",
+            "kawaler"
+          ],
+          [
+            "W akcie",
+            "Kulisch"
+          ]
+        ],
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie zgonu."
+      },
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [],
+      "tresc": [
+        {
+          "tytul": "Śmierć",
+          "lata": "28 maja 1930",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Józefa",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/jozef-akt-zgonu-1930.jpg",
+                    "podpis": "Akt zgonu Józefa Kulisza, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-augsburska Bełchatów, akt nr 31/1930",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Józef zmarł w Wadlewie 28 maja 1930 roku o wpół do jedenastej przed południem. Zgon zgłosili dzień później w Bełchatowie Reinhold Kulisz, biuralista z Łodzi, lat 51, i kościelny Edward Dziora."
+                },
+                {
+                  "akt": "jozef-1930"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "reinhold-i-johanna",
       "pokolenie": 2.5,
       "linia": "his",
@@ -753,8 +843,8 @@
         "imie": "Reinhold",
         "nazwisko": "Kulisz",
         "ojciec": "Michał Kulisz",
-        "matka": "Ernestyna z d. Kwast",
-        "rodzice": "michal-i-ernestyna",
+        "matka": "Wilhelmina (w akcie: Ernestyna) z d. Kwast",
+        "rodzice": "michal-i-wilhelmina",
         "fakty": [
           [
             "Miejsce urodzenia",
