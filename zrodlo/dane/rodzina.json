@@ -52,7 +52,7 @@
             "przed 1948 (MyHeritage)"
           ]
         ],
-        "uwaga": "Rok urodzenia według nagrobka. W MyHeritage: 15 lutego 1924, Nowa Wola (Łask). Data i miejsce śmierci według MyHeritage."
+        "uwaga": "Data i miejsce śmierci oraz rodzice według MyHeritage."
       },
       "lista_dzieci": [
         {
@@ -129,28 +129,6 @@
                       "1923–2004",
                       "Pokój ich duszom"
                     ]
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "tytul": "Rok urodzenia Irmy",
-          "historie": [
-            {
-              "tytul": "1923 czy 1924?",
-              "elementy": [
-                {
-                  "akapit": "Źródła podają różne daty. Na nagrobku Irmy jest rok 1923, a w drzewie w MyHeritage 15 lutego 1924 roku, z miejscem urodzenia Nowa Wola (Łask)."
-                },
-                {
-                  "akapit": "Jej rodzice, Reinhold Schliefke i Olga Dawid, wzięli ślub 17 października 1924 roku, czyli po obu tych datach. Rozstrzygnąć może akt urodzenia Irmy, którego na razie nie ma."
-                },
-                {
-                  "przypis": {
-                    "etykieta": "Źródło:",
-                    "tekst": "MyHeritage, drzewo prowadzone przez użytkownika serwisu"
                   }
                 }
               ]
@@ -366,32 +344,6 @@
               ]
             }
           ]
-        },
-        {
-          "tytul": "Różnice między źródłami",
-          "po_dzieciach": true,
-          "historie": [
-            {
-              "tytul": "Daty w MyHeritage",
-              "elementy": [
-                {
-                  "akapit": "Drzewa w MyHeritage podają dla Mieczysława i Władysławy inne daty niż nagrobek i BillionGraves. Na tej stronie zostały daty z nagrobka, bo różnic na razie nie da się rozstrzygnąć."
-                },
-                {
-                  "akapit": "Mieczysław urodził się według nagrobka 15 czerwca 1885 roku, a według MyHeritage 28 czerwca 1885 roku w Wadlewie. Zmarł według nagrobka 26 kwietnia 1945 roku, a według MyHeritage 21 kwietnia 1945 roku w Pożdżenicach."
-                },
-                {
-                  "akapit": "Władysława zmarła według nagrobka 18 listopada 1945 roku. W MyHeritage jeden wpis podaje rok 1945, a drugi 1946."
-                },
-                {
-                  "przypis": {
-                    "etykieta": "Źródło:",
-                    "tekst": "MyHeritage, drzewa prowadzone przez użytkowników serwisu"
-                  }
-                }
-              ]
-            }
-          ]
         }
       ]
     },
@@ -483,7 +435,7 @@
         {
           "imie": "Irma",
           "strona": "zenon-i-irma",
-          "opis": "ur. 1923 (nagrobek) lub 15 lutego 1924 (MyHeritage), zm. 25 stycznia 2004; po mężu Kulisz"
+          "opis": "1923–2004; po mężu Kulisz"
         },
         {
           "imie": "Gustav",
@@ -517,9 +469,6 @@
                 },
                 {
                   "akapit": "Świadkami byli Marcin Schliefke, wyrobnik z Zelowa, lat 52, i Wilhelm Fliegner, rolnik z Pożdżenic, lat 78. Pierwszą zapowiedź ogłoszono w Domu Modlitwy 31 sierpnia, a następne w dwie kolejne niedziele. Nowożeńcy nie zawarli umowy przedślubnej. Obecni byli niepiśmienni, więc akt podpisał tylko pastor."
-                },
-                {
-                  "akapit": "Według dat z MyHeritage oboje mieli w dniu ślubu 21 lat, a nie 22, jak zapisano w akcie."
                 }
               ]
             }
@@ -654,28 +603,7 @@
           "opis": "dat nie podano; po mężu Walta"
         }
       ],
-      "tresc": [
-        {
-          "tytul": "Ślady w aktach",
-          "po_dzieciach": true,
-          "historie": [
-            {
-              "tytul": "Bronisława Frisewitte, 1910",
-              "elementy": [
-                {
-                  "akapit": "W akcie urodzenia Emilii, córki Władysławy, matką chrzestną jest Bronisława Frisewitte. Imię i nazwisko pasują do siostry Władysławy, ale akt nie mówi o pokrewieństwie."
-                },
-                {
-                  "przypis": {
-                    "etykieta": "Źródło:",
-                    "tekst": "Parafia ewangelicka Pożdżenice, akt nr 51/1910"
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
+      "tresc": []
     },
     {
       "id": "leopold-henryk-i-elzbieta",
@@ -710,31 +638,7 @@
           "opis": "dat nie znamy"
         }
       ],
-      "tresc": [
-        {
-          "tytul": "Do sprawdzenia",
-          "po_dzieciach": true,
-          "historie": [
-            {
-              "tytul": "Daty, które budzą wątpliwości",
-              "elementy": [
-                {
-                  "akapit": "Według MyHeritage Elżbieta urodziła się w 1836 roku, a jej syn Julian w 1852, więc miałaby wtedy około 16 lat. To możliwe, ale któraś z dat może być błędna."
-                },
-                {
-                  "akapit": "W serwisie jest też syn Władysław z rokiem urodzenia, który przy tych rodzicach jest niemożliwy. Dlatego nie ma go na liście dzieci."
-                },
-                {
-                  "przypis": {
-                    "etykieta": "Źródło:",
-                    "tekst": "MyHeritage, drzewa prowadzone przez użytkowników serwisu"
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
+      "tresc": []
     },
     {
       "id": "emilia-i-pawel",
@@ -871,9 +775,6 @@
                   "akapit": "Emilia i Paweł są pochowani w jednym grobie, na nagrobku są imiona obojga. Paweł Kimmer zmarł 24 września 1961 roku, a Emilia, z domu Kulisz, 25 sierpnia 1996 roku."
                 },
                 {
-                  "akapit": "Data urodzenia Emilii w rekordzie grobu, 24 września 1910 roku, zgadza się z aktem urodzenia. Data urodzenia Pawła, 2 listopada 1895 roku, zgadza się z wiekiem podanym w akcie ślubu."
-                },
-                {
                   "przypis": {
                     "etykieta": "Źródło:",
                     "tekst": "Grób Emilii Kimmer z d. Kulisz i Pawła Kimmera (billiongraves.com)",
@@ -904,7 +805,7 @@
         "fakty": [
           [
             "Wiek",
-            "76 lat (na nagrobku: 74)"
+            "76 lat"
           ],
           [
             "Pochowana",
@@ -1008,9 +909,6 @@
                     ],
                     "uwaga": "Trzecia cyfra roku jest wytarta, ale rok 1988 potwierdza Grobonet."
                   }
-                },
-                {
-                  "akapit": "Wiek na nagrobku nie zgadza się z aktem urodzenia. Według aktu Janina Mieczysława w dniu śmierci miałaby 76 lat, a nie 74. Grobonet podaje datę urodzenia 1 stycznia 1914 roku, która wygląda na wyliczoną z wieku na nagrobku."
                 }
               ]
             }
