@@ -27,12 +27,12 @@
     });
     svg.setAttribute('width',W);svg.setAttribute('height',H);svg.innerHTML=paths.join('');
     cv.style.width=W+'px';cv.style.height=H+'px';
-    if(!laid)S=Math.min(1,sc.clientWidth/W);  // na start: całe drzewo, jeśli się mieści
+    if(!laid)S=Math.min(1,Math.floor(sc.clientWidth/W*100)/100);  // na start: całe drzewo, jeśli się mieści
     zoom(S,true);laid=true;labels();
   }
   function zoom(s,keep){
     var cx=(sc.scrollLeft+sc.clientWidth/2)/S,cy=(sc.scrollTop+sc.clientHeight/2)/S;
-    S=Math.min(1.3,Math.max(0.35,Math.round(s*100)/100));
+    S=Math.min(1.3,Math.max(0.2,Math.round(s*100)/100));
     cv.style.transform='scale('+S+')';sizer.style.width=W*S+'px';sizer.style.height=H*S+'px';
     document.getElementById('zval').textContent=Math.round(S*100)+'%';
     if(!keep){sc.scrollLeft=cx*S-sc.clientWidth/2;sc.scrollTop=cy*S-sc.clientHeight/2;}
