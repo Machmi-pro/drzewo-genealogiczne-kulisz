@@ -346,6 +346,13 @@
         "Strony stawające żądają abyśmy do ułożonego między niemi obchodu Małżeństwa przystąpili, Którego zapowiedzi uczynione były przed Drzwiami Domu naszego Gminnego to jest pierwsza dnia Jedenastego a Druga Dnia Osiemnastego Miesiąca Lutego roku bieżącego o godzinie Dziesiątey przed południem zawsze w Niedziele. Gdy żadne tamowanie przeciw rzeczonemu Małżeństwu nie zaszło, a Rodzice niniejszym na obchod Małżeństwa zezwalają. My przeyrzawszy wymienione Akta, z ktorych się okazuje iż formalnosci iakich prawo wymaga zachowane zostały przychylając się do żądania stron, po przeczytaniu stronom i Swiadkom, wszystkich wyrażonych Papierow, jako też Działu szostego Kodexu Napoleona w Tytule o Małżeństwie zapytaliśmy się przyszłego Małżonka i przyszłey Małżonki czyli chcą się z sobą pobrać, na co gdy każde z nich oddzielnie odpowiedziało iż taka Ich jest wola, ogłaszamy w Imieniu prawa, iż Marcin Kruszel Młodzian, i Panna Chrystina Szulcowna są z sobą połączeni węzłem Małżeństwa.",
         "Tego Wszystkiego spisalismy Akt w przytomnosci Chrystiana Kruszla Owczarza żonatego lat liczącego Pięćdziesiąt Siedem a Stryja zaslubionego, tudzież Bogumiła Cereckiego Sołtysa Sąmsiada lat liczącego Dwadziescia Osiem żonatego Obydwoch zamięszkałych w Kolonii Fułkowskiey w Gminie Kałowskiey, niemniey z strony zaslubioney Chrystiana Szulca Gospodarza żonatego lat Czterdziesci dwa liczącego a Stryja Jey tudzież Michała Szulca Gospodarza żonatego lat liczącego Trzydziesci szesć Stryja zaslubioney, Obydwoch zamięszkałych w Kolonii Fułkowskiey w Gminie Kałowskiey położoney. Akt ninieyszy został Stawającym przeczytany i przez Nas podpisany, Stawający pisać nie umieją. Xiądz Alberyk Woyciechowski Proboszcz Kałowski sprawujący obowiązki Urzędnika Stanu Cywilnego."
       ]
+    },
+    "elzbieta-kruschel-1817": {
+      "jezyk": "polski",
+      "oryginal": [
+        "52. Olędry Fułkowskie.",
+        "Roku Tysiąc Osmset Siedemnasty Dnia Osmego Miesiąca Listopada o godzinie drugiey po południu. Przed Nami Proboszczem Kałowskim Urzędnikiem Stanu Cywilnego Gminy Kałowskiey Obwodzie Łęczyckiem Woiewodztwie Mazowieckiem. Stawił się Marcin Kruszel Gospodarz maiący lat Dwadziescia Dwa Zamieszkały w Kolonii Fułkowskiey w Gminie Kałowskiey położoney i okazał Nam Dziecię Płci Niewiesciey które Urodziło się w Domu pod Numerem Czternastym na Dniu piątym Miesiąca Listopada roku bieżącego o godzinie Osmey z rana. Oswiadczaiąc iż iest z niego spłodzone i Chrystyny Szulcowney lat Osmnascie maiącey Jego Małżonki i Życzeniem Jego iest nadać Jey Imię Elżbieta. Po uczynieniu powyższego Oswiadczenia i Okazania Dziecięcia w przytomnosci Michała Szulca Gospodarza Żonatego a Wuia Urodzoney maiącego lat Czterdziesci Osiem Zamieszkałego w Kolonii Fułkowskiey w Gminie Kałowskiey położoney, tudzież Jana Kruszla Zamieszkałego w Kolonij Fułkowskiey w Gminie Kałowskiey Żonatego a Dziada Urodzoney który rok Pięćdziesiątey skończył. Akt ninieyszy został stawaiącym przeczytany i przez Nas podpisany, stawaiący pisać nieumieią. Xiądz Alberyk Woyciechowski Proboszcz Kałowski Urzędnik Cywilny."
+      ]
     }
   },
   "pary": [
@@ -1195,12 +1202,13 @@
             "Anna Elżbieta Kruszel"
           ]
         ],
-        "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (20 lat).",
-        "ur": "ok. 1818",
-        "ur_miejsce": "Holendry Fułkowskie",
+        "uwaga": "Data i miejsce urodzenia według aktu urodzenia, w którym zapisano ją jako Elżbietę.",
+        "ur": "1817",
+        "ur_miejsce": "Olędry Fułkowskie",
         "ojciec": "Marcin Kruschel",
         "matka": "Krystyna",
-        "rodzice": "marcin-i-krystyna"
+        "rodzice": "marcin-i-krystyna",
+        "ur_data": "5 listopada 1817"
       },
       "lista_dzieci": [
         {
@@ -1224,7 +1232,7 @@
       "tresc": [
         {
           "tytul": "Dzieciństwo",
-          "lata": "1810",
+          "lata": "1810–1817",
           "historie": [
             {
               "tytul": "Akt urodzenia Krystiana",
@@ -1256,6 +1264,28 @@
                 },
                 {
                   "akt": "krystian-kulisz-1810"
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Anny Elżbiety",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/anna-elzbieta-akt-urodzenia-1817.jpg",
+                    "podpis": "Akt urodzenia Elżbiety, akt nr 52 (dół lewej i prawa strona)",
+                    "zrodlo": "Parafia Kałów, akt nr 52/1817. Archiwum Państwowe w Łodzi",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Anna Elżbieta urodziła się 5 listopada 1817 roku o ósmej rano w Olędrach Fułkowskich, w domu pod numerem czternastym. W metryce nosi jedno imię, Elżbieta. Ojciec, gospodarz Marcin Kruschel, miał 22 lata, a matka, Krystyna z domu Szulc, 18."
+                },
+                {
+                  "akapit": "Świadkami byli Michał Szulc (48 lat), nazwany w akcie wujem dziewczynki, i jej dziadek, Jan Kruschel, który skończył 50 lat."
+                },
+                {
+                  "akt": "elzbieta-kruschel-1817"
                 }
               ]
             }
@@ -1581,7 +1611,58 @@
         {
           "imie": "Anna Elżbieta",
           "strona": "krystian-i-anna-elzbieta",
-          "opis": "ur. ok. 1818, Holendry Fułkowskie; po mężu Kulisz"
+          "opis": "ur. 5 listopada 1817, Olędry Fułkowskie; po mężu Kulisz"
+        },
+        {
+          "grupa": "Pozostałe dzieci według indeksu Geneteka"
+        },
+        {
+          "imie": "Andrzej",
+          "opis": "ur. 1819, zm. 1867, Wilków; żona Karolina Sager (ślub 1864)"
+        },
+        {
+          "imie": "Jan",
+          "opis": "ur. 1825"
+        },
+        {
+          "imie": "Apolonia",
+          "opis": "ur. 1828"
+        },
+        {
+          "imie": "Ludwik",
+          "opis": "ur. 1830"
+        },
+        {
+          "imie": "Piotr Paweł",
+          "opis": "ur. 1834"
+        },
+        {
+          "imie": "Krystyna",
+          "opis": "ur. 1838"
+        },
+        {
+          "imie": "Karolina",
+          "opis": "ślub 1843 z Janem Lieske"
+        },
+        {
+          "imie": "Wilhelmina",
+          "opis": "ślub 1844 z Marcinem Radke"
+        },
+        {
+          "imie": "Lowiza",
+          "opis": "ślub 1851 z Gottfriedem Radke"
+        },
+        {
+          "imie": "Justyna",
+          "opis": "ślub 1855 z Andrzejem Jeske"
+        },
+        {
+          "imie": "Marya",
+          "opis": "ślub 1864 z Janem Milke"
+        },
+        {
+          "imie": "Marcin",
+          "opis": "zm. 1850, Wilków"
         }
       ],
       "tresc": [
@@ -1706,7 +1787,8 @@
             "Kruszel"
           ]
         ],
-        "uwaga": "Dane według zapowiedzi i aktu ślubu syna Marcina z 1816 roku."
+        "uwaga": "Dane według zapowiedzi i aktu ślubu syna Marcina z 1816 roku oraz aktu urodzenia wnuczki z 1817 roku. Rok urodzenia obliczony z wieku w 1817 roku (50 lat).",
+        "ur": "ok. 1767"
       },
       "ona": {
         "imie": "Katarzyna",
