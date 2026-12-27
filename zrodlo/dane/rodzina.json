@@ -391,6 +391,13 @@
         "Działo się we wsi i Gminie Zelowie Powiecie Sieradzkim Gubernii Warszawskiej dnia szóstego/osmnastego Listopada tysiąc ośmset czterdziestego piątego roku o godzinie trzeciej z południa.",
         "Wiadomo czyniemy że w przytomności świadków Jana Cejnara, majstra professyi stolarskiej, lat trzydzieści ośm, i Pawła Jelonka, stryjecznego brata niżej wymienionego Pawła Pospiecha, gospodarza, lat trzydzieści pięć liczących, w Zelowie zamieszkałych na dniu dzisiejszym zawarte zostało religijnie małżeństwo między Pawłem Pospiech, młodzianem, rolnikiem we wsi Kucowie zamieszkałym, urodzonym we wsi Kuczowie z zmarłego Jerzego Pospiecha, gospodarza rolnego i żyjącej małżonki iego Maryanny z Jelonków we wsi Kucowie zamieszkałej, lat osmnaście liczącym, a panną Maryanną Gąsiorowską, najstarszą córką Józefa i Elżbiety z Jersaków małżonków Gąsiorowskich, fabrykantów gospodarzów w Zelowie zamieszkałych, lat szesnaście liczącą w Zelowie zrodzoną dnia trzydziestego Października tysiąc ośmset dwudziestego dziewiątego roku wedle aktu urodzenia iej w księdze cywilno kościelnej na miej- [dalszy ciąg aktu na następnej stronie, której na skanie nie ma]"
       ]
+    },
+    "marianna-gasiorowska-1829": {
+      "jezyk": "polski",
+      "oryginal": [
+        "76. Działo się we Wsi i Gminie Zelowie dnia siódmego Listopada Tysiąc Ośiem Set Dwódziestego Dziewiątego Roku o Godzinie jedenastey przed Południem. Stawił się Józef Gąsiorowski, Fabrykant tutayszy, Lat dwadzieścia siedem maiący, w Obecności Gottlieba Fiebicha, Gospodarza i Obrusiarza tutayszego, Lat dwadzieścia i ośiem, tudzież Wilhelma Andersza Gospodarza i Okupnika tutayszego, Lat trzydzieści i sześć maiących, i okazał nam Dziecię płci żeńskiey, urodzone tu w Zelowie dnia trzydziestego Października Roku bieżącego, o Godzinie trzeciey z rana z jego Małżonki Elżbiety z Jersaków, Lat siedemnaście maiącey. Dziecięciu temu na Chrzcie Świętym odbytym w dniu dzisieyszym, nadane zostało Imie Maryanna, a Rodzicami jego Chrzestnymi byli wyż wspomnieni Gottlieb Fiebich i Elżbieta Anderszowa. Akt ten Stawaiącemu i Świadkom przeczytany, został podpisanym.",
+        "Gottlieb Fiebich. Xiądz Alexander Głowacki, Pastor Zelowski, Urzędnik Stanu Cywilnego."
+      ]
     }
   },
   "pary": [
@@ -2290,7 +2297,7 @@
             "Maryanna, Marya"
           ]
         ],
-        "uwaga": "Data urodzenia według aktu pierwszego ślubu.",
+        "uwaga": "Data i miejsce urodzenia według aktu urodzenia.",
         "ur": "1829",
         "ur_data": "30 października 1829",
         "ur_miejsce": "Zelów",
@@ -2360,6 +2367,34 @@
         }
       ],
       "tresc": [
+        {
+          "tytul": "Narodziny Marianny",
+          "lata": "1829",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Marianny",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/marianna-akt-urodzenia-1829.jpg",
+                    "podpis": "Akt urodzenia Marianny, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-reformowana Zelów, akt nr 76/1829",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Marianna urodziła się w Zelowie 30 października 1829 roku o trzeciej nad ranem, a ochrzczono ją 7 listopada. Jej ojciec, fabrykant tkacki Józef Gąsiorowski, miał 27 lat, a matka, Elżbieta z domu Jersak, 17."
+                },
+                {
+                  "akapit": "Rodzicami chrzestnymi zostali Gottlieb Fiebich, gospodarz i obrusiarz, oraz Elżbieta Anderszowa. Drugim świadkiem był gospodarz Wilhelm Anders."
+                },
+                {
+                  "akt": "marianna-gasiorowska-1829"
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Pierwsze małżeństwo Marianny",
           "lata": "1845–1857",
@@ -2481,7 +2516,8 @@
             "Zelów"
           ]
         ],
-        "uwaga": "Dane według aktów ślubu córki Marianny z 1845 i 1858 roku."
+        "uwaga": "Dane według aktu urodzenia córki Marianny z 1829 roku i aktów jej ślubów z 1845 i 1858 roku. Rok urodzenia obliczony z wieku w 1829 roku (27 lat).",
+        "ur": "ok. 1802"
       },
       "ona": {
         "imie": "Elżbieta",
@@ -2496,7 +2532,8 @@
             "Gąsiorowska"
           ]
         ],
-        "uwaga": "Dane według aktów ślubu córki Marianny z 1845 i 1858 roku."
+        "uwaga": "Dane według aktu urodzenia córki Marianny z 1829 roku i aktów jej ślubów z 1845 i 1858 roku. Rok urodzenia obliczony z wieku w 1829 roku (17 lat).",
+        "ur": "ok. 1812"
       },
       "lista_dzieci": [
         {
