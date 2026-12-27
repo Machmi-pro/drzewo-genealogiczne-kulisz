@@ -259,6 +259,24 @@
         "Pastor Edward Fidler"
       ],
       "uwaga": "Odczyt nazwisk Knul, Genzel i Fidler oraz nazwy Truszczanek jest niepewny."
+    },
+    "julian-i-amalia-1879": {
+      "jezyk": "rosyjski",
+      "oryginal": [
+        "№ 33. Бучковская Воля, Зелевъ.",
+        "Состоялось въ деревнѣ Зелевѣ Петроковской Губерніи Ласкаго Уѣзда шестаго /восемнадцатаго/ Ноября тысяча восемьсотъ семьдесятъ девятаго года въ шесть часовъ вечера. Объявляемъ, что въ присутствіи свидѣтелей Яна Сметаны, земледѣльца двадцати семи и Вильгельма Энгель, учителя сорока лѣтъ отъ роду, обоихъ жительствующихъ въ Зелевѣ, заключенъ сего числа религіозный брачный союзъ между Юліяномъ Фрызевитъ, холостымъ земледѣльцемъ жительствующимъ въ Бучковской Волѣ, родившимся въ Яновѣ, сыномъ покойнаго Гейнриха Фрызевитъ, земледѣльца въ Бучковской Волѣ нѣкогда жительствовавшаго и остающейся въ живыхъ его жены Елисаветы урожденной Гонсіоровской, двадцати четырехъ лѣтъ отъ роду, Евангелическо-Аугсбургскаго вѣроисповѣданія и Амаліею Поспишилъ, дѣвицею жительствующею въ Зелевѣ при своихъ родителяхъ, тамже родившеюсь, дочерью Іосифа и Маріи урожденной Гонсіоровской законныхъ супруговъ Поспишилъ, земледѣльцевъ жительствующихъ въ Зелевѣ, шестьнадцати лѣтъ отъ роду, Евангелическо-Реформатскаго вѣроисповѣданія.",
+        "Браку сему предшествовали три оглашенія публикованныя въ Белхатовъ-Пожденской Евангелическо-Аугсбургской приходской Церкви жениха какъ равно въ Зелевской Евангелическо-Реформатской приходской Церкви невѣсты двадцать перваго Октября /втораго Ноября/, двадцать восьмаго Октября /девятаго Ноября/ и четвертаго /шестьнадцатаго/ Ноября текущаго года. Позволеніе",
+        "Podpisy: Jan Smetana, Вильгельмъ Энгель",
+        "Кс. Гуго Сикора"
+      ],
+      "przeklad": [
+        "Nr 33. Buczkowska Wola, Zelów.",
+        "Działo się we wsi Zelów, w guberni piotrkowskiej, powiecie łaskim, szóstego (osiemnastego) listopada tysiąc osiemset siedemdziesiątego dziewiątego roku o szóstej wieczorem. Oświadczamy, że w obecności świadków Jana Smetany, rolnika, lat dwadzieścia siedem, i Wilhelma Engela, nauczyciela, lat czterdzieści, obu zamieszkałych w Zelowie, zawarto dnia dzisiejszego religijny związek małżeński między Julianem Fryzewitem, kawalerem, rolnikiem zamieszkałym w Buczkowskiej Woli, urodzonym w Janowie, synem zmarłego Henryka Fryzewita, rolnika niegdyś zamieszkałego w Buczkowskiej Woli, i pozostającej przy życiu jego żony Elżbiety z domu Gąsiorowskiej, lat dwadzieścia cztery, wyznania ewangelicko-augsburskiego, a Amalią Pospiszył, panną zamieszkałą w Zelowie przy swoich rodzicach, tamże urodzoną, córką Józefa i Marii z domu Gąsiorowskiej, prawowitych małżonków Pospiszyłów, rolników zamieszkałych w Zelowie, lat szesnaście, wyznania ewangelicko-reformowanego.",
+        "Małżeństwo to poprzedziły trzy zapowiedzi, ogłoszone w bełchatowsko-pożdżenickim ewangelicko-augsburskim kościele parafialnym pana młodego, jak również w zelowskim ewangelicko-reformowanym kościele parafialnym panny młodej, dwudziestego pierwszego października (drugiego listopada), dwudziestego ósmego października (dziewiątego listopada) i czwartego (szesnastego) listopada bieżącego roku. Pozwolenie",
+        "Podpisy: Jan Smetana, Wilhelm Engel",
+        "Ks. Hugo Sikora"
+      ],
+      "uwaga": "Tekst na skanie urywa się na słowie „Pozwolenie”. Odczyt nazwiska pastora Sikora i nazwiska świadka Engel jest niepewny."
     }
   },
   "pary": [
@@ -435,10 +453,14 @@
           ],
           [
             "W aktach",
-            "Frisewitte, Fryzewicz, Fresewit, Frösewitte"
+            "Frisewitte, Fryzewicz, Fresewit, Frösewitte, Frizewit"
+          ],
+          [
+            "Akt urodzenia",
+            "nr 42/1887, parafia ewangelicko-reformowana Zelów (Geneteka)"
           ]
         ],
-        "uwaga": "Daty według BillionGraves i nagrobka, nazwisko panieńskie według nagrobka. W każdym akcie nazwisko zapisano inaczej. Rodzice według MyHeritage.",
+        "uwaga": "Daty według BillionGraves i nagrobka, nazwisko panieńskie według nagrobka. W każdym akcie nazwisko zapisano inaczej. Rodzice według Geneteki.",
         "ur_data": "17 czerwca 1887",
         "zm": "1945",
         "zm_data": "18 listopada 1945",
@@ -909,60 +931,142 @@
       "on": {
         "imie": "Julian",
         "nazwisko": "Frezewitte",
-        "ur": "1852",
+        "ur": "ok. 1855",
         "zm": "1936",
         "ojciec": "Leopold Henryk Frezewitte",
         "matka": "Elżbieta z d. Gąsiorowska",
         "rodzice": "leopold-henryk-i-elzbieta",
-        "uwaga": "Dane, także lista dzieci, według MyHeritage, bez potwierdzenia w aktach."
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (24 lata). Rok śmierci według MyHeritage.",
+        "ur_miejsce": "Janów",
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik"
+          ],
+          [
+            "Ślub",
+            "18 listopada 1879, Zelów"
+          ],
+          [
+            "Mieszkał",
+            "Buczkowska Wola (1879)"
+          ],
+          [
+            "Wyznanie",
+            "ewangelicko-augsburskie"
+          ],
+          [
+            "W aktach",
+            "Fryzewit; w indeksach także Frizewit"
+          ]
+        ]
       },
       "ona": {
         "imie": "Amalia",
         "nazwisko": "Pospieszył",
         "fakty": [
           [
+            "Ślub",
+            "18 listopada 1879, Zelów"
+          ],
+          [
+            "Mieszkała",
+            "Zelów (do ślubu)"
+          ],
+          [
+            "Wyznanie",
+            "ewangelicko-reformowane"
+          ],
+          [
             "Nazwisko po mężu",
             "Frezewitte"
+          ],
+          [
+            "W aktach",
+            "Pospiszył"
           ]
         ],
-        "uwaga": "Dane według MyHeritage, bez potwierdzenia w aktach. Dat nie podano."
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (16 lat).",
+        "ur": "ok. 1863",
+        "ur_miejsce": "Zelów",
+        "ojciec": "Józef Pospieszył",
+        "matka": "Maria z d. Gąsiorowska",
+        "rodzice": "jozef-i-maria"
       },
       "lista_dzieci": [
         {
           "imie": "Józef",
-          "opis": "1881–1918"
+          "opis": "ur. 1881, akt nr 26/1881 (Geneteka); zm. 1918 (MyHeritage)"
+        },
+        {
+          "imie": "Julian",
+          "opis": "ur. 1883, akt nr 11/1883 (Geneteka); zm. 1961 (MyHeritage)"
+        },
+        {
+          "imie": "Bolesław",
+          "opis": "ur. 1885, akt nr 57/1885 (Geneteka)"
         },
         {
           "imie": "Władysława",
           "strona": "mieczyslaw-i-wladyslawa",
-          "opis": "1887–1945; po mężu Kulisz"
+          "opis": "ur. 17 czerwca 1887, akt nr 42/1887 (Geneteka), zm. 18 listopada 1945; po mężu Kulisz"
         },
         {
           "imie": "Bronisława",
-          "opis": "1889–1972"
+          "opis": "akt urodzenia nr 9/1890 (Geneteka); zm. 1972 (MyHeritage)"
         },
         {
-          "imie": "Janina",
-          "opis": "1892–1975"
+          "imie": "Janina Anna",
+          "opis": "ur. 1892, akt nr 44/1892 (Geneteka); zm. 1975 (MyHeritage)"
+        },
+        {
+          "imie": "Wilhelm",
+          "opis": "ur. 1894, akt nr 54/1894 (Geneteka)"
+        },
+        {
+          "imie": "Włodzimierz",
+          "opis": "zm. 1894, akt zgonu nr 54/1894 (Geneteka); być może ta sama osoba co Wilhelm"
+        },
+        {
+          "imie": "Eugenia Amelia",
+          "opis": "ur. 1895, akt nr 150/1895 (Geneteka); po mężu Walta (MyHeritage)"
         },
         {
           "imie": "Karol",
-          "opis": "1899–1964"
-        },
-        {
-          "imie": "Julian",
-          "opis": "zm. 1961"
-        },
-        {
-          "imie": "Bolesław",
-          "opis": "dat nie podano"
-        },
-        {
-          "imie": "Eugenia",
-          "opis": "dat nie podano; po mężu Walta"
+          "opis": "1899–1964 (MyHeritage)"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Ślub",
+          "lata": "18 listopada 1879",
+          "historie": [
+            {
+              "tytul": "Akt ślubu Juliana i Amalii",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/julian-i-amalia-akt-slubu-1879.jpg",
+                    "podpis": "Akt ślubu Juliana i Amalii, w języku rosyjskim",
+                    "zrodlo": "Parafia ewangelicko-reformowana Zelów, akt nr 33/1879. Szukaj w Archiwach",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/c52df70ff87c11cc004bfaa7e540aa611f3f082d899ff4cb431468c6238cbc4c",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Julian i Amalia pobrali się w Zelowie 18 listopada 1879 roku (6 listopada starego stylu) o szóstej wieczorem. Julian miał 24 lata, był rolnikiem w Buczkowskiej Woli, a urodził się w Janowie. Jego ojciec Henryk już nie żył. Amalia miała 16 lat i mieszkała z rodzicami w Zelowie, gdzie się urodziła."
+                },
+                {
+                  "akapit": "Matki obojga nosiły to samo nazwisko panieńskie: Gąsiorowska. Świadkami byli Jan Smetana, rolnik, lat 27, i Wilhelm Engel, nauczyciel, lat 40, obaj z Zelowa."
+                },
+                {
+                  "akt": "julian-i-amalia-1879"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "krystian-i-anna-elzbieta",
@@ -1180,7 +1284,22 @@
         "imie": "Leopold Henryk",
         "nazwisko": "Frezewitte",
         "ur": "1818",
-        "uwaga": "Dane, także lista dzieci, według MyHeritage, bez potwierdzenia w aktach."
+        "uwaga": "Rok urodzenia, pierwsze imię i syn Henryk według MyHeritage, pozostałe dane według aktu ślubu syna Juliana z 1879 roku.",
+        "zm_data": "przed 18 listopada 1879",
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik"
+          ],
+          [
+            "Mieszkał",
+            "Buczkowska Wola"
+          ],
+          [
+            "W akcie",
+            "Henryk Fryzewit"
+          ]
+        ]
       },
       "ona": {
         "imie": "Elżbieta",
@@ -1193,17 +1312,63 @@
             "Frezewitte"
           ]
         ],
-        "uwaga": "Dane według MyHeritage, bez potwierdzenia w aktach."
+        "uwaga": "Lata życia według MyHeritage. Nazwisko panieńskie potwierdza akt ślubu syna Juliana z 1879 roku, z którego wynika też, że Elżbieta wtedy żyła."
       },
       "lista_dzieci": [
         {
           "imie": "Julian",
           "strona": "julian-i-amalia",
-          "opis": "1852–1936"
+          "opis": "ur. ok. 1855, Janów, zm. 1936"
         },
         {
           "imie": "Henryk",
           "opis": "dat nie znamy"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "jozef-i-maria",
+      "pokolenie": 4,
+      "on": {
+        "imie": "Józef",
+        "nazwisko": "Pospieszył",
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik"
+          ],
+          [
+            "Mieszkał",
+            "Zelów (1879)"
+          ],
+          [
+            "W akcie",
+            "Pospiszył"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu córki Amalii z 1879 roku."
+      },
+      "ona": {
+        "imie": "Maria",
+        "nazwisko": "Gąsiorowska",
+        "fakty": [
+          [
+            "Mieszkała",
+            "Zelów (1879)"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Pospieszył"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu córki Amalii z 1879 roku."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Amalia",
+          "strona": "julian-i-amalia",
+          "opis": "ur. ok. 1863, Zelów; po mężu Frezewitte"
         }
       ],
       "tresc": []
