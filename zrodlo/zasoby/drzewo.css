@@ -46,7 +46,7 @@
 .tnode .tp:hover .tn{color:var(--link);text-decoration:underline;text-underline-offset:3px}
 .tnode .tn{display:block;font-family:var(--display);font-size:1.05rem;line-height:1.2}
 .tnode .ty{display:block;font-family:var(--mono);font-size:.68rem;color:var(--muted);font-variant-numeric:tabular-nums}
-.vzoom{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:.5rem;z-index:3;display:flex;align-items:center;background:var(--sheet);border:1px solid var(--rule)}
+.vzoom{position:absolute;left:max(16px,env(safe-area-inset-left,0px));bottom:.5rem;z-index:3;display:flex;align-items:center;background:var(--sheet);border:1px solid var(--rule)}
 .vzoom button{width:2.2rem;height:2.2rem;border:0;background:none;color:var(--ink);font-family:var(--mono);font-size:1rem;cursor:pointer}
 .vzoom button:hover{background:var(--ph)}
 .vzoom span{font-family:var(--mono);font-size:.7rem;color:var(--muted);min-width:3rem;text-align:center;font-variant-numeric:tabular-nums}
