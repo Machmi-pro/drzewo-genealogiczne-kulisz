@@ -244,6 +244,16 @@ def element(el):
         return (f'<blockquote class="trans"><div class="label">{e(t.get("naglowek", "Transkrypcja"))}</div>'
                 + "".join(f'<div class="tl">{e(l)}</div>' for l in t["linie"])
                 + (f'<p class="tnote">{e(t["uwaga"])}</p>' if t.get("uwaga") else "") + '</blockquote>')
+    if "akt" in el:
+        # pełny tekst aktu z "akty" w rodzina.json: oryginał, a pod nim przekład
+        a = data["akty"][el["akt"]]
+        lang = {"rosyjski": "ru"}.get(a["jezyk"], "pl")
+        def blok(tytul, akapity, lg):
+            return (f'<details class="akt"><summary>{tytul}</summary><div lang="{lg}">'
+                    + "".join(f"<p>{e(x)}</p>" for x in akapity) + '</div></details>')
+        return (blok(f'Pełny tekst aktu (oryginał, język {e(a["jezyk"])})', a["oryginal"], lang)
+                + (blok("Pełny przekład na polski", a["przeklad"], "pl") if a.get("przeklad") else "")
+                + (f'<p class="srcnote">{e(a["uwaga"])}</p>' if a.get("uwaga") else ""))
     if "przypis" in el:
         z = el["przypis"]
         return f'<p class="srcnote">{e(z["etykieta"])} {srcline(z["tekst"], z.get("url"))}</p>'

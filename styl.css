@@ -179,6 +179,12 @@ footer{border-top:1px solid var(--rule);padding-top:1.25rem;display:flex;flex-wr
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
+/* pełny tekst aktu: oryginał i przekład, rozwijane */
+.akt{border:1px solid var(--rule);background:var(--paper)}
+.akt summary{cursor:pointer;padding:.7rem 1rem;font-family:var(--mono);font-size:.82rem;color:var(--link)}
+.akt div{padding:.2rem 1rem 1rem;display:flex;flex-direction:column;gap:.8rem}
+.akt p{margin:0}
+
 /* mały plik portretu: mniejsza ramka, żeby zdjęcie nie było rozmyte */
 .person figure button.zoom:has(.portrait.maly){display:block;width:10rem;max-width:100%;margin-inline:auto}
 
