@@ -439,6 +439,7 @@ def t_person(p, o):
 # kolumny: przodkowie osób z pary w kolejności KOL (pierwsza po lewej); para pod środkiem swoich rodziców
 _col, _next = {}, [0]
 def _place(pid):
+    if pid in _col: return  # wspólni przodkowie obu linii mają jedno miejsce
     p = PARY[pid]
     ups = [p[w].get("rodzice") for w in kol(p) if p[w].get("rodzice") in PARY]
     for u in ups: _place(u)
