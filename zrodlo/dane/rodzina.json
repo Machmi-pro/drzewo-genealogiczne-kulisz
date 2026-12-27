@@ -242,6 +242,24 @@
         "Ks. E. Berner, pastor"
       ],
       "uwaga": "Odczyt podpisu pastora i nazwy Ptaszkowice jest niepewny."
+    },
+    "martin-i-karoline-1893": {
+      "jezyk": "rosyjski",
+      "oryginal": [
+        "№ 7. Тржонсъ и Пождзенице.",
+        "Состоялось въ Пождзеницахъ въ двѣнадцатый /:двадцать четвертый:/ день Сентября, тысяча восемьсотъ девяносто третьяго года, въ третьемъ часу по полудни. Объявляемъ, что въ присутствіи свидѣтелей Іоанна Кнуль, земледѣльца въ Пождзеницахъ, тридцать два года и Вильгельма Гензель, поденщика въ Пождзеницахъ, тридцати восьми лѣтъ, сего числа, въ Пождзеницкомъ Евангелическо-Аугсбургскомъ филіальномъ молитвенномъ домѣ заключено брачный союзъ между Мартиномъ Шлифке /:Marcinem Schlifke:/, холостымъ, поденщикомъ, жительствующимъ въ Тржонсѣ, тамже и родившимся, сыномъ земледѣльцевъ Іоанна и Розаліи урожденной Гросъ супруговъ Шлифке, двадцать одного года, Евангелическо-Аугсбургскаго вѣроисповѣданія и Каролиною Шульцъ /:Karoliną Schulz:/, дѣвицею, жительствующею при своемъ отцѣ въ Пождзеницахъ, родившеюся въ Трущанкѣ, дочерью земледѣльца Карла Шульцъ и покойной его жены Каролины урожденной Рау, двадцати шести лѣтъ, Евангелическо-Аугсбургскаго вѣроисповѣданія.",
+        "Браку сему предшествовало троекратное оглашеніе о бракѣ, опубликованное въ Белхатовъ-Пождзеницкой Евангелическо-Аугсбургской приходской церкви пятнадцатаго /:двадцать седьмаго:/ Августа, текущаго года, и въ два этому дню слѣдующія воскресенія. Новобрачные объявляютъ, что они не заключили предбрачнаго договора. Актъ сей прочитанъ присутствующимъ и свидѣтелямъ, Нами, Новобрачнымъ и свидѣтелемъ Кнуль подписанъ, остальные неграмотны.",
+        "Podpisy: Martin Schlifke, Johann Knull",
+        "Пасторъ Эдуардъ Фидлеръ"
+      ],
+      "przeklad": [
+        "Nr 7. Trząs i Pożdżenice.",
+        "Działo się w Pożdżenicach dwunastego (dwudziestego czwartego) dnia września tysiąc osiemset dziewięćdziesiątego trzeciego roku, w trzeciej godzinie po południu. Oświadczamy, że w obecności świadków Jana Knula, rolnika w Pożdżenicach, lat trzydzieści dwa, i Wilhelma Genzla, wyrobnika w Pożdżenicach, lat trzydzieści osiem, dnia dzisiejszego w pożdżenickim ewangelicko-augsburskim filialnym domu modlitwy zawarto związek małżeński między Marcinem Schlifke, kawalerem, wyrobnikiem, zamieszkałym w Trząsie i tamże urodzonym, synem rolników Jana i Rozalii z domu Gros, małżonków Schlifke, lat dwadzieścia jeden, wyznania ewangelicko-augsburskiego, a Karoliną Schulz, panną, zamieszkałą przy swoim ojcu w Pożdżenicach, urodzoną w Truszczanku, córką rolnika Karola Schulza i jego zmarłej żony Karoliny z domu Rau, lat dwadzieścia sześć, wyznania ewangelicko-augsburskiego.",
+        "Małżeństwo to poprzedziły trzykrotne zapowiedzi, ogłoszone w bełchatowsko-pożdżenickim ewangelicko-augsburskim kościele parafialnym piętnastego (dwudziestego siódmego) sierpnia bieżącego roku i w dwie następne niedziele. Nowożeńcy oświadczają, że nie zawarli umowy przedślubnej. Akt ten przeczytany obecnym i świadkom, przez Nas, nowożeńca i świadka Knula podpisany, pozostali niepiśmienni.",
+        "Podpisy: Martin Schlifke, Johann Knull",
+        "Pastor Edward Fidler"
+      ],
+      "uwaga": "Odczyt nazwisk Knul, Genzel i Fidler oraz nazwy Truszczanek jest niepewny."
     }
   },
   "pary": [
@@ -616,6 +634,10 @@
           [
             "W akcie ślubu",
             "Rajnhold Gustaw"
+          ],
+          [
+            "Akt urodzenia",
+            "nr 66/1902, parafia ewangelicka Pożdżenice, miejscowość Wola Pożdżenicka (indeks w Genetece)"
           ]
         ],
         "uwaga": "Daty urodzenia i śmierci według MyHeritage.",
@@ -1915,11 +1937,31 @@
         "zm": "1929",
         "fakty": [
           [
-            "W akcie z 1924",
-            "Marcin"
+            "Zawód",
+            "wyrobnik"
+          ],
+          [
+            "Ślub",
+            "24 września 1893, Pożdżenice"
+          ],
+          [
+            "Mieszkał",
+            "Trząs (1893), Zelów (1924)"
+          ],
+          [
+            "Wyznanie",
+            "ewangelicko-augsburskie"
+          ],
+          [
+            "W aktach",
+            "Marcin Schlifke, Marcin Schliefke"
           ]
         ],
-        "uwaga": "Daty i lista dzieci według MyHeritage. Na ślubie Reinholda w 1924 roku świadkiem był Marcin Schliefke, wyrobnik z Zelowa, lat 52, najpewniej ojciec pana młodego."
+        "uwaga": "Lata urodzenia i śmierci według MyHeritage, pozostałe dane według aktu ślubu (21 lat). W 1924 roku był świadkiem na ślubie Reinholda jako wyrobnik z Zelowa, lat 52.",
+        "ur_miejsce": "Trząs",
+        "ojciec": "Jan Schliefke",
+        "matka": "Rozalia z d. Gros",
+        "rodzice": "jan-i-rozalia"
       },
       "ona": {
         "imie": "Karoline",
@@ -1928,31 +1970,51 @@
         "zm": "1910",
         "fakty": [
           [
+            "Ślub",
+            "24 września 1893, Pożdżenice"
+          ],
+          [
+            "Mieszkała",
+            "Pożdżenice (do ślubu)"
+          ],
+          [
+            "Wyznanie",
+            "ewangelicko-augsburskie"
+          ],
+          [
             "Nazwisko po mężu",
             "Schliefke"
           ],
           [
-            "W akcie z 1924",
-            "Karolina z Schulzów"
+            "W aktach",
+            "Karolina"
           ]
         ],
-        "uwaga": "Daty według MyHeritage. Akt ślubu Reinholda z 1924 roku potwierdza, że była jego matką i już nie żyła."
+        "uwaga": "Lata urodzenia i śmierci według MyHeritage, pozostałe dane według aktu ślubu (26 lat). Akt ślubu Reinholda z 1924 roku podaje, że już nie żyła.",
+        "ur_miejsce": "Truszczanek",
+        "ojciec": "Karol Schulz",
+        "matka": "Karolina z d. Rau",
+        "rodzice": "karol-i-karolina"
       },
       "lista_dzieci": [
         {
           "imie": "Martha",
+          "strona": "martha-schliefke",
           "opis": "1894–1985; po mężu Kautz"
         },
         {
           "imie": "Lydia",
+          "strona": "lydia-schliefke",
           "opis": "1896–1896"
         },
         {
           "imie": "Olga",
+          "strona": "olga-schliefke",
           "opis": "1898–1901"
         },
         {
           "imie": "Maria",
+          "strona": "maria-schliefke",
           "opis": "1900–1902"
         },
         {
@@ -1962,10 +2024,40 @@
         },
         {
           "imie": "Alexander",
+          "strona": "alexander-schliefke",
           "opis": "1905–1970"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Ślub",
+          "lata": "24 września 1893",
+          "historie": [
+            {
+              "tytul": "Akt ślubu Martina i Karoline",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/martin-i-karoline-akt-slubu-1893.jpg",
+                    "podpis": "Akt ślubu Martina i Karoline, w języku rosyjskim, z podpisem pana młodego",
+                    "zrodlo": "Parafia ewangelicka Pożdżenice, akt nr 7/1893. Archiwum Państwowe w Piotrkowie Trybunalskim",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Martin i Karoline pobrali się w domu modlitwy w Pożdżenicach 24 września 1893 roku (12 września starego stylu) po drugiej po południu. Martin był wyrobnikiem w Trząsie i miał 21 lat. Karoline miała 26 lat i mieszkała z ojcem w Pożdżenicach. Jej matka już nie żyła."
+                },
+                {
+                  "akapit": "Świadkami byli Jan Knul, rolnik, lat 32, i Wilhelm Genzel, wyrobnik, lat 38, obaj z Pożdżenic. Pod aktem podpisał się Martin."
+                },
+                {
+                  "akt": "martin-i-karoline-1893"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "karol-i-dorota",
@@ -2514,6 +2606,292 @@
         "zm": "1896",
         "zm_miejsce": "Janowice",
         "uwaga": "Dane według indeksów Geneteki. Rok śmierci to rocznik aktu."
+      },
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [],
+      "tresc": []
+    },
+    {
+      "id": "jan-i-rozalia",
+      "pokolenie": 4,
+      "on": {
+        "imie": "Jan",
+        "nazwisko": "Schliefke",
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik"
+          ],
+          [
+            "W akcie",
+            "Schlifke"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu syna Martina z 1893 roku."
+      },
+      "ona": {
+        "imie": "Rozalia",
+        "nazwisko": "Gros",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Schliefke"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu syna Martina z 1893 roku."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Martin",
+          "strona": "martin-i-karoline",
+          "opis": "1872–1929; ur. w Trząsie"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "karol-i-karolina",
+      "pokolenie": 4,
+      "on": {
+        "imie": "Karol",
+        "nazwisko": "Schulz",
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik"
+          ],
+          [
+            "Mieszkał",
+            "Pożdżenice (1893)"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu córki Karoline z 1893 roku."
+      },
+      "ona": {
+        "imie": "Karolina",
+        "nazwisko": "Rau",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Schulz"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu córki Karoline z 1893 roku. We wrześniu 1893 roku już nie żyła."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Karoline",
+          "strona": "martin-i-karoline",
+          "opis": "1867–1910; ur. w Truszczanku, po mężu Schliefke"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "martha-schliefke",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "on": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "ona": {
+        "imie": "Martha",
+        "nazwisko": "Schliefke",
+        "ojciec": "Martin Schliefke",
+        "matka": "Karoline z d. Schulz",
+        "rodzice": "martin-i-karoline",
+        "ur": "1894",
+        "ur_miejsce": "Pożdżenice",
+        "zm": "1985",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Kautz"
+          ],
+          [
+            "Akt urodzenia",
+            "nr 42/1894, parafia ewangelicka Pożdżenice"
+          ],
+          [
+            "W indeksie",
+            "Marta Schlifke"
+          ]
+        ],
+        "uwaga": "Akt urodzenia według indeksu Geneteki, rok śmierci i nazwisko po mężu według MyHeritage."
+      },
+      "dzieci": [],
+      "tresc": [],
+      "kolejnosc": [
+        "ona",
+        "on"
+      ]
+    },
+    {
+      "id": "lydia-schliefke",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "on": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "ona": {
+        "imie": "Lydia",
+        "nazwisko": "Schliefke",
+        "ojciec": "Martin Schliefke",
+        "matka": "Karoline z d. Schulz",
+        "rodzice": "martin-i-karoline",
+        "ur": "1896",
+        "ur_miejsce": "Pożdżenice",
+        "zm": "1896",
+        "zm_miejsce": "Pożdżenice",
+        "fakty": [
+          [
+            "Akt urodzenia",
+            "nr 37/1896, parafia ewangelicka Pożdżenice"
+          ],
+          [
+            "Akt zgonu",
+            "nr 25/1896, parafia ewangelicka Pożdżenice"
+          ],
+          [
+            "W indeksie",
+            "Lidia Schlifke"
+          ]
+        ],
+        "uwaga": "Dane według indeksów Geneteki. Lata to roczniki aktów."
+      },
+      "dzieci": [],
+      "tresc": [],
+      "kolejnosc": [
+        "ona",
+        "on"
+      ]
+    },
+    {
+      "id": "olga-schliefke",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "on": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "ona": {
+        "imie": "Olga",
+        "nazwisko": "Schliefke",
+        "ojciec": "Martin Schliefke",
+        "matka": "Karoline z d. Schulz",
+        "rodzice": "martin-i-karoline",
+        "ur": "1898",
+        "ur_miejsce": "Wola Pożdżenicka",
+        "zm": "1901",
+        "zm_miejsce": "Pożdżenice",
+        "fakty": [
+          [
+            "Akt urodzenia",
+            "nr 27/1898, parafia ewangelicka Pożdżenice"
+          ],
+          [
+            "Akt zgonu",
+            "nr 3/1901, parafia ewangelicka Pożdżenice"
+          ],
+          [
+            "W indeksie",
+            "Schlifke"
+          ]
+        ],
+        "uwaga": "Dane według indeksów Geneteki. Lata to roczniki aktów."
+      },
+      "dzieci": [],
+      "tresc": [],
+      "kolejnosc": [
+        "ona",
+        "on"
+      ]
+    },
+    {
+      "id": "maria-schliefke",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "on": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "ona": {
+        "imie": "Maria",
+        "nazwisko": "Schliefke",
+        "ojciec": "Martin Schliefke",
+        "matka": "Karoline z d. Schulz",
+        "rodzice": "martin-i-karoline",
+        "ur": "1900",
+        "ur_miejsce": "Wola Pożdżenicka",
+        "zm": "1902",
+        "zm_miejsce": "Nowa Wola",
+        "fakty": [
+          [
+            "Akt urodzenia",
+            "nr 4/1901, parafia ewangelicka Pożdżenice"
+          ],
+          [
+            "Akt zgonu",
+            "nr 6/1902, parafia ewangelicka Pożdżenice"
+          ],
+          [
+            "W indeksie",
+            "Schlifke"
+          ]
+        ],
+        "uwaga": "Rok urodzenia według MyHeritage, numery aktów i miejscowości według indeksów Geneteki."
+      },
+      "dzieci": [],
+      "tresc": [],
+      "kolejnosc": [
+        "ona",
+        "on"
+      ]
+    },
+    {
+      "id": "alexander-schliefke",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "on": {
+        "imie": "Alexander",
+        "nazwisko": "Schliefke",
+        "ojciec": "Martin Schliefke",
+        "matka": "Karoline z d. Schulz",
+        "rodzice": "martin-i-karoline",
+        "ur": "1905",
+        "ur_miejsce": "Trząs",
+        "zm": "1970",
+        "fakty": [
+          [
+            "Akt urodzenia",
+            "nr 46/1905, parafia ewangelicka Pożdżenice"
+          ],
+          [
+            "W indeksie",
+            "Aleksander Schliefke"
+          ]
+        ],
+        "uwaga": "Akt urodzenia według indeksu Geneteki, rok śmierci według MyHeritage."
       },
       "ona": {
         "imie": "",
