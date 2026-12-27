@@ -45,7 +45,7 @@
         "fakty": [
           [
             "Zawód",
-            "sklepikarz, kupiec"
+            "sklepikarz, kupiec, gospodarz"
           ],
           [
             "Mieszkał",
@@ -56,7 +56,7 @@
             "Kulisch"
           ]
         ],
-        "uwaga": "Rok urodzenia według nagrobka. W indeksie ślubu córki Emilii: Emil Mieczysław."
+        "uwaga": "Rok urodzenia według nagrobka. W akcie ślubu córki Emilii: Emil Mieczysław."
       },
       "ona": {
         "imie": "Władysława",
@@ -69,7 +69,7 @@
           ],
           [
             "W aktach",
-            "Frisewitte, Fryzewicz, Fresewit"
+            "Frisewitte, Fryzewicz, Fresewit, Frösewitte"
           ]
         ],
         "uwaga": "Rok urodzenia i nazwisko panieńskie według nagrobka. W każdym akcie nazwisko zapisano inaczej."
@@ -220,8 +220,16 @@
             "85 lat"
           ],
           [
+            "Ślub",
+            "1 grudnia 1934, Bełchatów"
+          ],
+          [
             "Nazwisko po mężu",
             "Kimmer"
+          ],
+          [
+            "Wyznanie",
+            "ewangelicko-augsburskie"
           ]
         ]
       },
@@ -229,8 +237,24 @@
         "imie": "Paweł",
         "nazwisko": "Kimmer",
         "ojciec": "Józef Kimmer",
-        "matka": "Apolonia z d. Fresewitt",
-        "uwaga": "Rodzice według indeksu ślubu w Genetece, gdzie nazwisko panieńskie matki ma znak zapytania."
+        "matka": "Apolonia z d. Frezewite",
+        "uwaga": "Rok urodzenia wyliczony z wieku w akcie ślubu. Według dopisku w akcie: Paweł Wacław.",
+        "ur": "ok. 1895",
+        "ur_miejsce": "Zelów",
+        "fakty": [
+          [
+            "Ślub",
+            "1 grudnia 1934, Bełchatów"
+          ],
+          [
+            "Mieszkał",
+            "Zelów"
+          ],
+          [
+            "Wyznanie",
+            "ewangelicko-reformowane"
+          ]
+        ]
       },
       "dzieci": [],
       "tresc": [
@@ -260,19 +284,30 @@
         },
         {
           "tytul": "Ślub",
-          "lata": "1934",
+          "lata": "1 grudnia 1934",
           "historie": [
             {
-              "tytul": "Emilia i Paweł",
+              "tytul": "Akt ślubu Emilii i Pawła",
               "elementy": [
                 {
-                  "akapit": "Emilia Kulisz i Paweł Kimmer pobrali się w 1934 roku. Ślub zapisano w parafii ewangelicko-augsburskiej w Bełchatowie, akt nr 50. W indeksie rodzice Emilii to Emil Mieczysław i Władysława Frösewitte, a rodzice Pawła to Józef i Apolonia Fresewitt. Przy obu nazwiskach panieńskich indeks ma znak zapytania."
+                  "zdjecie": {
+                    "plik": "skany/emilia-i-pawel-akt-slubu-1934.jpg",
+                    "podpis": "Akt ślubu Emilii i Pawła z podpisami nowożeńców i świadków",
+                    "zrodlo": "Parafia ewangelicko-augsburska Bełchatów, akt nr 50/1934",
+                    "szeroko": true
+                  }
                 },
                 {
-                  "przypis": {
-                    "etykieta": "Źródło:",
-                    "tekst": "Geneteka, indeks małżeństw, Bełchatów (ewang.-augsb.), rok 1934, akt 50"
-                  }
+                  "akapit": "Emilia i Paweł pobrali się 1 grudnia 1934 roku w kościele ewangelicko-augsburskim w Bełchatowie. Akt spisano o godzinie osiemnastej."
+                },
+                {
+                  "akapit": "Paweł Wacław Kimmer, kawaler, lat 39, urodził się w Zelowie i tam mieszkał. Był synem Józefa i Apolonii z domu Frezewite, wyznania ewangelicko-reformowanego. Imię Wacław dopisano na końcu aktu."
+                },
+                {
+                  "akapit": "Emilia Kulisch, panna, lat 24, urodzona w Zelowie, mieszkała przy rodzicach, gospodarzach w Wadlewie. W akcie jej rodzice to Emil Mieczysław i Władysława z domu Frösewitte. Była wyznania ewangelicko-augsburskiego."
+                },
+                {
+                  "akapit": "Świadkami byli Konstanty Walta, obywatel Zelowa, lat 42, i Leon Kulisch, gospodarz z Wadlewa, lat 47. Zapowiedzi ogłoszono w Bełchatowie i w kościele ewangelicko-reformowanym w Zelowie, począwszy od 11 listopada. Nowożeńcy nie zawarli umowy przedślubnej. Emilia podpisała się jako Emilja Kulisz, a świadek jako Leon Kulisz."
                 }
               ]
             }
