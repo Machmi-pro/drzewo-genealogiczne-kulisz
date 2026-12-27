@@ -368,6 +368,29 @@
       "przeklad": [
         "44. Dnia 28 lipca pochowano w Lubowie wolnego gospodarza Christiana Kohlischa, który zmarł 26 tego miesiąca na szkarlatynę w wieku 53 lat."
       ]
+    },
+    "amalia-pospiech-1863": {
+      "jezyk": "polski",
+      "oryginal": [
+        "N. 71.",
+        "Działo się we wsi i Gminie Zelowie Powiecie Sieradzkim Gubernii Warszawskiej dnia czternastego/dwudziestego szóstego Maja tysiąc ośmset sześćdziesiątego trzeciego roku o godzinie dziesiątej z rana. Stawił się Józef Pospiech, gospodarz w Zelowie zamieszkały lat trzydzieści siedm liczący, w obecności Karola Gąsiorowskiego, fabrykanta tkackiego lat dwadzieścia trzy, tudzież Karola Niewieczerzała gospodarza lat trzydzieści siedm liczących w Zelowie zamieszkałych i okazał nam dziecię płci żeńskiej urodzone w Zelowie dnia jedenastego/dwudziestego trzeciego Maja roku bieżącego o godzinie ósmej wieczór z iego małżonki Maryi z Gąsiorowskich lat trzydzieści trzy liczącej. Dziecięciu temu na chrzcie świętym odbytym w dniu dzisiejszym nadane zostało imię Amalia, a rodzicami chrzestnemi byli Karol Gąsiorowski, Karol Niewieczerzał i Anna z Gąsiorowskich Hajkowa. Akt ten stawaiącemu i świadkom przeczytany przez świadków podpisany został. Stawaiący Józef Pospiech pisać nie umie."
+      ]
+    },
+    "jozef-i-marianna-1858": {
+      "jezyk": "polski",
+      "oryginal": [
+        "N. 14.",
+        "Działo się we wsi i Gminie Zelowie Powiecie Sieradzkim Gubernii Warszawskiej dnia pierwszego/trzynastego Lipca tysiąc ośmset pięćdziesiątego ósmego roku o godzinie czwartej z południa.",
+        "Wiadomo czyniemy że w przytomności świadków Pawła Stamy gospodarza lat pięćdziesiąt dziewięć, tudzież Jana Zalskiego tkacza lat czterdzieści dwa liczących w Zelowie zamieszkałych na dniu dzisiejszym zawarte zostało religijnie małżeństwo między Józefem Pospiechem młodzianem, rolnikiem w Zelowie zamieszkałym urodzonym na pustkowiu Veronikenpol Okręgu Ostrzeszowskim w Szląsku z zmarłego już Józefa i żyjącej Anny z Jelonków małżonków Pospiechów rolników na pustkowiu Veronikenpol w Szląsku zamieszkałych lat trzydzieści dwa mającym, a Maryanną z Gąsiorowskich Pospiechową wdową po zmarłym iej małżonku Pawle Pospiechu od dnia trzeciego/piętnastego Lipca tysiąc ośmset pięćdziesiątego siódmego roku wedle ksiąg cywilno-kościelnych parafii Ewangelicko-Reformowanej Zelowskiej, rolniczką w Zelowie zamieszkałą urodzoną w Zelowie z zmarłego już Józefa i żyjącej Elżbiety z Jersaków małżonków Gąsiorowskich fabrykantów tkackich w Zelowie zamieszkałych lat dwadzieścia dziewięć liczącą. Małżeństwo to poprzedziły trzy zapowiedzie w dniach piętnastego/dwudziestego siódmego Czerwca, dwudziestego drugiego Czerwca/czwartego Lipca i dwudziestego dziewiątego Czerwca/jedenastego Lipca roku bieżącego w kościele parafialnym Ewangelicko-Reformowanym w Zelowie. Tamowanie małżeństwa nie zaszło. Małżonkowie nowi oświadczaią iż nie zawarli umowy przedślubnej. Akt ten stawaiącym i świadkom przeczytany przez nowo zaślubioną Maryannę z Gąsiorowskich Pospiechową podpisany został. Nowo zaślubiony Józef Pospiech tudzież świadkowie pisać nie umieią."
+      ]
+    },
+    "pawel-i-marianna-1845": {
+      "jezyk": "polski",
+      "oryginal": [
+        "N. 15.",
+        "Działo się we wsi i Gminie Zelowie Powiecie Sieradzkim Gubernii Warszawskiej dnia szóstego/osmnastego Listopada tysiąc ośmset czterdziestego piątego roku o godzinie trzeciej z południa.",
+        "Wiadomo czyniemy że w przytomności świadków Jana Cejnara, majstra professyi stolarskiej, lat trzydzieści ośm, i Pawła Jelonka, stryjecznego brata niżej wymienionego Pawła Pospiecha, gospodarza, lat trzydzieści pięć liczących, w Zelowie zamieszkałych na dniu dzisiejszym zawarte zostało religijnie małżeństwo między Pawłem Pospiech, młodzianem, rolnikiem we wsi Kucowie zamieszkałym, urodzonym we wsi Kuczowie z zmarłego Jerzego Pospiecha, gospodarza rolnego i żyjącej małżonki iego Maryanny z Jelonków we wsi Kucowie zamieszkałej, lat osmnaście liczącym, a panną Maryanną Gąsiorowską, najstarszą córką Józefa i Elżbiety z Jersaków małżonków Gąsiorowskich, fabrykantów gospodarzów w Zelowie zamieszkałych, lat szesnaście liczącą w Zelowie zrodzoną dnia trzydziestego Października tysiąc ośmset dwudziestego dziewiątego roku wedle aktu urodzenia iej w księdze cywilno kościelnej na miej- [dalszy ciąg aktu na następnej stronie, której na skanie nie ma]"
+      ]
     }
   },
   "pary": [
@@ -556,7 +579,7 @@
         "zm": "1945",
         "zm_data": "18 listopada 1945",
         "ojciec": "Julian Frezewitte",
-        "matka": "Amalia z d. Pospieszył",
+        "matka": "Amalia z d. Pospiech",
         "rodzice": "julian-i-amalia"
       },
       "lista_dzieci": [
@@ -1055,7 +1078,7 @@
       },
       "ona": {
         "imie": "Amalia",
-        "nazwisko": "Pospieszył",
+        "nazwisko": "Pospiech",
         "fakty": [
           [
             "Ślub",
@@ -1075,15 +1098,16 @@
           ],
           [
             "W aktach",
-            "Pospiszył"
+            "Pospiech; w akcie ślubu Pospiszył"
           ]
         ],
-        "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (16 lat).",
-        "ur": "ok. 1863",
+        "uwaga": "Data i miejsce urodzenia według aktu urodzenia.",
+        "ur": "1863",
         "ur_miejsce": "Zelów",
-        "ojciec": "Józef Pospieszył",
-        "matka": "Maria z d. Gąsiorowska",
-        "rodzice": "jozef-i-maria"
+        "ojciec": "Józef Pospiech",
+        "matka": "Marianna z d. Gąsiorowska",
+        "rodzice": "jozef-i-marianna",
+        "ur_data": "23 maja 1863"
       },
       "lista_dzieci": [
         {
@@ -1129,6 +1153,34 @@
         }
       ],
       "tresc": [
+        {
+          "tytul": "Narodziny Amalii",
+          "lata": "1863",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Amalii",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/amalia-akt-urodzenia-1863.jpg",
+                    "podpis": "Akt urodzenia Amalii, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-reformowana Zelów, akt nr 71/1863",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Amalia urodziła się w Zelowie 23 maja 1863 roku (11 maja starego stylu) o ósmej wieczorem, a ochrzczono ją trzy dni później. Ojciec, gospodarz Józef Pospiech, miał 37 lat, a matka, Maria z domu Gąsiorowska, 33."
+                },
+                {
+                  "akapit": "Rodzicami chrzestnymi byli Karol Gąsiorowski, Karol Niewieczerzał i Anna Hajkowa z domu Gąsiorowska."
+                },
+                {
+                  "akt": "amalia-pospiech-1863"
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Ślub",
           "lata": "18 listopada 1879",
@@ -2183,11 +2235,198 @@
       "tresc": []
     },
     {
-      "id": "jozef-i-maria",
+      "id": "jozef-i-marianna",
       "pokolenie": 4,
       "on": {
         "imie": "Józef",
-        "nazwisko": "Pospieszył",
+        "nazwisko": "Pospiech",
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik, gospodarz"
+          ],
+          [
+            "Ślub",
+            "13 lipca 1858, Zelów"
+          ],
+          [
+            "Mieszkał",
+            "Zelów (1858–1879)"
+          ],
+          [
+            "W akcie z 1879",
+            "Pospiszył"
+          ]
+        ],
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (32 lata).",
+        "ur": "ok. 1826",
+        "ur_miejsce": "Veronikenpol, okręg ostrzeszowski",
+        "ojciec": "Józef Pospiech",
+        "matka": "Anna z d. Jelonek",
+        "rodzice": "jozef-i-anna"
+      },
+      "ona": {
+        "imie": "Marianna",
+        "nazwisko": "Gąsiorowska",
+        "fakty": [
+          [
+            "Pierwszy ślub",
+            "18 listopada 1845, Zelów (Paweł Pospiech)"
+          ],
+          [
+            "Drugi ślub",
+            "13 lipca 1858, Zelów"
+          ],
+          [
+            "Mieszkała",
+            "Zelów"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Pospiech"
+          ],
+          [
+            "W aktach",
+            "Maryanna, Marya"
+          ]
+        ],
+        "uwaga": "Data urodzenia według aktu pierwszego ślubu.",
+        "ur": "1829",
+        "ur_data": "30 października 1829",
+        "ur_miejsce": "Zelów",
+        "ojciec": "Józef Gąsiorowski",
+        "matka": "Elżbieta z d. Jersak",
+        "rodzice": "jozef-i-elzbieta"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Amalia",
+          "strona": "julian-i-amalia",
+          "opis": "ur. 23 maja 1863, Zelów; po mężu Frezewitte"
+        },
+        {
+          "grupa": "Rodzeństwo Amalii według indeksu Geneteka"
+        },
+        {
+          "imie": "Karol",
+          "opis": "ur. 1858"
+        },
+        {
+          "imie": "Maria",
+          "opis": "ur. 1860, zm. 1876"
+        },
+        {
+          "imie": "Anna",
+          "opis": "ur. 1861"
+        },
+        {
+          "imie": "Józef",
+          "opis": "ur. 1865, zm. 1866"
+        },
+        {
+          "imie": "Bronisława",
+          "opis": "ur. 1867"
+        },
+        {
+          "imie": "Józef",
+          "opis": "ur. 1868, zm. 1869"
+        },
+        {
+          "imie": "Julia",
+          "opis": "ur. 1871, zm. 1871"
+        },
+        {
+          "imie": "Julia",
+          "opis": "zm. 1873"
+        },
+        {
+          "grupa": "Dzieci Marianny z pierwszego małżeństwa, z Pawłem Pospiechem (Geneteka)"
+        },
+        {
+          "imie": "Elżbieta",
+          "opis": "ur. 1847"
+        },
+        {
+          "imie": "Józef",
+          "opis": "ur. 1849, zm. 1856"
+        },
+        {
+          "imie": "Karolina",
+          "opis": "ur. 1851, zm. 1896; po mężu Smetana"
+        },
+        {
+          "imie": "Wilhelm",
+          "opis": "ur. 1854, zm. 1855"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Pierwsze małżeństwo Marianny",
+          "lata": "1845–1857",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Akt ślubu Pawła i Marianny",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/pawel-i-marianna-akt-slubu-1845.jpg",
+                    "podpis": "Akt ślubu Pawła Pospiecha i Marianny Gąsiorowskiej, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-reformowana Zelów, akt nr 15/1845",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Marianna, najstarsza córka Józefa Gąsiorowskiego i Elżbiety z domu Jersak, wyszła za Pawła Pospiecha 18 listopada 1845 roku (6 listopada starego stylu). Miała 16 lat, a Paweł 18. Był rolnikiem w Kucowie, synem Jerzego Pospiecha i Marianny z domu Jelonek."
+                },
+                {
+                  "akapit": "Świadkami byli Jan Cejnar, mistrz stolarski, i Paweł Jelonek, brat stryjeczny pana młodego. Paweł Pospiech zmarł 15 lipca 1857 roku."
+                },
+                {
+                  "akt": "pawel-i-marianna-1845"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Ślub",
+          "lata": "13 lipca 1858",
+          "historie": [
+            {
+              "tytul": "Akt ślubu Józefa i Marianny",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/jozef-i-marianna-akt-slubu-1858.jpg",
+                    "podpis": "Akt ślubu Józefa i Marianny, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-reformowana Zelów, akt nr 14/1858",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Józef ożenił się z Marianną, wdową po Pawle Pospiechu, 13 lipca 1858 roku (1 lipca starego stylu) o czwartej po południu w Zelowie. Miał 32 lata i urodził się na pustkowiu Veronikenpol w okręgu ostrzeszowskim, jako syn Józefa Pospiecha i Anny z domu Jelonek. Marianna miała 29 lat."
+                },
+                {
+                  "akapit": "Świadkami byli Paweł Stama, gospodarz, i Jan Zalski, tkacz. Akt podpisała tylko Marianna."
+                },
+                {
+                  "akt": "jozef-i-marianna-1858"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jozef-i-anna",
+      "pokolenie": 5,
+      "podtytul": "rodzice Józefa Pospiecha",
+      "on": {
+        "imie": "Józef",
+        "nazwisko": "Pospiech",
+        "zm": "przed 1858",
         "fakty": [
           [
             "Zawód",
@@ -2195,35 +2434,75 @@
           ],
           [
             "Mieszkał",
-            "Zelów (1879)"
-          ],
-          [
-            "W akcie",
-            "Pospiszył"
+            "pustkowie Veronikenpol"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu córki Amalii z 1879 roku."
+        "uwaga": "Dane według aktu ślubu syna Józefa z 1858 roku."
       },
       "ona": {
-        "imie": "Maria",
-        "nazwisko": "Gąsiorowska",
+        "imie": "Anna",
+        "nazwisko": "Jelonek",
         "fakty": [
           [
             "Mieszkała",
-            "Zelów (1879)"
+            "pustkowie Veronikenpol (1858)"
           ],
           [
             "Nazwisko po mężu",
-            "Pospieszył"
+            "Pospiech"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu córki Amalii z 1879 roku."
+        "uwaga": "Dane według aktu ślubu syna Józefa z 1858 roku."
       },
       "lista_dzieci": [
         {
-          "imie": "Amalia",
-          "strona": "julian-i-amalia",
-          "opis": "ur. ok. 1863, Zelów; po mężu Frezewitte"
+          "imie": "Józef",
+          "strona": "jozef-i-marianna",
+          "opis": "ur. ok. 1826, Veronikenpol"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "jozef-i-elzbieta",
+      "pokolenie": 5,
+      "podtytul": "rodzice Marianny Pospiech z d. Gąsiorowskiej",
+      "on": {
+        "imie": "Józef",
+        "nazwisko": "Gąsiorowski",
+        "zm": "przed 1858",
+        "fakty": [
+          [
+            "Zawód",
+            "fabrykant tkacki, gospodarz"
+          ],
+          [
+            "Mieszkał",
+            "Zelów"
+          ]
+        ],
+        "uwaga": "Dane według aktów ślubu córki Marianny z 1845 i 1858 roku."
+      },
+      "ona": {
+        "imie": "Elżbieta",
+        "nazwisko": "Jersak",
+        "fakty": [
+          [
+            "Mieszkała",
+            "Zelów (1845, 1858)"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Gąsiorowska"
+          ]
+        ],
+        "uwaga": "Dane według aktów ślubu córki Marianny z 1845 i 1858 roku."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Marianna",
+          "strona": "jozef-i-marianna",
+          "opis": "ur. 30 października 1829, Zelów; po mężu Pospiech"
         }
       ],
       "tresc": []
