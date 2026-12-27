@@ -156,6 +156,16 @@
         "Ks. Gustaw Ludwik Schwarz, Pastor"
       ],
       "uwaga": "Odczyt nazwiska Tonn jest niepewny. Końcówki wyrazów podano w dzisiejszej pisowni."
+    },
+    "michal-1929": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Nr 67. Wadlew.",
+        "Działo się w Bełchatowie dnia dwunastego grudnia tysiąc dziewięćset dwudziestego dziewiątego roku, o godzinie drugiej po południu. Stawili się Wilhelm Wojnowski, robotnik z Wadlewa, lat siedemdziesiąt, i Ludwik Szrajber, robotnik ze Stoków, lat czterdzieści liczący, i oświadczyli Nam, iż w Wadlewie dnia wczorajszego, o godzinie jedenastej przed południem, zmarł, w Łobudzicach w powiecie Sieradzkim urodzony, przynależny do gminy Wadlew, Jan-Michał Kulisch, lat ośmdziesiąt sześć liczący, rolnik w Wadlewie zamieszkały, syn Krystjana i Anny-Elżbiety z domu Kruschel, zmarłych małżonków Kulisch, pozostawiwszy owdowiałą małżonkę Wilhelminę z domu Kwast.",
+        "Po naocznem przekonaniu się o zejściu Jana-Michała Kulisch, akt ten stawającym przeczytany, przez Nas i przez nich podpisany został.",
+        "Urzędnik Stanu Cywilnego [podpis nieczytelny]",
+        "Podpisy: Wilhelm Wojnowski, Ludwik Szrajber"
+      ]
     }
   },
   "pary": [
@@ -671,7 +681,7 @@
         "nazwisko": "Kulisz",
         "ur": "1843",
         "zm": "1929",
-        "uwaga": "Rok urodzenia zgodny z wiekiem w akcie ślubu (21 lat i 5 miesięcy), rok śmierci według indeksu w Genetece.",
+        "uwaga": "Rok urodzenia zgodny z wiekiem w akcie ślubu (21 lat i 5 miesięcy) i w akcie zgonu (86 lat).",
         "fakty": [
           [
             "Ślub",
@@ -683,7 +693,7 @@
           ],
           [
             "Mieszkał",
-            "Stoki (1865)"
+            "Stoki (1865), Wadlew (1929)"
           ],
           [
             "Wyznanie",
@@ -694,14 +704,16 @@
             "Jan Michał Kulsch"
           ],
           [
-            "Akt zgonu",
-            "nr 67/1929, parafia ewangelicko-augsburska Bełchatów, miejscowość Wadlew (indeks w Genetece)"
+            "W akcie zgonu",
+            "Jan Michał Kulisch"
           ]
         ],
         "ur_miejsce": "Łobudzice",
         "ojciec": "Krystian Kulisz",
         "matka": "Anna Elżbieta z d. Kruschel",
-        "rodzice": "krystian-i-anna-elzbieta"
+        "rodzice": "krystian-i-anna-elzbieta",
+        "zm_data": "11 grudnia 1929",
+        "zm_miejsce": "Wadlew"
       },
       "ona": {
         "imie": "Wilhelmina",
@@ -796,6 +808,31 @@
                 },
                 {
                   "akt": "michal-i-wilhelmina-1865"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Śmierć",
+          "lata": "11 grudnia 1929",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Michała",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/michal-akt-zgonu-1929.jpg",
+                    "podpis": "Akt zgonu Michała Kulisza, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-augsburska Bełchatów, akt nr 67/1929",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Michał zmarł w Wadlewie 11 grudnia 1929 roku o jedenastej przed południem. Miał 86 lat i był rolnikiem. Zostawił żonę Wilhelminę. Zgon zgłosili dzień później w Bełchatowie Wilhelm Wojnowski, robotnik z Wadlewa, lat 70, i Ludwik Szrajber, robotnik ze Stoków, lat 40."
+                },
+                {
+                  "akt": "michal-1929"
                 }
               ]
             }
@@ -915,7 +952,7 @@
         {
           "imie": "Michał",
           "strona": "michal-i-wilhelmina",
-          "opis": "ur. 1843, Łobudzice, zm. 1929"
+          "opis": "ur. 1843, Łobudzice, zm. 11 grudnia 1929, Wadlew"
         },
         {
           "imie": "Ferdynand",
