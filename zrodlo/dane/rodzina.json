@@ -17,7 +17,9 @@
     "2.5": "Rodzeństwo pokolenia 2",
     "3": "Pokolenie 3",
     "4": "Pokolenie 4",
-    "5": "Pokolenie 5"
+    "5": "Pokolenie 5",
+    "6": "Pokolenie 6",
+    "7": "Pokolenie 7"
   },
   "akty": {
     "reinhold-i-johanna-1907": {
@@ -282,10 +284,11 @@
       "jezyk": "polski",
       "oryginal": [
         "47. Olędry Fułkowskie.",
-        "Roku Tysiącznego Ośmsetnego Dziesiątego, Dnia siódmego Miesiąca Grudnia o godzinie trzeciej po południu. Przed Nami Proboszczem Kałowskim sprawującym obowiązki Urzędnika Stanu Cywilnego, Gminy Kałowskiej, Powiatu Zgierskiego, w Departamencie Warszawskim, stawił się Georg Kulisch Ewangelik Kolonista lat dwadzieścia pięć liczący zamieszkały na Kolonii Fułkoskiej w Gminie Kałowskiej położonej, i okazał Nam dziecię płci Męskiej, które urodziło się w domu Jego pod numerem piątym, na dniu trzydziestym Miesiąca Listopada, roku bieżącego o godzinie trzeciej po południu, Oświadczając, iż jest spłodzone z niego i Maryanny Szulcówny lat szesnaście mającej Jego Małżonki i że życzeniem Jego jest nadać mu Imię Christian. Po uczynieniu powyższego oświadczenia i okazania Dziecięcia w przytomności",
-        "[dalszego ciągu aktu nie ma na skanie]"
+        "Roku Tysiącznego Ośmsetnego Dziesiątego, Dnia siódmego Miesiąca Grudnia o godzinie trzeciej po południu. Przed Nami Proboszczem Kałowskim sprawującym obowiązki Urzędnika Stanu Cywilnego, Gminy Kałowskiej, Powiatu Zgierskiego, w Departamencie Warszawskim, stawił się Georg Kulisch Ewangelik Kolonista lat dwadzieścia pięć liczący zamieszkały na Kolonii Fułkoskiej w Gminie Kałowskiej położonej, i okazał Nam dziecię płci Męskiej, które urodziło się w domu Jego pod numerem piątym, na dniu trzydziestym Miesiąca Listopada, roku bieżącego o godzinie trzeciej po południu, Oświadczając, iż jest spłodzone z niego i Maryanny Szulcówny lat szesnaście mającej Jego Małżonki i że życzeniem Jego jest nadać mu Imię Christian. Po uczynieniu powyższego oświadczenia i okazania Dziecięcia w przytomności Wojciecha Szulca Kolonisty żeniatego lat czterdzieści liczącego Dziada urodzonego Dziecięcia zamieszkałego na Kolonii Fułkowskiej w Gminie Kałowskiej, tudzież Wojciecha Szulca Pradziadka urodzonego Dziecięcia żeniatego zamieszkałego na komornym w Kolonii Fułkowskiej w Gminie Kałowskiej położonej który rok sześćdziesiąty drugi skończył.",
+        "Akt niniejszy urodzenia został stawającym przeczytany i przez nas podpisany, stawający pisać nie umieją.",
+        "Ksiądz Alberyk Wojciechowski Proboszcz Kałowski sprawujący obowiązki Urzędnika Stanu Cywilnego"
       ],
-      "uwaga": "Skan kończy się w połowie aktu, przed nazwiskami świadków. Końcówki wyrazów podano w dzisiejszej pisowni."
+      "uwaga": "Końcówki wyrazów podano w dzisiejszej pisowni."
     }
   },
   "pary": [
@@ -1151,7 +1154,15 @@
                 {
                   "zdjecie": {
                     "plik": "skany/krystian-kulisz-akt-urodzenia-1810.jpg",
-                    "podpis": "Początek aktu urodzenia Krystiana, w języku polskim",
+                    "podpis": "Akt urodzenia Krystiana, w języku polskim, strona pierwsza",
+                    "zrodlo": "Parafia Kałów, akt nr 47/1810",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/krystian-kulisz-akt-urodzenia-1810-2.jpg",
+                    "podpis": "Akt urodzenia Krystiana, strona druga",
                     "zrodlo": "Parafia Kałów, akt nr 47/1810",
                     "szeroko": true
                   }
@@ -1161,6 +1172,9 @@
                 },
                 {
                   "akapit": "Ojciec, Georg, był kolonistą wyznania ewangelickiego i miał 25 lat. Matka, Marianna z domu Szulc, miała 16 lat. Olędry Fułkowskie to w późniejszych aktach Holendry Fułkowskie."
+                },
+                {
+                  "akapit": "Świadkami byli dziadek i pradziadek dziecka, obaj Wojciechowie Szulcowie z Olędrów Fułkowskich. Dziadek był kolonistą i miał 40 lat. Pradziadek skończył 62 lata i mieszkał na komornym."
                 },
                 {
                   "akt": "krystian-kulisz-1810"
@@ -1289,13 +1303,85 @@
             "Maryanna Szulcówna"
           ]
         ],
-        "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia syna Krystiana (16 lat)."
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia syna Krystiana (16 lat).",
+        "ojciec": "Wojciech Szulc",
+        "rodzice": "wojciech-szulc"
       },
       "lista_dzieci": [
         {
           "imie": "Krystian",
           "strona": "krystian-i-anna-elzbieta",
           "opis": "ur. 30 listopada 1810, Olędry Fułkowskie"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "wojciech-szulc",
+      "pokolenie": 6,
+      "podtytul": "dziadek Krystiana Kulisza",
+      "on": {
+        "imie": "Wojciech",
+        "nazwisko": "Szulc",
+        "ur": "ok. 1770",
+        "ojciec": "Wojciech Szulc",
+        "rodzice": "wojciech-szulc-starszy",
+        "fakty": [
+          [
+            "Zawód",
+            "kolonista"
+          ],
+          [
+            "Mieszkał",
+            "Olędry Fułkowskie (1810)"
+          ]
+        ],
+        "uwaga": "Dane według aktu urodzenia wnuka Krystiana z 1810 roku. Rok urodzenia obliczony z wieku (40 lat). Wojciech był wtedy żonaty, imienia żony akt nie podaje."
+      },
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Marianna",
+          "strona": "georg-i-marianna",
+          "opis": "ur. ok. 1794; po mężu Kulisz"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "wojciech-szulc-starszy",
+      "pokolenie": 7,
+      "podtytul": "pradziadek Krystiana Kulisza",
+      "on": {
+        "imie": "Wojciech",
+        "nazwisko": "Szulc",
+        "ur": "ok. 1748",
+        "fakty": [
+          [
+            "Mieszkał",
+            "Olędry Fułkowskie, na komornym (1810)"
+          ]
+        ],
+        "uwaga": "Dane według aktu urodzenia prawnuka Krystiana z 1810 roku. Rok urodzenia obliczony z wieku (ukończone 62 lata). Wojciech był wtedy żonaty, imienia żony akt nie podaje."
+      },
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Wojciech",
+          "strona": "wojciech-szulc",
+          "opis": "ur. ok. 1770"
         }
       ],
       "tresc": []
