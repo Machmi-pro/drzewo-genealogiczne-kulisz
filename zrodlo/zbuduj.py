@@ -16,6 +16,7 @@ data = json.loads((SRC / "dane" / "rodzina.json").read_text(encoding="utf-8"))
 PARY = {p["id"]: p for p in data["pary"]}
 HOME = data["strona_glowna"]
 KOL = data.get("kolejnosc", ["ona", "on"])  # kto w parze jest pokazywany pierwszy
+def kol(p): return p.get("kolejnosc", KOL)  # para może mieć własną kolejność
 LINIE = data["linie"]  # podpisy linii: "her" (jej przodkowie), "his" (jego przodkowie)
 GEN = data["pokolenia"]
 SITE = data["rodzina"]
@@ -49,7 +50,7 @@ for p in data["pary"]:
 def expand(level):
     for pid in [i for i in order if PARY[i]["pokolenie"] == level]:
         p = PARY[pid]
-        for who, s in ((w, {"ona": "her", "on": "his"}[w]) for w in KOL):
+        for who, s in ((w, {"ona": "her", "on": "his"}[w]) for w in kol(p)):
             parent = p[who].get("rodzice")
             if parent in PARY and parent not in side:
                 walk(parent, s if level == 1 else side[pid])
@@ -62,9 +63,9 @@ for p in data["pary"]:
 
 def full(o): return f'{o["imie"]} {o["nazwisko"]}'
 def couple_name(p):
-    a, b = (p[w]["imie"] for w in KOL)
-    if not a: return full(p[KOL[1]]).strip()  # strona jednej osoby
-    if not b: return full(p[KOL[0]]).strip()
+    a, b = (p[w]["imie"] for w in kol(p))
+    if not a: return full(p[kol(p)[1]]).strip()  # strona jednej osoby
+    if not b: return full(p[kol(p)[0]]).strip()
     return f"{a} i {b}"
 def years(o):
     if not o.get("ur") and not o.get("zm"): return ""
@@ -132,7 +133,7 @@ def tile_icons(pid):
 def home(): return "index.html"
 def url(pid): return home() if pid == HOME else f"{pid}.html"
 def tile_name(p):
-    names = [e(full(p[w]).strip()) for w in KOL if p[w].get("imie")]
+    names = [e(full(p[w]).strip()) for w in kol(p) if p[w].get("imie")]
     return "<br>i ".join(names)
 def nav(current):
     tiers = []
@@ -149,7 +150,7 @@ def nav(current):
             zm, ico = tile_icons(pid)
             if ico: cls += " ic"
             tiles.append(f'<a class="{cls}" href="{href}"{zm}{ac}><span class="nm">{tile_name(p)}</span>'
-                         f'<span class="yr">{" · ".join(y for y in (years(p[w]) for w in KOL) if y)}</span>'
+                         f'<span class="yr">{" · ".join(y for y in (years(p[w]) for w in kol(p)) if y)}</span>'
                          f'{f"<span class=side>{s}</span>" if s else ""}{ico}</a>')
         tiers.append(f'<section><h2 class="gen">{e(GEN[str(g)])}</h2><div class="tiles">{"".join(tiles)}</div></section>')
     tc = current == "drzewo"
@@ -277,7 +278,7 @@ def couple_page(p):
     title = couple_name(p)
     kids = ""
     nxt = []
-    for who in KOL:
+    for who in kol(p):
         o = p[who]; rp = o.get("rodzice")
         if rp in PARY:
             nxt.append(f'<a href="{rp}.html"><span class="label">Rodzice: {e(full(o))}</span><strong>{e(couple_name(PARY[rp]))}</strong></a>')
@@ -339,7 +340,7 @@ def couple_page(p):
     <h1>{e(title)}</h1>
     {f'<p class="sub">{e(p["podtytul"])}</p>' if p.get("podtytul") else ""}
   </header>
-  <section class="pair" aria-label="{e(title)}">{"".join(person(p[w], w == "ona") for w in KOL)}</section>
+  <section class="pair" aria-label="{e(title)}">{"".join(person(p[w], w == "ona") for w in kol(p))}</section>
   {chapters_html}
   {kids_html}
   {after_html}
@@ -411,7 +412,7 @@ def t_kids(p, depth=0):
     if depth: return (n, f'<ul class="kn">{"".join(items)}</ul>')
     return f'<details class="tkids"><summary>Dzieci ({n})</summary><ul>{"".join(items)}</ul></details>'
 def _q(p):
-    names = [full(p[w]) for w in KOL]
+    names = [full(p[w]) for w in kol(p)]
     def walk_k(q, d=0):
         for k in _kids_src(q):
             if k.get("grupa"): continue
@@ -429,22 +430,22 @@ def t_person(p, o):
 _col, _next = {}, [0]
 def _place(pid):
     p = PARY[pid]
-    ups = [p[w].get("rodzice") for w in KOL if p[w].get("rodzice") in PARY]
+    ups = [p[w].get("rodzice") for w in kol(p) if p[w].get("rodzice") in PARY]
     for u in ups: _place(u)
     _col[pid] = sum(_col[u] for u in ups) / len(ups) if ups else _next[0]
     if not ups: _next[0] += 1
 _place(HOME)
 def v_block(pid):
     p = PARY[pid]
-    ups = " ".join(p[w]["rodzice"] for w in KOL if p[w].get("rodzice") in PARY)
+    ups = " ".join(p[w]["rodzice"] for w in kol(p) if p[w].get("rodzice") in PARY)
     return (f'<div class="vblock {side.get(pid) or "main"}" id="v-{pid}" data-gen="{int(p["pokolenie"])}" data-col="{_col[pid]}" '
-            f'data-up="{ups}" data-q="{_q(p)}" data-c="{e(" ".join(full(p[w]) for w in KOL))}"><div class="tnode">{"".join(t_person(p, p[w]) for w in KOL)}</div>{t_kids(p)}</div>')
+            f'data-up="{ups}" data-q="{_q(p)}" data-c="{e(" ".join(full(p[w]) for w in kol(p)))}"><div class="tnode">{"".join(t_person(p, p[w]) for w in kol(p))}</div>{t_kids(p)}</div>')
 def l_node(pid, label="", depth=0):
     p = PARY[pid]
     cls = side.get(pid) or "main"
-    ups = [(w, p[w].get("rodzice")) for w in KOL if p[w].get("rodzice") in PARY]
+    ups = [(w, p[w].get("rodzice")) for w in kol(p) if p[w].get("rodzice") in PARY]
     ppl = ""
-    for w in KOL:
+    for w in kol(p):
         if p[w].get("imie"):
             y = years(p[w])
             ppl += f'<span class="ln">{e(full(p[w]).strip())}{f" <small>{y}</small>" if y else ""}</span>'

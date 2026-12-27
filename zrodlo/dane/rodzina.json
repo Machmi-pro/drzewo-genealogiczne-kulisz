@@ -77,6 +77,7 @@
       "lista_dzieci": [
         {
           "imie": "Emilia",
+          "strona": "emilia-i-pawel",
           "opis": "ur. 24 września 1910, Zelów, zm. 25 sierpnia 1996; po mężu Kimmer"
         },
         {
@@ -115,19 +116,6 @@
                 },
                 {
                   "akapit": "Świadkami byli Adolf Kulisch, sklepikarz z Wadlewa, lat 33, i Aleksander Benke, rolnik z Pożdżenic, lat 30. Rodzicami chrzestnymi zostali Adolf Kulisch i Bronisława Frisewitte. Opóźnienie aktu wyjaśniono okolicznościami rodzinnymi."
-                },
-                {
-                  "akapit": "Według indeksu Geneteki Emilia wyszła w 1934 roku za Pawła Kimmera, syna Józefa i Apolonii Fresewitt (parafia ewangelicko-augsburska Bełchatów, akt nr 50)."
-                },
-                {
-                  "akapit": "Emilia Kimmer z domu Kulisz zmarła 25 sierpnia 1996 roku. Data urodzenia zapisana przy jej grobie, 24 września 1910 roku, zgadza się z aktem urodzenia."
-                },
-                {
-                  "przypis": {
-                    "etykieta": "Źródło:",
-                    "tekst": "Grób Emilii Kimmer z d. Kulisz (billiongraves.com)",
-                    "url": "https://billiongraves.com/grave/Emilia-Kimmer-Kulisz/44996161"
-                  }
                 }
               ]
             },
@@ -199,6 +187,111 @@
                       "Błogosławieni, którzy w […] umierają"
                     ],
                     "uwaga": "Zdjęcie jest nieostre, więc odczyt dziennych dat i dat śmierci jest niepewny. [?] oznacza nieczytelną cyfrę, […] słowo zasłonięte kwiatami."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emilia-i-pawel",
+      "pokolenie": 1.5,
+      "linia": "his",
+      "kolejnosc": [
+        "ona",
+        "on"
+      ],
+      "ona": {
+        "imie": "Emilia",
+        "nazwisko": "Kulisz",
+        "ur": "1910",
+        "ur_data": "24 września 1910",
+        "ur_miejsce": "Zelów",
+        "zm": "1996",
+        "zm_data": "25 sierpnia 1996",
+        "ojciec": "Mieczysław Kulisz",
+        "matka": "Władysława z d. Frezewitte",
+        "rodzice": "mieczyslaw-i-wladyslawa",
+        "fakty": [
+          [
+            "Wiek",
+            "85 lat"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Kimmer"
+          ]
+        ]
+      },
+      "on": {
+        "imie": "Paweł",
+        "nazwisko": "Kimmer",
+        "ojciec": "Józef Kimmer",
+        "matka": "Apolonia z d. Fresewitt",
+        "uwaga": "Rodzice według indeksu ślubu w Genetece, gdzie nazwisko panieńskie matki ma znak zapytania."
+      },
+      "dzieci": [],
+      "tresc": [
+        {
+          "tytul": "Dzieciństwo",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Emilii",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/emilia-akt-urodzenia-1910.jpg",
+                    "podpis": "Akt urodzenia Emilii, w języku rosyjskim",
+                    "zrodlo": "Parafia ewangelicka Pożdżenice, akt nr 51/1910",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Akt spisano 26 grudnia 1910 roku (13 grudnia według starego stylu) w Pożdżenicach. Stawił się Mieczysław Kulisch, sklepikarz mieszkający w Zelowie, lat 26, i okazał dziewczynkę urodzoną w Zelowie 24 września (11 września starego stylu) o czwartej po południu z jego żony Władysławy z domu Frisewitte, lat 24."
+                },
+                {
+                  "akapit": "Świadkami byli Adolf Kulisch, sklepikarz z Wadlewa, lat 33, i Aleksander Benke, rolnik z Pożdżenic, lat 30. Rodzicami chrzestnymi zostali Adolf Kulisch i Bronisława Frisewitte. Opóźnienie aktu wyjaśniono okolicznościami rodzinnymi."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Ślub",
+          "lata": "1934",
+          "historie": [
+            {
+              "tytul": "Emilia i Paweł",
+              "elementy": [
+                {
+                  "akapit": "Emilia Kulisz i Paweł Kimmer pobrali się w 1934 roku. Ślub zapisano w parafii ewangelicko-augsburskiej w Bełchatowie, akt nr 50. W indeksie rodzice Emilii to Emil Mieczysław i Władysława Frösewitte, a rodzice Pawła to Józef i Apolonia Fresewitt. Przy obu nazwiskach panieńskich indeks ma znak zapytania."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Geneteka, indeks małżeństw, Bełchatów (ewang.-augsb.), rok 1934, akt 50"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Miejsce pamięci",
+          "historie": [
+            {
+              "tytul": "Grób Emilii",
+              "elementy": [
+                {
+                  "akapit": "Emilia Kimmer z domu Kulisz zmarła 25 sierpnia 1996 roku. Data urodzenia zapisana przy jej grobie, 24 września 1910 roku, zgadza się z aktem urodzenia."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Grób Emilii Kimmer z d. Kulisz (billiongraves.com)",
+                    "url": "https://billiongraves.com/grave/Emilia-Kimmer-Kulisz/44996161"
                   }
                 }
               ]
