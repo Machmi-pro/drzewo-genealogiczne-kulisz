@@ -114,7 +114,17 @@
         "Dziecięciu temu na chrzcie Świętym w dniu dzisiejszym odbytym nadane zostało imię Wilhelmina a rodzicami jego chrzestnemi byli rzeczony Daniel Gellert i Krystyna Mewus panna ze Stoków. Akt ten stawającemu i świadkom przeczytany, lecz przez nich podpisany nie został, gdy oświadczają iż pisać nie umieją.",
         "X. Gustaw Ludwik Schwarz, Pastor"
       ],
-      "uwaga": "Odczyt nazwisk Tumm, Gellert i Mewus jest niepewny. Końcówki wyrazów podano w dzisiejszej pisowni."
+      "uwaga": "Nazwisko matki wygląda tu na Tumm, w akcie ślubu Wilhelminy z 1865 roku jest wyraźnie Tamm. Odczyt nazwisk Gellert i Mewus jest niepewny. Końcówki wyrazów podano w dzisiejszej pisowni."
+    },
+    "michal-i-wilhelmina-1865": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Nr 3. Stoki.",
+        "Działo się w mieście Bełchatowie dnia dwudziestego czwartego Stycznia roku tysiąc ośmset sześćdziesiątego piątego o godzinie piątej popołudniu. Wiadomo czynimy iż dnia dzisiejszego w obecności świadków Bogumiła Arndt lat pięćdziesiąt dwa liczącego i Tobiasza Rathfelder lat trzydzieści sześć liczącego obydwóch rolników w Stokach zamieszkałych zawarte zostało małżeństwo tak religijne jako i cywilne pomiędzy Janem Michałem Kulsch kawalerem wyznania ewangelicko-augsburskiego lat dwadzieścia jeden i miesięcy pięć liczącym, rolnikiem w Stokach zamieszkałym urodzonym w Łobudzicach Powiecie Sieradzkim z Krystjana rolnika i Anny Elżbiety z Kruschelów, a panną Wilhelminą Kwast wyznania ewangelicko-augsburskiego lat siedmnaście i miesięcy ośm liczącą, przy rodzicach w Stokach zamieszkałą i tamże urodzoną z Krystjana rolnika ustnie na ślub zezwalającego i Ludwiki z Tammów.",
+        "Małżeństwo to poprzedziły trzy zapowiedzi w kościele ewangelickim w Bełchatowie a mianowicie w dniach pierwszym, ósmym i piętnastym Stycznia roku bieżącego. Małżonkowie nowi oświadczyli iż umowy przedślubnej nie zawarli. Akt ten nowozaślubionym i świadkom odczytany lecz przez nich nie podpisany został, gdyż pisać nie umieją.",
+        "[podpis pastora, odczyt niepewny]"
+      ],
+      "uwaga": "Odczyt nazwisk Kruschel i Rathfelder jest niepewny."
     }
   },
   "pary": [
@@ -630,13 +640,33 @@
         "nazwisko": "Kulisz",
         "ur": "1843",
         "zm": "1929",
-        "uwaga": "Daty według MyHeritage. Zawód według aktu ślubu syna Reinholda.",
+        "uwaga": "Rok urodzenia zgodny z wiekiem w akcie ślubu (21 lat i 5 miesięcy), rok śmierci według MyHeritage.",
         "fakty": [
+          [
+            "Ślub",
+            "24 stycznia 1865, Bełchatów"
+          ],
           [
             "Zawód",
             "rolnik"
+          ],
+          [
+            "Mieszkał",
+            "Stoki (1865)"
+          ],
+          [
+            "Wyznanie",
+            "ewangelicko-augsburskie"
+          ],
+          [
+            "W akcie ślubu",
+            "Jan Michał Kulsch"
           ]
-        ]
+        ],
+        "ur_miejsce": "Łobudzice",
+        "ojciec": "Krystian Kulisz",
+        "matka": "Anna Elżbieta z d. Kruschel",
+        "rodzice": "krystian-i-anna-elzbieta"
       },
       "ona": {
         "imie": "Wilhelmina",
@@ -644,6 +674,14 @@
         "ur": "1847",
         "zm": "1930",
         "fakty": [
+          [
+            "Ślub",
+            "24 stycznia 1865, Bełchatów"
+          ],
+          [
+            "Wyznanie",
+            "ewangelicko-augsburskie"
+          ],
           [
             "Nazwisko po mężu",
             "Kulisz"
@@ -657,7 +695,7 @@
         "ur_data": "23 maja 1847",
         "ur_miejsce": "Stoki",
         "ojciec": "Krystian Kwast",
-        "matka": "Luiza z d. Tumm",
+        "matka": "Luiza z d. Tamm",
         "rodzice": "krystian-i-luiza"
       },
       "lista_dzieci": [
@@ -698,6 +736,31 @@
                 },
                 {
                   "akt": "wilhelmina-1847"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Ślub",
+          "lata": "24 stycznia 1865",
+          "historie": [
+            {
+              "tytul": "Akt ślubu Michała i Wilhelminy",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/michal-i-wilhelmina-akt-slubu-1865.jpg",
+                    "podpis": "Akt ślubu Michała i Wilhelminy, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-augsburska Bełchatów, akt nr 3/1865. Archiwum Państwowe w Piotrkowie Trybunalskim",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Michał i Wilhelmina pobrali się w Bełchatowie 24 stycznia 1865 roku o piątej po południu. Michał miał 21 lat, a Wilhelmina 17. Zgodę na ślub dał ustnie jej ojciec, Krystian Kwast."
+                },
+                {
+                  "akt": "michal-i-wilhelmina-1865"
                 }
               ]
             }
@@ -767,6 +830,44 @@
       "tresc": []
     },
     {
+      "id": "krystian-i-anna-elzbieta",
+      "pokolenie": 4,
+      "on": {
+        "imie": "Krystian",
+        "nazwisko": "Kulisz",
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik"
+          ],
+          [
+            "W akcie",
+            "Krystjan, nazwisko syna: Kulsch"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu syna Michała z 1865 roku."
+      },
+      "ona": {
+        "imie": "Anna Elżbieta",
+        "nazwisko": "Kruschel",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Kulisz"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu syna Michała z 1865 roku. Odczyt nazwiska panieńskiego niepewny."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Michał",
+          "strona": "michal-i-wilhelmina",
+          "opis": "ur. 1843, Łobudzice, zm. 1929"
+        }
+      ],
+      "tresc": []
+    },
+    {
       "id": "krystian-i-luiza",
       "pokolenie": 4,
       "on": {
@@ -791,15 +892,19 @@
       },
       "ona": {
         "imie": "Luiza",
-        "nazwisko": "Tumm",
+        "nazwisko": "Tamm",
         "ur": "ok. 1817",
         "fakty": [
           [
             "Nazwisko po mężu",
             "Kwast"
+          ],
+          [
+            "W akcie z 1865",
+            "Ludwika"
           ]
         ],
-        "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki (30 lat). Odczyt nazwiska panieńskiego niepewny."
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki (30 lat). Nazwisko panieńskie według aktu ślubu córki."
       },
       "lista_dzieci": [
         {
