@@ -124,7 +124,38 @@
         "Małżeństwo to poprzedziły trzy zapowiedzi w kościele ewangelickim w Bełchatowie a mianowicie w dniach pierwszym, ósmym i piętnastym Stycznia roku bieżącego. Małżonkowie nowi oświadczyli iż umowy przedślubnej nie zawarli. Akt ten nowozaślubionym i świadkom odczytany lecz przez nich nie podpisany został, gdyż pisać nie umieją.",
         "[podpis pastora, odczyt niepewny]"
       ],
-      "uwaga": "Odczyt nazwisk Kruschel i Rathfelder jest niepewny."
+      "uwaga": "Odczyt nazwiska Rathfelder jest niepewny."
+    },
+    "wilhelmina-kulisz-1839": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Nr 10. Kałów.",
+        "Działo się w Kałowie dnia dziesiątego Marca, tysiąc ośmset trzydziestego dziewiątego roku, o godzinie drugiej popołudniu. Stawił się Krystyan Kolisz, wyrobnik, w Kałowie zamieszkały, lat dwadzieścia dziewięć mający, w obecności Wincentego Dobrzyńskiego pachciarza, w Fułkach zamieszkałego, lat pięćdziesiąt, tudzież Emanuela Kuczyńskiego okupnika, w Kałowie zamieszkałego lat trzydzieści ośm mających, i okazał Nam dziecię płci żeńskiej, urodzone tu w Kałowie, dnia szóstego Marca roku bieżącego, o godzinie dziesiątej w nocy, z jego małżonki Anny Elżbiety z Kruszlów, lat dwadzieścia trzy mającej.",
+        "Dziecięciu temu na Chrzcie Świętym odbytym w dniu dzisiejszym, nadane zostało imię Wilchelmina, a rodzicami jej chrzestnemi byli wyżej wspomniony Wincenty Dobrzyński, i Wiktorya Wysocka z Kałowa. Akt ten stawającemu i świadkom przeczytany, przez Nas został podpisany. Ojciec i świadkowie pisać nie umieją.",
+        "X. Wincenty Klawitter"
+      ],
+      "uwaga": "Odczyt nazwiska świadka Kuczyńskiego i podpisu księdza jest niepewny. Końcówki wyrazów podano w dzisiejszej pisowni."
+    },
+    "justyna-1841": {
+      "jezyk": "polski",
+      "oryginal": [
+        "14. Holendry Fułkowskie.",
+        "Działo się w Kałowie dnia siódmego Lutego tysiąc ośmset czterdziestego pierwszego roku o godzinie czwartej popołudniu. Stawił się Krystyan Kulisz Gospodarz lat trzydzieści mający w Holendrach Fułkowskich zamieszkały w obecności Wyncentego Dobrzyńskiego Pachciarza lat pięćdziesiąt i Grzegorza Jaworskiego Dzierżawca lat trzydzieści dziewięć mających obydwóch w Kałowie zamieszkały i okazał Nam dziecię płci żeńskiej urodzone dnia trzydziestego pierwszego Stycznia roku bieżącego o godzinie drugiej z południa z jego Małżonki Justyny z Kruszelów lat dwadzieścia pięć mającej.",
+        "Dziecięciu temu na Chrzcie Świętym dziś nadane imię Justyna. Rodzicami Chrzesnemi byli Wilhelm Kulisz z Antoniną Dobrzyńską. Akt ten stawającemu i świadkom pisać nieumiejącym przeczytawszy podpisaliśmy.",
+        "Xiądz Antoni Twardowicz, [skrót nieczytelny] Kommendarz Kałowski"
+      ],
+      "uwaga": "Odczyt nazwiska księdza jest niepewny. Końcówki wyrazów podano w dzisiejszej pisowni."
+    },
+    "ferdynand-1853": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Nr 150. Stoki.",
+        "Działo się w Mieście Bełchatowie dnia dwudziestego trzeciego /jedenastego/ Października tysiąc ośmset pięćdziesiątego trzeciego roku o godzinie piątej z wieczora. Stawił się Krystyan Kulisch, Gospodarz z Stoków lat czterdzieści pięć mający w obecności Jana Linke Kantora tamecznego lat dwadzieścia trzy i Gottfryda Tonn Gospodarza z Woli Mikorskiej, lat czterdzieści dziewięć mających i okazał Nam dziecię płci męskiej, urodzone w Stokach, dnia trzydziestego /ośmnastego/ Września o godzinie dziesiątej wieczorem z jego małżonki Anny Elżbiety Kruschel, lat trzydzieści ośm mającej.",
+        "Dziecięciu temu na chrzcie świętym w dniu dzisiejszym odbytym nadane zostało imię Ferdynand a rodzicami jego chrzestnemi byli rzeczony Jan Linke i Eleonora Schulz panna z Poździenic. Akt ten stawającemu i świadkom przeczytany przez Linkego podpisany został, reszta nie pisze.",
+        "Linke",
+        "Ks. Gustaw Ludwik Schwarz, Pastor"
+      ],
+      "uwaga": "Odczyt nazwiska Tonn jest niepewny. Końcówki wyrazów podano w dzisiejszej pisowni."
     }
   },
   "pary": [
@@ -640,7 +671,7 @@
         "nazwisko": "Kulisz",
         "ur": "1843",
         "zm": "1929",
-        "uwaga": "Rok urodzenia zgodny z wiekiem w akcie ślubu (21 lat i 5 miesięcy), rok śmierci według MyHeritage.",
+        "uwaga": "Rok urodzenia zgodny z wiekiem w akcie ślubu (21 lat i 5 miesięcy), rok śmierci według indeksu w Genetece.",
         "fakty": [
           [
             "Ślub",
@@ -661,6 +692,10 @@
           [
             "W akcie ślubu",
             "Jan Michał Kulsch"
+          ],
+          [
+            "Akt zgonu",
+            "nr 67/1929, parafia ewangelicko-augsburska Bełchatów, miejscowość Wadlew (indeks w Genetece)"
           ]
         ],
         "ur_miejsce": "Łobudzice",
@@ -838,14 +873,19 @@
         "fakty": [
           [
             "Zawód",
-            "rolnik"
+            "wyrobnik, później gospodarz"
           ],
           [
-            "W akcie",
-            "Krystjan, nazwisko syna: Kulsch"
+            "Mieszkał",
+            "Kałów (1839), Holendry Fułkowskie (1841), Stoki (1853)"
+          ],
+          [
+            "W aktach",
+            "Krystyan Kolisz, Kulisz, Kulisch"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu syna Michała z 1865 roku."
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Wilhelminy (29 lat).",
+        "ur": "ok. 1810"
       },
       "ona": {
         "imie": "Anna Elżbieta",
@@ -854,18 +894,109 @@
           [
             "Nazwisko po mężu",
             "Kulisz"
+          ],
+          [
+            "W akcie z 1841",
+            "Justyna"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu syna Michała z 1865 roku. Odczyt nazwiska panieńskiego niepewny."
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Wilhelminy (23 lata).",
+        "ur": "ok. 1816"
       },
       "lista_dzieci": [
+        {
+          "imie": "Wilhelmina",
+          "opis": "ur. 6 marca 1839, Kałów"
+        },
+        {
+          "imie": "Justyna",
+          "opis": "ur. 31 stycznia 1841"
+        },
         {
           "imie": "Michał",
           "strona": "michal-i-wilhelmina",
           "opis": "ur. 1843, Łobudzice, zm. 1929"
+        },
+        {
+          "imie": "Ferdynand",
+          "opis": "ur. 30 września 1853, Stoki"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Akta urodzenia dzieci",
+          "lata": "1839–1853",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Wilhelmina",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/wilhelmina-kulisz-akt-urodzenia-1839.jpg",
+                    "podpis": "Akt urodzenia Wilhelminy, w języku polskim",
+                    "zrodlo": "Parafia Kałów, akt nr 10/1839",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Wilhelmina urodziła się w Kałowie 6 marca 1839 roku o dziesiątej w nocy. Ochrzczono ją cztery dni później. Ojciec, Krystian, był wtedy wyrobnikiem w Kałowie."
+                },
+                {
+                  "akapit": "Rodzicami chrzestnymi zostali Wincenty Dobrzyński, pachciarz z Fułek, i Wiktoria Wysocka z Kałowa."
+                },
+                {
+                  "akt": "wilhelmina-kulisz-1839"
+                }
+              ]
+            },
+            {
+              "tytul": "Justyna",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/justyna-akt-urodzenia-1841.jpg",
+                    "podpis": "Akt urodzenia Justyny, w języku polskim",
+                    "zrodlo": "Parafia Kałów, akt nr 14/1841",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Justyna urodziła się 31 stycznia 1841 roku o drugiej po południu. Ochrzczono ją 7 lutego w Kałowie. Krystian był już gospodarzem w Holendrach Fułkowskich. Matkę zapisano w tym akcie jako Justynę z Kruszelów."
+                },
+                {
+                  "akapit": "Rodzicami chrzestnymi zostali Wilhelm Kulisz i Antonina Dobrzyńska."
+                },
+                {
+                  "akt": "justyna-1841"
+                }
+              ]
+            },
+            {
+              "tytul": "Ferdynand",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/ferdynand-akt-urodzenia-1853.jpg",
+                    "podpis": "Akt urodzenia Ferdynanda, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-augsburska Bełchatów, akt nr 150/1853",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Ferdynand urodził się w Stokach 30 września 1853 roku (18 września starego stylu) o dziesiątej wieczorem. Ochrzczono go 23 października w Bełchatowie. Krystian był gospodarzem w Stokach."
+                },
+                {
+                  "akapit": "Rodzicami chrzestnymi zostali kantor Jan Linke i Eleonora Schulz, panna z Pożdżenic."
+                },
+                {
+                  "akt": "ferdynand-1853"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "krystian-i-luiza",
