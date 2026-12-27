@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="format-detection" content="telephone=no"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Drzewo rodziny · Drzewo genealogiczne Kulisz</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap"><link rel="stylesheet" href="styl.css?v=f9ea397a"></head><body><link rel="stylesheet" href="drzewo.css?v=64ed5d03"><div class="site"><div class="wrap"><button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="Menu"><span class="bars" aria-hidden="true"></span></button><a class="brand" href="index.html"><span class="bt">Drzewo genealogiczne Kulisz</span><small>Historia rodziny • Zenon i Irma</small></a></div></div><div class="scrim" id="scrim" hidden></div><aside class="drawer" id="drawer" aria-label="Wszystkie strony" hidden><div class="dhead"><strong>Rodzina</strong><button class="dclose" type="button" id="dclose">Zamknij ✕</button></div><p class="dnote">Od najmłodszego pokolenia do najstarszego</p><section><div class="tiles"><a class="tile main cur" href="drzewo.html" aria-current="page"><span class="nm">Podsumowanie – całe drzewo</span></a></div></section><section><h2 class="gen">Pokolenie 1</h2><div class="tiles"><a class="tile main ic" href="index.html"><span class="nm">Zenon Kulisz<br>i Irma Kulisz</span><span class="yr">1922–1973 · 1923–2004</span><span class="ico"><span class="cam" role="img" aria-label="Są zdjęcia" title="Są zdjęcia"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/></svg></span></span></a></div></section></aside>
+<div class="wrap page treepage">
+  <header class="title">
+    <h1>Drzewo rodziny</h1>
+    <p class="tsum" title="Osoby z własną stroną: 2, dzieci z list na stronach: 0">2 osoby · 1 pokolenie</p>
+  </header>
+  <div class="tbar">
+    <div class="tabs" role="tablist" aria-label="Widok drzewa">
+      <button type="button" role="tab" id="tab-w" aria-selected="true" aria-controls="widok-w">Drzewo</button>
+      <button type="button" role="tab" id="tab-l" aria-selected="false" aria-controls="widok-l">Lista</button>
+    </div>
+    <button type="button" class="kidtog" id="kidtog" aria-pressed="false">Rozwiń dzieci</button>
+    <input type="search" id="tfind" placeholder="Znajdź osobę" aria-label="Znajdź osobę" autocomplete="off">
+    <span class="tcount" id="tcount" aria-live="polite"></span>
+  </div>
+  <div class="tinfo">
+    <span class="legend"><span class="lg-his">linia Zenona</span><span class="lg-her">linia Irmy</span></span>
+    <details class="thelp" id="thint"><summary>Jak czytać?</summary>
+      <p>Najstarsze pokolenie jest u góry, linie prowadzą w dół do dzieci. „Dzieci (liczba)” rozwija dzieci pary, strzałka przy imieniu pokazuje ich dzieci. Imię ze strzałką ↓ to dziecko, od którego linia biegnie dalej. Kafle i podkreślone imiona prowadzą do stron.</p></details>
+  </div>
+</div>
+<div class="treebox" id="widok-w" role="tabpanel" aria-labelledby="tab-w">
+  <div class="vzoom"><button type="button" id="zout" aria-label="Pomniejsz">−</button><span id="zval">100%</span><button type="button" id="zin" aria-label="Powiększ">+</button></div>
+  <div class="tscroll" id="tscroll"><div class="vsizer" id="vsizer"><div class="vcanvas" id="vcanvas">
+    <div class="vband" data-gen="1"><span>Pokolenie 1</span></div><svg class="vlines" id="vlines" aria-hidden="true"></svg><div class="vblock main" id="v-zenon-i-irma" data-gen="1" data-col="0" data-up="" data-q="Zenon Kulisz Irma Kulisz" data-c="Zenon Kulisz Irma Kulisz"><div class="tnode"><a class="tp" href="index.html"><span class="tn">Zenon Kulisz</span><span class="ty">1922–1973</span></a><a class="tp" href="index.html"><span class="tn">Irma Kulisz</span><span class="ty">1923–2004</span></a></div></div>
+  </div></div></div>
+</div>
+<div class="wrap" id="widok-l" role="tabpanel" aria-labelledby="tab-l" hidden>
+  <div class="tlist"><div class="litem leaf main" data-q="Zenon Kulisz Irma Kulisz"><div class="lsum"><span class="lg">Pokolenie 1</span><span class="ln">Zenon Kulisz <small>1922–1973</small></span><span class="ln">Irma Kulisz <small>1923–2004</small></span></div><div class="lkids"><a class="lgo" href="index.html">Strona: Zenon i Irma →</a></div></div></div>
+</div>
+<div class="wrap tfoot"><footer><span>Drzewo genealogiczne Kulisz</span><a href="index.html">Strona główna</a></footer></div><script src="drzewo.js?v=daa6032e" defer></script><script src="strona.js?v=24540af6"></script></body></html>

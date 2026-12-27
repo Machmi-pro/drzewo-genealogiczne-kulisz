@@ -1,0 +1,39 @@
+{
+  "rodzina": "Drzewo genealogiczne Kulisz",
+  "podtytul": "Historia rodziny • Zenon i Irma",
+  "strona_glowna": "zenon-i-irma",
+  "kolejnosc": ["on", "ona"],
+  "linie": {"his": "linia Zenona", "her": "linia Irmy"},
+  "pokolenia": {
+    "1": "Pokolenie 1",
+    "1.5": "Rodzeństwo Zenona i Irmy",
+    "2": "Pokolenie 2",
+    "2.5": "Rodzeństwo pokolenia 2",
+    "3": "Pokolenie 3",
+    "4": "Pokolenie 4",
+    "5": "Pokolenie 5"
+  },
+  "pary": [
+    {
+      "id": "zenon-i-irma",
+      "pokolenie": 1,
+      "on": {"imie": "Zenon", "nazwisko": "Kulisz", "ur": "1922", "zm": "1973"},
+      "ona": {"imie": "Irma", "nazwisko": "Kulisz", "ur": "1923", "zm": "2004"},
+      "dzieci": [],
+      "tresc": [
+        {
+          "tytul": "Miejsce pamięci",
+          "historie": [
+            {
+              "tytul": "Nagrobek Zenona i Irmy",
+              "elementy": [
+                {"zdjecie": {"plik": "zdjecia/nagrobek-zenon-i-irma.jpg", "podpis": "Nagrobek Zenona i Irmy Kulisz", "szeroko": true}},
+                {"transkrypcja": {"naglowek": "Napis na nagrobku", "linie": ["Ś.P.", "Zenon Kulisz", "1922–1973", "Irma Kulisz", "1923–2004", "Pokój ich duszom"]}}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
