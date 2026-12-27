@@ -96,7 +96,8 @@
         },
         {
           "imie": "Janina Mieczysława",
-          "opis": "ur. 25 grudnia 1911, Wadlew"
+          "strona": "janina-mieczyslawa-kulisz",
+          "opis": "ur. 25 grudnia 1911, Wadlew, zm. 13 grudnia 1988; po mężu Zaborowska"
         },
         {
           "imie": "Włodzimierz Reinhold",
@@ -358,6 +359,134 @@
                     "tekst": "Grób Emilii Kimmer z d. Kulisz i Pawła Kimmera (billiongraves.com)",
                     "url": "https://billiongraves.com/grave/Emilia-Kimmer-Kulisz/44996161"
                   }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "janina-mieczyslawa-kulisz",
+      "pokolenie": 1.5,
+      "linia": "his",
+      "ona": {
+        "imie": "Janina Mieczysława",
+        "nazwisko": "Kulisz",
+        "ur": "1911",
+        "ur_data": "25 grudnia 1911",
+        "ur_miejsce": "Wadlew",
+        "zm": "1988",
+        "zm_data": "13 grudnia 1988",
+        "ojciec": "Mieczysław Kulisz",
+        "matka": "Władysława z d. Frezewitte",
+        "rodzice": "mieczyslaw-i-wladyslawa",
+        "fakty": [
+          [
+            "Wiek",
+            "76 lat (na nagrobku: 74)"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Zaborowska"
+          ]
+        ],
+        "uwaga": "Data śmierci według nagrobka, na którym jest tylko drugie imię: Mieczysława."
+      },
+      "on": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [],
+      "tresc": [
+        {
+          "tytul": "Dzieciństwo",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/janina-akt-urodzenia-1912.jpg",
+                    "podpis": "Akt urodzenia Janiny Mieczysławy, w języku rosyjskim. Na dole podpis ojca: Mieczysław Kulisz",
+                    "zrodlo": "Parafia ewangelicka Piotrków Trybunalski, akt nr 53/1912",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Akt spisano 8 maja 1912 roku (25 kwietnia starego stylu) w Piotrkowie. Mieczysław Kulisch, sklepikarz z Wadlewa, lat 27, okazał dziewczynkę urodzoną w Wadlewie 25 grudnia 1911 roku (12 grudnia starego stylu) o czwartej rano z jego żony Władysławy z domu Fryzewicz, lat 25."
+                },
+                {
+                  "akapit": "Świadkami byli właściciele domów z Piotrkowa: Wilhelm Wojnowski, lat 52, i Jan Monka (Mąka, odczyt niepewny), lat 44. Rodzicami chrzestnymi zostali Wilhelm Wojnowski i Albertyna Wojnowska. Pod aktem ojciec podpisał się po polsku: Mieczysław Kulisz."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Szkoła w Wadlewie",
+          "lata": "1926",
+          "historie": [
+            {
+              "tytul": "Podpis Mieczysławy",
+              "elementy": [
+                {
+                  "akapit": "W 1926 roku uczniowie polskich szkół podpisali się na kartach dla narodu amerykańskiego, na pamiątkę 150-lecia niepodległości Stanów Zjednoczonych. Na karcie dwuklasowej szkoły w Wadlewie jest podpis „Mieczysława Kuliszówna”."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/mieczyslawa-kuliszowna-podpis-1926.jpg",
+                    "podpis": "Podpis „Mieczysława Kuliszówna”",
+                    "zrodlo": "polska1926.pl/podpisy/315529",
+                    "url": "https://polska1926.pl/podpisy/315529",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/wadlew-szkola-podpisy-1926.jpg",
+                    "podpis": "Karta z podpisami uczniów szkoły w Wadlewie, powiat piotrkowski. Podpis Mieczysławy jest w środkowej części, zapisany pionowo.",
+                    "zrodlo": "polska1926.pl, tom 63, strona 15",
+                    "url": "https://polska1926.pl/podpisy/315529"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Miejsce pamięci",
+          "historie": [
+            {
+              "tytul": "Nagrobek Mieczysławy Zaborowskiej",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/nagrobek-mieczyslawa-zaborowska.jpg",
+                    "podpis": "Nagrobek Mieczysławy Zaborowskiej",
+                    "zrodlo": "Grobonet, Łódź, ul. Ogrodowa",
+                    "url": "https://lodzogrodowa.grobonet.com/osoba/1106",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Napis na nagrobku",
+                    "linie": [
+                      "Ś.P.",
+                      "Mieczysława Zaborowska",
+                      "żyła lat 74",
+                      "zm. 13 XII 1988 r.",
+                      "Ave Maria"
+                    ],
+                    "uwaga": "Trzecia cyfra roku jest wytarta, odczytana jako 8."
+                  }
+                },
+                {
+                  "akapit": "Wiek na nagrobku nie zgadza się z aktem urodzenia. Według aktu Janina Mieczysława w dniu śmierci miałaby 76 lat, a nie 74."
                 }
               ]
             }
