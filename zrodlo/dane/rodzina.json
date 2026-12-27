@@ -277,6 +277,15 @@
         "Ks. Hugo Sikora"
       ],
       "uwaga": "Tekst na skanie urywa się na słowie „Pozwolenie”. Odczyt nazwiska pastora Sikora i nazwiska świadka Engel jest niepewny."
+    },
+    "krystian-kulisz-1810": {
+      "jezyk": "polski",
+      "oryginal": [
+        "47. Olędry Fułkowskie.",
+        "Roku Tysiącznego Ośmsetnego Dziesiątego, Dnia siódmego Miesiąca Grudnia o godzinie trzeciej po południu. Przed Nami Proboszczem Kałowskim sprawującym obowiązki Urzędnika Stanu Cywilnego, Gminy Kałowskiej, Powiatu Zgierskiego, w Departamencie Warszawskim, stawił się Georg Kulisch Ewangelik Kolonista lat dwadzieścia pięć liczący zamieszkały na Kolonii Fułkoskiej w Gminie Kałowskiej położonej, i okazał Nam dziecię płci Męskiej, które urodziło się w domu Jego pod numerem piątym, na dniu trzydziestym Miesiąca Listopada, roku bieżącego o godzinie trzeciej po południu, Oświadczając, iż jest spłodzone z niego i Maryanny Szulcówny lat szesnaście mającej Jego Małżonki i że życzeniem Jego jest nadać mu Imię Christian. Po uczynieniu powyższego oświadczenia i okazania Dziecięcia w przytomności",
+        "[dalszego ciągu aktu nie ma na skanie]"
+      ],
+      "uwaga": "Skan kończy się w połowie aktu, przed nazwiskami świadków. Końcówki wyrazów podano w dzisiejszej pisowni."
     }
   },
   "pary": [
@@ -1085,11 +1094,16 @@
           ],
           [
             "W aktach",
-            "Krystyan Kolisz, Kulisz, Kulisch"
+            "Christian Kulisch, Krystyan Kolisz, Kulisz, Kulisch"
           ]
         ],
-        "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Wilhelminy (29 lat).",
-        "ur": "ok. 1810"
+        "uwaga": "Data i miejsce urodzenia według aktu urodzenia.",
+        "ur": "1810",
+        "ur_data": "30 listopada 1810",
+        "ur_miejsce": "Olędry Fułkowskie",
+        "ojciec": "Georg Kulisz",
+        "matka": "Marianna z d. Szulc",
+        "rodzice": "georg-i-marianna"
       },
       "ona": {
         "imie": "Anna Elżbieta",
@@ -1127,6 +1141,34 @@
         }
       ],
       "tresc": [
+        {
+          "tytul": "Dzieciństwo",
+          "lata": "1810",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Krystiana",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/krystian-kulisz-akt-urodzenia-1810.jpg",
+                    "podpis": "Początek aktu urodzenia Krystiana, w języku polskim",
+                    "zrodlo": "Parafia Kałów, akt nr 47/1810",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Krystian urodził się 30 listopada 1810 roku o trzeciej po południu w Olędrach Fułkowskich, w domu rodziców pod numerem piątym. Tydzień później ojciec zgłosił narodziny proboszczowi w Kałowie i poprosił o imię Christian."
+                },
+                {
+                  "akapit": "Ojciec, Georg, był kolonistą wyznania ewangelickiego i miał 25 lat. Matka, Marianna z domu Szulc, miała 16 lat. Olędry Fułkowskie to w późniejszych aktach Holendry Fułkowskie."
+                },
+                {
+                  "akt": "krystian-kulisz-1810"
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Akta urodzenia dzieci",
           "lata": "1839–1853",
@@ -1201,6 +1243,62 @@
           ]
         }
       ]
+    },
+    {
+      "id": "georg-i-marianna",
+      "pokolenie": 5,
+      "on": {
+        "imie": "Georg",
+        "nazwisko": "Kulisz",
+        "ur": "ok. 1785",
+        "fakty": [
+          [
+            "Zawód",
+            "kolonista"
+          ],
+          [
+            "Mieszkał",
+            "Olędry Fułkowskie, dom nr 5 (1810)"
+          ],
+          [
+            "Wyznanie",
+            "ewangelickie"
+          ],
+          [
+            "W akcie",
+            "Kulisch"
+          ]
+        ],
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia syna Krystiana (25 lat)."
+      },
+      "ona": {
+        "imie": "Marianna",
+        "nazwisko": "Szulc",
+        "ur": "ok. 1794",
+        "fakty": [
+          [
+            "Mieszkała",
+            "Olędry Fułkowskie, dom nr 5 (1810)"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Kulisz"
+          ],
+          [
+            "W akcie",
+            "Maryanna Szulcówna"
+          ]
+        ],
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia syna Krystiana (16 lat)."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Krystian",
+          "strona": "krystian-i-anna-elzbieta",
+          "opis": "ur. 30 listopada 1810, Olędry Fułkowskie"
+        }
+      ],
+      "tresc": []
     },
     {
       "id": "krystian-i-luiza",
