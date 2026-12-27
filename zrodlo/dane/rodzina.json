@@ -16,7 +16,6 @@
     "2": "Pokolenie 2",
     "2.5": "Rodzeństwo pokolenia 2",
     "3": "Pokolenie 3",
-    "3.5": "Rodzeństwo pokolenia 3",
     "4": "Pokolenie 4",
     "5": "Pokolenie 5"
   },
@@ -1896,18 +1895,72 @@
         },
         {
           "imie": "Rozalia",
-          "strona": "rozalia-dawid",
-          "opis": "ur. 21 września 1861, Wola Łaska"
+          "opis": "ur. 21 września 1861, Wola Łaska",
+          "elementy": [
+            {
+              "zdjecie": {
+                "plik": "skany/rozalia-dawid-akt-urodzenia-1861.jpg",
+                "podpis": "Akt urodzenia Rozalii, w języku polskim",
+                "zrodlo": "Parafia ewangelicka Łask, akt nr 77/1861",
+                "szeroko": true
+              }
+            },
+            {
+              "akapit": "Rozalia urodziła się w Woli Łaskiej 21 września 1861 roku o czwartej rano. Osiem dni później ochrzczono ją w Zduńskiej Woli. Jej ojciec był owczarzem."
+            },
+            {
+              "akapit": "Rodzicami chrzestnymi zostali owczarze Jakub Dawid z Wronowic i Andrzej Gwiazdowski ze Stryj Paskowych oraz Dorota Dawid z domu Szulc i Rozalia Lijun z domu Reiss."
+            },
+            {
+              "akt": "rozalia-dawid-1861"
+            }
+          ]
         },
         {
           "imie": "Joanna",
-          "strona": "joanna-dawid",
-          "opis": "ur. 9 grudnia 1862, Wola Łaska"
+          "opis": "ur. 9 grudnia 1862, Wola Łaska",
+          "elementy": [
+            {
+              "zdjecie": {
+                "plik": "skany/joanna-dawid-akt-urodzenia-1863.jpg",
+                "podpis": "Akt urodzenia Joanny, w języku polskim",
+                "zrodlo": "Parafia ewangelicka Łask, akt nr 4/1863",
+                "szeroko": true
+              }
+            },
+            {
+              "akapit": "Joanna urodziła się w Woli Łaskiej 9 grudnia 1862 roku o piątej rano. Ochrzczono ją w Zduńskiej Woli 11 stycznia 1863 roku. Akt spisano z opóźnieniem, bo ojciec nie miał wcześniej czasu."
+            },
+            {
+              "akapit": "Rodzicami chrzestnymi zostali owczarze Bogumił Liebchen z Wiewiórczyna i Jakub Dawid z Wronowic oraz Rozalia Gwiazdowska z domu Dawid."
+            },
+            {
+              "akt": "joanna-dawid-1863"
+            }
+          ]
         },
         {
           "imie": "Józef",
-          "strona": "jozef-dawid",
-          "opis": "ur. 12 września 1864, Ostrów"
+          "opis": "ur. 12 września 1864, Ostrów",
+          "elementy": [
+            {
+              "zdjecie": {
+                "plik": "skany/jozef-dawid-akt-urodzenia-1864.jpg",
+                "podpis": "Akt urodzenia Józefa, w języku polskim",
+                "zrodlo": "Parafia ewangelicka Łask, akt nr 99/1864",
+                "szeroko": true
+              }
+            },
+            {
+              "akapit": "Józef urodził się w Ostrowie 12 września 1864 roku o drugiej w nocy. Sześć dni później ochrzczono go w Zduńskiej Woli."
+            },
+            {
+              "akapit": "Rodzicami chrzestnymi zostali Piotr Dawid, gospodarz z Wiewiórczyna, Jakub Dawid, owczarz z Wronowic, i Anna Dorota Dawid z domu Szulc."
+            },
+            {
+              "akt": "jozef-dawid-1864"
+            }
+          ]
         },
         {
           "imie": "Jan",
@@ -1916,13 +1969,30 @@
         },
         {
           "imie": "Amalia",
-          "strona": "amalia-dawid",
-          "opis": "ur. 2 września 1871, Ostrów"
+          "opis": "ur. 2 września 1871, Ostrów",
+          "elementy": [
+            {
+              "zdjecie": {
+                "plik": "skany/amalia-dawid-akt-urodzenia-1871.jpg",
+                "podpis": "Akt urodzenia Amalii, w języku rosyjskim",
+                "zrodlo": "Parafia ewangelicka Łask, akt nr 84/1871",
+                "szeroko": true
+              }
+            },
+            {
+              "akapit": "Amalia urodziła się w Ostrowie 2 września 1871 roku (21 sierpnia starego stylu) o drugiej w nocy. Ochrzczono ją w Łasku 8 września."
+            },
+            {
+              "akapit": "Rodzicami chrzestnymi zostali owczarz Andrzej Gwiazdowski, rzeźnik Karol Szulc z Łasku i Dorota Dawid."
+            },
+            {
+              "akt": "amalia-dawid-1871"
+            }
+          ]
         },
         {
           "imie": "Edward",
-          "strona": "edward-dawid",
-          "opis": "zm. 1896, Janowice"
+          "opis": "zm. 1896, Janowice; akt zgonu nr 39/1896, parafia ewangelicka Łask (Geneteka)"
         }
       ],
       "tresc": []
@@ -2358,264 +2428,6 @@
         "ona",
         "on"
       ]
-    },
-    {
-      "id": "rozalia-dawid",
-      "pokolenie": 3.5,
-      "linia": "her",
-      "on": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
-      },
-      "ona": {
-        "imie": "Rozalia",
-        "nazwisko": "Dawid",
-        "ojciec": "Wojciech Dawid",
-        "matka": "Marianna z d. Gotzlich",
-        "rodzice": "wojciech-i-marianna",
-        "fakty": [],
-        "ur": "1861",
-        "ur_data": "21 września 1861",
-        "ur_miejsce": "Wola Łaska"
-      },
-      "dzieci": [],
-      "tresc": [
-        {
-          "tytul": "Dzieciństwo",
-          "lata": "1861",
-          "historie": [
-            {
-              "tytul": "Akt urodzenia Rozalii",
-              "elementy": [
-                {
-                  "zdjecie": {
-                    "plik": "skany/rozalia-dawid-akt-urodzenia-1861.jpg",
-                    "podpis": "Akt urodzenia Rozalii, w języku polskim",
-                    "zrodlo": "Parafia ewangelicka Łask, akt nr 77/1861",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "akapit": "Rozalia urodziła się w Woli Łaskiej 21 września 1861 roku o czwartej rano. Osiem dni później ochrzczono ją w Zduńskiej Woli. Jej ojciec był owczarzem."
-                },
-                {
-                  "akapit": "Rodzicami chrzestnymi zostali owczarze Jakub Dawid z Wronowic i Andrzej Gwiazdowski ze Stryj Paskowych oraz Dorota Dawid z domu Szulc i Rozalia Lijun z domu Reiss."
-                },
-                {
-                  "akt": "rozalia-dawid-1861"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "kolejnosc": [
-        "ona",
-        "on"
-      ]
-    },
-    {
-      "id": "joanna-dawid",
-      "pokolenie": 3.5,
-      "linia": "her",
-      "on": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
-      },
-      "ona": {
-        "imie": "Joanna",
-        "nazwisko": "Dawid",
-        "ojciec": "Wojciech Dawid",
-        "matka": "Marianna z d. Gotzlich",
-        "rodzice": "wojciech-i-marianna",
-        "fakty": [],
-        "ur": "1862",
-        "ur_data": "9 grudnia 1862",
-        "ur_miejsce": "Wola Łaska"
-      },
-      "dzieci": [],
-      "tresc": [
-        {
-          "tytul": "Dzieciństwo",
-          "lata": "1862–1863",
-          "historie": [
-            {
-              "tytul": "Akt urodzenia Joanny",
-              "elementy": [
-                {
-                  "zdjecie": {
-                    "plik": "skany/joanna-dawid-akt-urodzenia-1863.jpg",
-                    "podpis": "Akt urodzenia Joanny, w języku polskim",
-                    "zrodlo": "Parafia ewangelicka Łask, akt nr 4/1863",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "akapit": "Joanna urodziła się w Woli Łaskiej 9 grudnia 1862 roku o piątej rano. Ochrzczono ją w Zduńskiej Woli 11 stycznia 1863 roku. Akt spisano z opóźnieniem, bo ojciec nie miał wcześniej czasu."
-                },
-                {
-                  "akapit": "Rodzicami chrzestnymi zostali owczarze Bogumił Liebchen z Wiewiórczyna i Jakub Dawid z Wronowic oraz Rozalia Gwiazdowska z domu Dawid."
-                },
-                {
-                  "akt": "joanna-dawid-1863"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "kolejnosc": [
-        "ona",
-        "on"
-      ]
-    },
-    {
-      "id": "jozef-dawid",
-      "pokolenie": 3.5,
-      "linia": "her",
-      "on": {
-        "imie": "Józef",
-        "nazwisko": "Dawid",
-        "ojciec": "Wojciech Dawid",
-        "matka": "Marianna z d. Gotzlich",
-        "rodzice": "wojciech-i-marianna",
-        "fakty": [],
-        "ur": "1864",
-        "ur_data": "12 września 1864",
-        "ur_miejsce": "Ostrów koło Łasku"
-      },
-      "ona": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
-      },
-      "dzieci": [],
-      "tresc": [
-        {
-          "tytul": "Dzieciństwo",
-          "lata": "1864",
-          "historie": [
-            {
-              "tytul": "Akt urodzenia Józefa",
-              "elementy": [
-                {
-                  "zdjecie": {
-                    "plik": "skany/jozef-dawid-akt-urodzenia-1864.jpg",
-                    "podpis": "Akt urodzenia Józefa, w języku polskim",
-                    "zrodlo": "Parafia ewangelicka Łask, akt nr 99/1864",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "akapit": "Józef urodził się w Ostrowie 12 września 1864 roku o drugiej w nocy. Sześć dni później ochrzczono go w Zduńskiej Woli."
-                },
-                {
-                  "akapit": "Rodzicami chrzestnymi zostali Piotr Dawid, gospodarz z Wiewiórczyna, Jakub Dawid, owczarz z Wronowic, i Anna Dorota Dawid z domu Szulc."
-                },
-                {
-                  "akt": "jozef-dawid-1864"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "amalia-dawid",
-      "pokolenie": 3.5,
-      "linia": "her",
-      "on": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
-      },
-      "ona": {
-        "imie": "Amalia",
-        "nazwisko": "Dawid",
-        "ojciec": "Wojciech Dawid",
-        "matka": "Marianna z d. Gotzlich",
-        "rodzice": "wojciech-i-marianna",
-        "fakty": [],
-        "ur": "1871",
-        "ur_data": "2 września 1871",
-        "ur_miejsce": "Ostrów koło Łasku"
-      },
-      "dzieci": [],
-      "tresc": [
-        {
-          "tytul": "Dzieciństwo",
-          "lata": "1871",
-          "historie": [
-            {
-              "tytul": "Akt urodzenia Amalii",
-              "elementy": [
-                {
-                  "zdjecie": {
-                    "plik": "skany/amalia-dawid-akt-urodzenia-1871.jpg",
-                    "podpis": "Akt urodzenia Amalii, w języku rosyjskim",
-                    "zrodlo": "Parafia ewangelicka Łask, akt nr 84/1871",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "akapit": "Amalia urodziła się w Ostrowie 2 września 1871 roku (21 sierpnia starego stylu) o drugiej w nocy. Ochrzczono ją w Łasku 8 września."
-                },
-                {
-                  "akapit": "Rodzicami chrzestnymi zostali owczarz Andrzej Gwiazdowski, rzeźnik Karol Szulc z Łasku i Dorota Dawid."
-                },
-                {
-                  "akt": "amalia-dawid-1871"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "kolejnosc": [
-        "ona",
-        "on"
-      ]
-    },
-    {
-      "id": "edward-dawid",
-      "pokolenie": 3.5,
-      "linia": "her",
-      "on": {
-        "imie": "Edward",
-        "nazwisko": "Dawid",
-        "ojciec": "Wojciech Dawid",
-        "matka": "Marianna z d. Gotzlich",
-        "rodzice": "wojciech-i-marianna",
-        "fakty": [
-          [
-            "Akt zgonu",
-            "nr 39/1896, parafia ewangelicka Łask"
-          ]
-        ],
-        "zm": "1896",
-        "zm_miejsce": "Janowice",
-        "uwaga": "Dane według indeksów Geneteki. Rok śmierci to rocznik aktu."
-      },
-      "ona": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
-      },
-      "dzieci": [],
-      "tresc": []
     },
     {
       "id": "jan-i-rozalia",
