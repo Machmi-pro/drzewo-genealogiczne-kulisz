@@ -36,7 +36,8 @@ oraz `"ojciec"` i `"matka"` (imiona i nazwiska). Menu, drzewo i linki uzupełni�
 
 - Osoba: `ur`, `zm` (lata), `ur_data`, `ur_miejsce`, `zm_data`, `zm_miejsce`, `fakty`, `uwaga` oraz `portret` (`plik`, `podpis`, `zrodlo`, a przy bardzo małym zdjęciu `"maly": true`). Nieznanych pól nie wpisuj, wtedy nie pokażą się na stronie.
 - Dzieci: `"dzieci": [{"imie": "…"}]`.
-- Opowieść: `"tresc"` to lista rozdziałów (`tytul`, `lata`, `historie`). Elementy historii: `akapit`, `punkty`, `zdjecie`, `galeria`, `transkrypcja`, `przypis`.
+- Opowieść: `"tresc"` to lista rozdziałów (`tytul`, `lata`, `historie`). Elementy historii: `akapit`, `punkty`, `zdjecie`, `galeria`, `transkrypcja`, `przypis`, `akt`.
+- Akty: pełny tekst każdego aktu jest raz w `"akty"` (`jezyk`, `oryginal`, `przeklad`, `uwaga`), a w historii wstawia go element `{"akt": "klucz"}`. Akt po polsku nie potrzebuje pola `przeklad`. Miejsca nieczytelne oznaczaj w nawiasie kwadratowym.
 
 ## GitHub Pages
 
