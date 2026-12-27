@@ -44,6 +44,10 @@
         "ur": "1885",
         "fakty": [
           [
+            "Wiek",
+            "59 lat"
+          ],
+          [
             "Zawód",
             "sklepikarz, kupiec, gospodarz"
           ],
@@ -56,13 +60,20 @@
             "Kulisch"
           ]
         ],
-        "uwaga": "Rok urodzenia według nagrobka. W akcie ślubu córki Emilii: Emil Mieczysław."
+        "uwaga": "Daty według BillionGraves i nagrobka. W akcie ślubu córki Emilii: Emil Mieczysław.",
+        "ur_data": "15 czerwca 1885",
+        "zm": "1945",
+        "zm_data": "26 kwietnia 1945"
       },
       "ona": {
         "imie": "Władysława",
         "nazwisko": "Frezewitte",
         "ur": "1887",
         "fakty": [
+          [
+            "Wiek",
+            "58 lat"
+          ],
           [
             "Nazwisko po mężu",
             "Kulisz"
@@ -72,7 +83,10 @@
             "Frisewitte, Fryzewicz, Fresewit, Frösewitte"
           ]
         ],
-        "uwaga": "Rok urodzenia i nazwisko panieńskie według nagrobka. W każdym akcie nazwisko zapisano inaczej."
+        "uwaga": "Daty według BillionGraves i nagrobka, nazwisko panieńskie według nagrobka. W każdym akcie nazwisko zapisano inaczej.",
+        "ur_data": "17 czerwca 1887",
+        "zm": "1945",
+        "zm_data": "18 listopada 1945"
       },
       "lista_dzieci": [
         {
@@ -180,13 +194,19 @@
                       "Ś.P.",
                       "Władysława Kulisz",
                       "z d. Frezewitte",
-                      "ur. 17.0[?].1887, zm. 18.11.194[?]",
+                      "ur. 17.06.1887, zm. 18.11.1945",
                       "Mieczysław Kulisz",
-                      "ur. 1[?].0[?].1885, zm. 26.04.194[?]",
+                      "ur. 15.06.1885, zm. 26.04.1945",
                       "zakatowany przez milicję",
                       "Błogosławieni, którzy w […] umierają"
                     ],
-                    "uwaga": "Zdjęcie jest nieostre, więc odczyt dziennych dat i dat śmierci jest niepewny. [?] oznacza nieczytelną cyfrę, […] słowo zasłonięte kwiatami."
+                    "uwaga": "Na zdjęciu daty są nieostre, uzupełniono je z BillionGraves. […] oznacza słowo zasłonięte kwiatami."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "BillionGraves, wyniki wyszukiwania: Mieczysław Kulisz, Władysława Kulisz (Frezewitte)"
                   }
                 }
               ]
@@ -238,10 +258,14 @@
         "nazwisko": "Kimmer",
         "ojciec": "Józef Kimmer",
         "matka": "Apolonia z d. Frezewite",
-        "uwaga": "Rok urodzenia wyliczony z wieku w akcie ślubu. Według dopisku w akcie: Paweł Wacław.",
-        "ur": "ok. 1895",
+        "uwaga": "Daty według BillionGraves. Według dopisku w akcie ślubu: Paweł Wacław.",
+        "ur": "1895",
         "ur_miejsce": "Zelów",
         "fakty": [
+          [
+            "Wiek",
+            "65 lat"
+          ],
           [
             "Ślub",
             "1 grudnia 1934, Bełchatów"
@@ -254,7 +278,10 @@
             "Wyznanie",
             "ewangelicko-reformowane"
           ]
-        ]
+        ],
+        "ur_data": "2 listopada 1895",
+        "zm": "1961",
+        "zm_data": "24 września 1961"
       },
       "dzieci": [],
       "tresc": [
@@ -317,15 +344,18 @@
           "tytul": "Miejsce pamięci",
           "historie": [
             {
-              "tytul": "Grób Emilii",
+              "tytul": "Grób Emilii i Pawła",
               "elementy": [
                 {
-                  "akapit": "Emilia Kimmer z domu Kulisz zmarła 25 sierpnia 1996 roku. Data urodzenia zapisana przy jej grobie, 24 września 1910 roku, zgadza się z aktem urodzenia."
+                  "akapit": "Emilia i Paweł są pochowani w jednym grobie, na nagrobku są imiona obojga. Paweł Kimmer zmarł 24 września 1961 roku, a Emilia, z domu Kulisz, 25 sierpnia 1996 roku."
+                },
+                {
+                  "akapit": "Data urodzenia Emilii w rekordzie grobu, 24 września 1910 roku, zgadza się z aktem urodzenia. Data urodzenia Pawła, 2 listopada 1895 roku, zgadza się z wiekiem podanym w akcie ślubu."
                 },
                 {
                   "przypis": {
                     "etykieta": "Źródło:",
-                    "tekst": "Grób Emilii Kimmer z d. Kulisz (billiongraves.com)",
+                    "tekst": "Grób Emilii Kimmer z d. Kulisz i Pawła Kimmera (billiongraves.com)",
                     "url": "https://billiongraves.com/grave/Emilia-Kimmer-Kulisz/44996161"
                   }
                 }
