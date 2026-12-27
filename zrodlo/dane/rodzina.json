@@ -547,7 +547,8 @@
           "plik": "zdjecia/reinhold-schliefke.jpg",
           "podpis": "Reinhold Gustav Schliefke",
           "maly": true
-        }
+        },
+        "rodzice": "martin-i-karoline"
       },
       "ona": {
         "imie": "Olga",
@@ -587,7 +588,8 @@
           "plik": "zdjecia/olga-schliefke.jpg",
           "podpis": "Olga Schliefke z d. Dawid",
           "maly": true
-        }
+        },
+        "rodzice": "jan-i-emilia"
       },
       "lista_dzieci": [
         {
@@ -630,42 +632,6 @@
                 },
                 {
                   "akt": "reinhold-i-olga-1924"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "tytul": "Rodzice i rodzeństwo",
-          "historie": [
-            {
-              "tytul": "Rodzina Reinholda",
-              "elementy": [
-                {
-                  "akapit": "Rodzicami Reinholda byli Martin Schliefke (1872–1929) i Karoline z domu Schulz (1867–1910)."
-                },
-                {
-                  "akapit": "Rodzeństwo: Martha, po mężu Kautz (1894–1985), Lydia (1896–1896), Olga (1898–1901), Maria (1900–1902) i Alexander (1905–1970)."
-                },
-                {
-                  "przypis": {
-                    "etykieta": "Źródło:",
-                    "tekst": "MyHeritage, drzewo prowadzone przez użytkownika serwisu"
-                  }
-                }
-              ]
-            },
-            {
-              "tytul": "Rodzina Olgi",
-              "elementy": [
-                {
-                  "akapit": "Rodzicami Olgi byli Jan Dawid (1866–1920) i Emilia z domu Eichelt. Dat Emilii nie podano. Z aktu ślubu wiadomo, że w październiku 1924 roku żyła."
-                },
-                {
-                  "przypis": {
-                    "etykieta": "Źródło:",
-                    "tekst": "MyHeritage, drzewo prowadzone przez użytkownika serwisu"
-                  }
                 }
               ]
             }
@@ -1610,6 +1576,159 @@
         "ona",
         "on"
       ]
+    },
+    {
+      "id": "jan-i-emilia",
+      "pokolenie": 3,
+      "on": {
+        "imie": "Jan",
+        "nazwisko": "Dawid",
+        "ur": "1866",
+        "zm": "1920",
+        "ojciec": "Wojciech Dawid",
+        "matka": "Marianna z d. Gotzlich",
+        "rodzice": "wojciech-i-marianna",
+        "uwaga": "Daty i rodzice według MyHeritage. Akt ślubu córki Olgi z 1924 roku potwierdza, że Jan był jej ojcem i już nie żył."
+      },
+      "ona": {
+        "imie": "Emilia",
+        "nazwisko": "Eichelt",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Dawid"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu córki Olgi. W październiku 1924 roku Emilia żyła."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Olga",
+          "strona": "reinhold-i-olga",
+          "opis": "ur. 16 kwietnia 1903, Pożdżenice, zm. 3 stycznia 1984; po mężu Schliefke"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "wojciech-i-marianna",
+      "pokolenie": 4,
+      "on": {
+        "imie": "Wojciech",
+        "nazwisko": "Dawid",
+        "ur": "1828",
+        "zm": "1904",
+        "uwaga": "Dane, także lista dzieci, według MyHeritage. Datę urodzenia wyliczono tam z wieku i oznaczono jako niepewną. Przy śmierci wskazano akt nr 32/1904 z Pożdżenic.",
+        "ur_data": "21 grudnia 1828",
+        "ur_miejsce": "Sternalice, powiat oleski",
+        "zm_data": "20 grudnia 1904",
+        "zm_miejsce": "Pożdżenice",
+        "fakty": [
+          [
+            "Ślub",
+            "1861, z Marianną"
+          ],
+          [
+            "Pierwsza żona",
+            "Rozalia z d. Gotzlich (1838–1860)"
+          ],
+          [
+            "Zawód",
+            "owczarz (1860, 1861)"
+          ]
+        ]
+      },
+      "ona": {
+        "imie": "Marianna",
+        "nazwisko": "Gotzlich",
+        "ur": "1845",
+        "zm": "1913",
+        "fakty": [
+          [
+            "Ślub",
+            "1861"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Dawid"
+          ]
+        ],
+        "uwaga": "Dane według MyHeritage, bez potwierdzenia w aktach."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Karol",
+          "opis": "1860–1860; prawdopodobnie syn Rozalii, pierwszej żony"
+        },
+        {
+          "imie": "Jan",
+          "strona": "jan-i-emilia",
+          "opis": "1866–1920"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "martin-i-karoline",
+      "pokolenie": 3,
+      "on": {
+        "imie": "Martin",
+        "nazwisko": "Schliefke",
+        "ur": "1872",
+        "zm": "1929",
+        "fakty": [
+          [
+            "W akcie z 1924",
+            "Marcin"
+          ]
+        ],
+        "uwaga": "Daty i lista dzieci według MyHeritage. Na ślubie Reinholda w 1924 roku świadkiem był Marcin Schliefke, wyrobnik z Zelowa, lat 52, najpewniej ojciec pana młodego."
+      },
+      "ona": {
+        "imie": "Karoline",
+        "nazwisko": "Schulz",
+        "ur": "1867",
+        "zm": "1910",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Schliefke"
+          ],
+          [
+            "W akcie z 1924",
+            "Karolina z Schulzów"
+          ]
+        ],
+        "uwaga": "Daty według MyHeritage. Akt ślubu Reinholda z 1924 roku potwierdza, że była jego matką i już nie żyła."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Martha",
+          "opis": "1894–1985; po mężu Kautz"
+        },
+        {
+          "imie": "Lydia",
+          "opis": "1896–1896"
+        },
+        {
+          "imie": "Olga",
+          "opis": "1898–1901"
+        },
+        {
+          "imie": "Maria",
+          "opis": "1900–1902"
+        },
+        {
+          "imie": "Reinhold",
+          "strona": "reinhold-i-olga",
+          "opis": "ur. 26 listopada 1902, Pożdżenice, zm. 22 grudnia 1983"
+        },
+        {
+          "imie": "Alexander",
+          "opis": "1905–1970"
+        }
+      ],
+      "tresc": []
     }
   ]
 }
