@@ -317,6 +317,14 @@
         "Ksiądz Alberyk Wojciechowski Proboszcz Kałowski sprawujący obowiązki Urzędnika Stanu Cywilnego"
       ],
       "uwaga": "Niepewny jest odczyt nazwisk Gorecki i Fetter oraz imienia Chrystyana Szulca. Wiek Marianny jest w akcie poprawiany. Końcówki wyrazów podano w dzisiejszej pisowni."
+    },
+    "krystian-i-anna-elzbieta-1838": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Numer 1. Holendry Fułkowskie.",
+        "Działo się w Kałowie dnia dwudziestego pierwszego Stycznia, tysiąc ośmset trzydziestego ósmego roku o godzinie dwunastej w południe. Wiadomo czyniemy iż w przytomności świadków Krystyana Kolis lat czterdzieści pięć i Macieia Kruszel lat czterdzieści maiących, obydway gospodarze w Fułkowskich Holendrach zamieszkali, na dniu dzisiejszym zawarte zostało religijne małżeństwo między Krystyanem Kolis młodzieńcem przy rodzicach dotąd zostaiącym, urodzonym w Holendrach Fułkowskich, synem Jeorgi i Anny Maryanny z Szultzów Kolisów małżonków gospodarzy zamieszkałych w Holendrach Fułkowskich, lat dwadzieścia siedm maiącym; a Panną Anną Elżbietą Kruszel córką Marcina i Krystyny Kruszlów małżonków przy rodzicach dotąd zostaiącą w Holendrach Fułkowskich na gospodarstwie zamieszkałych, urodzoną w Holendrach lat dwadzieścia maiącą.",
+        "Małżeństwo to poprzedziły trzy zapowiedzie w dniach siódmym, czternastym i dwudziestym pierwszym Stycznia roku bieżącego w Parafii Kałowskiej, iako też zezwolenie ustne obecnych Aktowi Małżeństwa rodziców nowozaslubionych. Tamowanie małżeństwa nie zaszło. Małżonkowie nowi oświadczają iż nie zawarli umowy przedslubney. Akt ten stawaiącym i świadkom pisać nie umieiącym przeczytany przez Nas został i podpisany."
+      ]
     }
   },
   "pary": [
@@ -1121,12 +1129,16 @@
             "wyrobnik, później gospodarz"
           ],
           [
+            "Ślub",
+            "21 stycznia 1838, Kałów"
+          ],
+          [
             "Mieszkał",
             "Kałów (1839), Holendry Fułkowskie (1841), Stoki (1853)"
           ],
           [
             "W aktach",
-            "Christian Kulisch, Krystyan Kolisz, Kulisz, Kulisch"
+            "Christian Kulisch, Krystyan Kolisz, Kolis, Kulisz, Kulisch"
           ]
         ],
         "uwaga": "Data i miejsce urodzenia według aktu urodzenia.",
@@ -1142,16 +1154,32 @@
         "nazwisko": "Kruschel",
         "fakty": [
           [
+            "Ślub",
+            "21 stycznia 1838, Kałów"
+          ],
+          [
+            "Mieszkała",
+            "Holendry Fułkowskie (1838)"
+          ],
+          [
             "Nazwisko po mężu",
             "Kulisz"
           ],
           [
             "W akcie z 1841",
             "Justyna"
+          ],
+          [
+            "W akcie ślubu",
+            "Anna Elżbieta Kruszel"
           ]
         ],
-        "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia córki Wilhelminy (23 lata).",
-        "ur": "ok. 1816"
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (20 lat).",
+        "ur": "ok. 1818",
+        "ur_miejsce": "Holendry Fułkowskie",
+        "ojciec": "Marcin Kruschel",
+        "matka": "Krystyna",
+        "rodzice": "marcin-i-krystyna"
       },
       "lista_dzieci": [
         {
@@ -1207,6 +1235,34 @@
                 },
                 {
                   "akt": "krystian-kulisz-1810"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Ślub",
+          "lata": "1838",
+          "historie": [
+            {
+              "tytul": "Akt ślubu Krystiana i Anny Elżbiety",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/krystian-i-anna-elzbieta-akt-slubu-1838.jpg",
+                    "podpis": "Akt ślubu Krystiana i Anny Elżbiety, w języku polskim",
+                    "zrodlo": "Parafia Kałów, akt nr 1/1838",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Krystian i Anna Elżbieta pobrali się w Kałowie 21 stycznia 1838 roku w południe. Zapowiedzi ogłoszono 7, 14 i 21 stycznia. Krystian miał 27 lat, a Anna Elżbieta 20. Oboje urodzili się w Holendrach Fułkowskich i do ślubu mieszkali tam z rodzicami."
+                },
+                {
+                  "akapit": "Rodzice obojga, Georg i Anna Maryanna Kuliszowie oraz Marcin i Krystyna Kruschelowie, byli przy spisaniu aktu i zgodzili się na ślub. Świadkami byli gospodarze z Holendrów Fułkowskich: Krystian Kolis, lat 45, i Maciej Kruszel, lat 40. Nikt z nich nie umiał pisać."
+                },
+                {
+                  "akt": "krystian-i-anna-elzbieta-1838"
                 }
               ]
             }
@@ -1304,6 +1360,10 @@
             "4 czerwca 1809, Kałów"
           ],
           [
+            "Żył w 1838",
+            "Holendry Fułkowskie (ślub syna)"
+          ],
+          [
             "Mieszkał",
             "Olędry Fułkowskie (1809), dom nr 5 (1810)"
           ],
@@ -1317,7 +1377,7 @@
           ],
           [
             "W aktach",
-            "Kulisz, Kólisch, Kulisch"
+            "Kulisz, Kólisch, Kulisch, Kolis"
           ]
         ],
         "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (24 lata). Akta nie podają imienia ojca.",
@@ -1339,6 +1399,10 @@
             "Olędry Fułkowskie (1809), dom nr 5 (1810)"
           ],
           [
+            "Żyła w 1838",
+            "Holendry Fułkowskie (ślub syna)"
+          ],
+          [
             "Metryka",
             "z kościoła ewangelickiego w Obrzycku"
           ],
@@ -1348,7 +1412,7 @@
           ],
           [
             "W aktach",
-            "Maryanna Szulcówna"
+            "Maryanna Szulcówna, Anna Maryanna"
           ]
         ],
         "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia syna Krystiana (16 lat).",
@@ -1426,6 +1490,53 @@
           ]
         }
       ]
+    },
+    {
+      "id": "marcin-i-krystyna",
+      "pokolenie": 5,
+      "podtytul": "rodzice Anny Elżbiety Kulisz z d. Kruschel",
+      "on": {
+        "imie": "Marcin",
+        "nazwisko": "Kruschel",
+        "fakty": [
+          [
+            "Zawód",
+            "gospodarz"
+          ],
+          [
+            "Mieszkał",
+            "Holendry Fułkowskie (1838)"
+          ],
+          [
+            "W akcie",
+            "Kruszel"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu córki z 1838 roku."
+      },
+      "ona": {
+        "imie": "Krystyna",
+        "nazwisko": "",
+        "fakty": [
+          [
+            "Mieszkała",
+            "Holendry Fułkowskie (1838)"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Kruschel"
+          ]
+        ],
+        "uwaga": "Nazwiska panieńskiego akt nie podaje."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Anna Elżbieta",
+          "strona": "krystian-i-anna-elzbieta",
+          "opis": "ur. ok. 1818, Holendry Fułkowskie; po mężu Kulisz"
+        }
+      ],
+      "tresc": []
     },
     {
       "id": "n-i-anna",
