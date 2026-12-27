@@ -34,7 +34,7 @@ oraz `"ojciec"` i `"matka"` (imiona i nazwiska). Menu, drzewo i linki uzupełni�
 
 ## Pola osoby i pary
 
-- Osoba: `ur`, `zm` (lata), `ur_data`, `ur_miejsce`, `zm_data`, `zm_miejsce`, `fakty`, `uwaga` oraz `portret` (`plik`, `podpis`, `zrodlo`). Nieznanych pól nie wpisuj, wtedy nie pokażą się na stronie.
+- Osoba: `ur`, `zm` (lata), `ur_data`, `ur_miejsce`, `zm_data`, `zm_miejsce`, `fakty`, `uwaga` oraz `portret` (`plik`, `podpis`, `zrodlo`, a przy bardzo małym zdjęciu `"maly": true`). Nieznanych pól nie wpisuj, wtedy nie pokażą się na stronie.
 - Dzieci: `"dzieci": [{"imie": "…"}]`.
 - Opowieść: `"tresc"` to lista rozdziałów (`tytul`, `lata`, `historie`). Elementy historii: `akapit`, `punkty`, `zdjecie`, `galeria`, `transkrypcja`, `przypis`.
 

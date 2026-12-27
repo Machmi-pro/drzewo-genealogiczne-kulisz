@@ -377,7 +377,12 @@
             "Rajnhold Gustaw"
           ]
         ],
-        "uwaga": "Daty urodzenia i śmierci według MyHeritage."
+        "uwaga": "Daty urodzenia i śmierci według MyHeritage.",
+        "portret": {
+          "plik": "zdjecia/reinhold-schliefke.jpg",
+          "podpis": "Reinhold Gustav Schliefke",
+          "maly": true
+        }
       },
       "ona": {
         "imie": "Olga",
@@ -412,7 +417,12 @@
             "ewangelickie"
           ]
         ],
-        "uwaga": "Daty urodzenia i śmierci według MyHeritage, które przy urodzeniu wskazuje akt nr 20/1903 z Pożdżenic."
+        "uwaga": "Daty urodzenia i śmierci według MyHeritage, które przy urodzeniu wskazuje akt nr 20/1903 z Pożdżenic.",
+        "portret": {
+          "plik": "zdjecia/olga-schliefke.jpg",
+          "podpis": "Olga Schliefke z d. Dawid",
+          "maly": true
+        }
       },
       "lista_dzieci": [
         {
