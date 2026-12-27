@@ -730,7 +730,8 @@
         },
         {
           "imie": "Gustav",
-          "opis": "1931–2015 (MyHeritage)"
+          "strona": "gustav-i-lydia",
+          "opis": "ur. 23 kwietnia 1931, Nowa Wola, zm. 4 lipca 2015, Bottrop; ślub w 1955 z Lydią Krüger"
         }
       ],
       "tresc": [
@@ -2022,6 +2023,54 @@
         "ona",
         "on"
       ]
+    },
+    {
+      "id": "gustav-i-lydia",
+      "pokolenie": 1.5,
+      "linia": "her",
+      "on": {
+        "imie": "Gustav",
+        "nazwisko": "Schliefke",
+        "ur": "1931",
+        "ur_data": "23 kwietnia 1931",
+        "ur_miejsce": "Nowa Wola koło Łasku",
+        "zm": "2015",
+        "zm_data": "4 lipca 2015",
+        "zm_miejsce": "Bottrop, Niemcy",
+        "ojciec": "Reinhold Schliefke",
+        "matka": "Olga z d. Dawid",
+        "rodzice": "reinhold-i-olga",
+        "fakty": [
+          [
+            "Wiek",
+            "84 lata"
+          ],
+          [
+            "Ślub",
+            "19 listopada 1955, Zelów"
+          ]
+        ],
+        "uwaga": "Dane według MyHeritage."
+      },
+      "ona": {
+        "imie": "Lydia",
+        "nazwisko": "Krüger",
+        "ur": "1927",
+        "zm": "2016",
+        "fakty": [
+          [
+            "Ślub",
+            "19 listopada 1955, Zelów"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Schliefke"
+          ]
+        ],
+        "uwaga": "Dane według MyHeritage."
+      },
+      "dzieci": [],
+      "tresc": []
     },
     {
       "id": "jan-i-emilia",
