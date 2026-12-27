@@ -19,7 +19,56 @@
       "pokolenie": 1,
       "on": {"imie": "Zenon", "nazwisko": "Kulisz", "ur": "1922", "zm": "1973", "ojciec": "Mieczysław Kulisz", "matka": "Władysława z d. Frezewitte", "rodzice": "mieczyslaw-i-wladyslawa"},
       "ona": {"imie": "Irma", "nazwisko": "Kulisz", "ur": "1923", "zm": "2004"},
-      "dzieci": [],
+      "lista_dzieci": [
+        {
+          "imie": "Waldemar",
+          "opis": "ur. 10 stycznia 1950, zm. 7 maja 1997",
+          "elementy": [
+            {
+              "akapit": "Pochowany w Łodzi na cmentarzu ewangelicko-augsburskim przy ul. Ogrodowej 43, we wspólnym grobie z bratem Emilem (sektor 36_G2, rząd 8, grób 12)."
+            },
+            {
+              "przypis": {
+                "etykieta": "Źródło:",
+                "tekst": "Grobonet i napis na nagrobku",
+                "url": "https://lodzogrodowa.grobonet.com/"
+              }
+            }
+          ]
+        },
+        {
+          "imie": "Zenon",
+          "opis": "ur. 3 września 1952, zm. 20 maja 2020",
+          "elementy": [
+            {
+              "akapit": "Pochowany w Łodzi na cmentarzu ewangelicko-augsburskim przy ul. Ogrodowej 43, obok braci (sektor 36_G2, rząd 8, grób 13)."
+            },
+            {
+              "przypis": {
+                "etykieta": "Źródło:",
+                "tekst": "Grobonet",
+                "url": "https://lodzogrodowa.grobonet.com/"
+              }
+            }
+          ]
+        },
+        {
+          "imie": "Emil",
+          "opis": "ur. 6 marca 1959, zm. 30 kwietnia 2018",
+          "elementy": [
+            {
+              "akapit": "Pochowany w Łodzi na cmentarzu ewangelicko-augsburskim przy ul. Ogrodowej 43, we wspólnym grobie z bratem Waldemarem."
+            },
+            {
+              "przypis": {
+                "etykieta": "Źródło:",
+                "tekst": "Grobonet i napis na nagrobku",
+                "url": "https://lodzogrodowa.grobonet.com/"
+              }
+            }
+          ]
+        }
+      ],
       "tresc": [
         {
           "tytul": "Miejsce pamięci",
@@ -387,11 +436,15 @@
             "76 lat (na nagrobku: 74)"
           ],
           [
+            "Pochowana",
+            "Łódź, cmentarz ewangelicko-augsburski, ul. Ogrodowa 43"
+          ],
+          [
             "Nazwisko po mężu",
             "Zaborowska"
           ]
         ],
-        "uwaga": "Data śmierci według nagrobka, na którym jest tylko drugie imię: Mieczysława."
+        "uwaga": "Data śmierci według nagrobka i Grobonetu. Na nagrobku jest tylko drugie imię: Mieczysława."
       },
       "on": {
         "imie": "",
@@ -467,7 +520,7 @@
                   "zdjecie": {
                     "plik": "zdjecia/nagrobek-mieczyslawa-zaborowska.jpg",
                     "podpis": "Nagrobek Mieczysławy Zaborowskiej",
-                    "zrodlo": "Grobonet, Łódź, ul. Ogrodowa",
+                    "zrodlo": "Grobonet, cmentarz ewangelicko-augsburski w Łodzi, ul. Ogrodowa 43",
                     "url": "https://lodzogrodowa.grobonet.com/osoba/1106",
                     "szeroko": true
                   }
@@ -482,11 +535,11 @@
                       "zm. 13 XII 1988 r.",
                       "Ave Maria"
                     ],
-                    "uwaga": "Trzecia cyfra roku jest wytarta, odczytana jako 8."
+                    "uwaga": "Trzecia cyfra roku jest wytarta, ale rok 1988 potwierdza Grobonet."
                   }
                 },
                 {
-                  "akapit": "Wiek na nagrobku nie zgadza się z aktem urodzenia. Według aktu Janina Mieczysława w dniu śmierci miałaby 76 lat, a nie 74."
+                  "akapit": "Wiek na nagrobku nie zgadza się z aktem urodzenia. Według aktu Janina Mieczysława w dniu śmierci miałaby 76 lat, a nie 74. Grobonet podaje datę urodzenia 1 stycznia 1914 roku, która wygląda na wyliczoną z wieku na nagrobku."
                 }
               ]
             }
