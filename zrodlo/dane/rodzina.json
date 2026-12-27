@@ -17,7 +17,7 @@
     {
       "id": "zenon-i-irma",
       "pokolenie": 1,
-      "on": {"imie": "Zenon", "nazwisko": "Kulisz", "ur": "1922", "zm": "1973"},
+      "on": {"imie": "Zenon", "nazwisko": "Kulisz", "ur": "1922", "zm": "1973", "ojciec": "Mieczysław Kulisz", "matka": "Władysława z d. Frisewitte", "rodzice": "mieczyslaw-i-wladyslawa"},
       "ona": {"imie": "Irma", "nazwisko": "Kulisz", "ur": "1923", "zm": "2004"},
       "dzieci": [],
       "tresc": [
@@ -29,6 +29,134 @@
               "elementy": [
                 {"zdjecie": {"plik": "zdjecia/nagrobek-zenon-i-irma.jpg", "podpis": "Nagrobek Zenona i Irmy Kulisz", "szeroko": true}},
                 {"transkrypcja": {"naglowek": "Napis na nagrobku", "linie": ["Ś.P.", "Zenon Kulisz", "1922–1973", "Irma Kulisz", "1923–2004", "Pokój ich duszom"]}}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mieczyslaw-i-wladyslawa",
+      "pokolenie": 2,
+      "on": {
+        "imie": "Mieczysław",
+        "nazwisko": "Kulisz",
+        "ur": "ok. 1884",
+        "fakty": [
+          [
+            "Zawód",
+            "sklepikarz, kupiec"
+          ],
+          [
+            "Mieszkał",
+            "Zelów, Wadlew"
+          ],
+          [
+            "W aktach",
+            "Kulisch"
+          ]
+        ],
+        "uwaga": "Rok urodzenia wyliczony z wieku podanego w aktach dzieci. W indeksie ślubu córki Emilii: Emil Mieczysław."
+      },
+      "ona": {
+        "imie": "Władysława",
+        "nazwisko": "Frisewitte",
+        "ur": "ok. 1886",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Kulisz"
+          ],
+          [
+            "W aktach",
+            "Frisewitte, Fryzewicz, Fresewit"
+          ]
+        ],
+        "uwaga": "Rok urodzenia wyliczony z wieku podanego w aktach dzieci. Nazwisko panieńskie w każdym akcie zapisano inaczej."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Emilia",
+          "opis": "ur. 24 września 1910, Zelów"
+        },
+        {
+          "imie": "Janina Mieczysława",
+          "opis": "ur. 25 grudnia 1911, Wadlew"
+        },
+        {
+          "imie": "Włodzimierz Reinhold",
+          "opis": "ur. 11 marca 1916, Wadlew"
+        },
+        {
+          "imie": "Zenon",
+          "opis": "1922–1973",
+          "strona": "zenon-i-irma"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Akta urodzenia dzieci",
+          "lata": "1910–1916",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Emilia",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/emilia-akt-urodzenia-1910.jpg",
+                    "podpis": "Akt urodzenia Emilii, w języku rosyjskim",
+                    "zrodlo": "Parafia ewangelicka Pożdżenice, akt nr 51/1910",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Akt spisano 26 grudnia 1910 roku (13 grudnia według starego stylu) w Pożdżenicach. Stawił się Mieczysław Kulisch, sklepikarz mieszkający w Zelowie, lat 26, i okazał dziewczynkę urodzoną w Zelowie 24 września (11 września starego stylu) o czwartej po południu z jego żony Władysławy z domu Frisewitte, lat 24."
+                },
+                {
+                  "akapit": "Świadkami byli Adolf Kulisch, sklepikarz z Wadlewa, lat 33, i Aleksander Benke, rolnik z Pożdżenic, lat 30. Rodzicami chrzestnymi zostali Adolf Kulisch i Bronisława Frisewitte. Opóźnienie aktu wyjaśniono okolicznościami rodzinnymi."
+                },
+                {
+                  "akapit": "Według indeksu Geneteki Emilia wyszła w 1934 roku za Pawła Kimmera, syna Józefa i Apolonii Fresewitt (parafia ewangelicko-augsburska Bełchatów, akt nr 50)."
+                }
+              ]
+            },
+            {
+              "tytul": "Janina Mieczysława",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/janina-akt-urodzenia-1912.jpg",
+                    "podpis": "Akt urodzenia Janiny Mieczysławy, w języku rosyjskim. Na dole podpis ojca: Mieczysław Kulisz",
+                    "zrodlo": "Parafia ewangelicka Piotrków Trybunalski, akt nr 53/1912",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Akt spisano 8 maja 1912 roku (25 kwietnia starego stylu) w Piotrkowie. Mieczysław Kulisch, sklepikarz z Wadlewa, lat 27, okazał dziewczynkę urodzoną w Wadlewie 25 grudnia 1911 roku (12 grudnia starego stylu) o czwartej rano z jego żony Władysławy z domu Fryzewicz, lat 25."
+                },
+                {
+                  "akapit": "Świadkami byli właściciele domów z Piotrkowa: Wilhelm Wojnowski, lat 52, i Jan Monka (Mąka, odczyt niepewny), lat 44. Rodzicami chrzestnymi zostali Wilhelm Wojnowski i Albertyna Wojnowska. Pod aktem ojciec podpisał się po polsku: Mieczysław Kulisz."
+                }
+              ]
+            },
+            {
+              "tytul": "Włodzimierz Reinhold",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/wlodzimierz-akt-urodzenia-1916.jpg",
+                    "podpis": "Akt urodzenia Włodzimierza Reinholda, w języku polskim",
+                    "zrodlo": "Parafia ewangelicka Piotrków Trybunalski, akt nr 62/1916",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Akt spisano 13 lipca 1916 roku w Piotrkowie. Mieczysław Kulisch, kupiec zamieszkały w Wadlewie, lat 31, okazał chłopca urodzonego w Wadlewie 11 marca 1916 roku o czwartej po południu z jego żony Władysławy z domu Fresewit, lat 29."
+                },
+                {
+                  "akapit": "Świadkami byli Józef Kulisch, kupiec z Wadlewa, lat 45, i Wilhelm Wojnowski, właściciel domu w Piotrkowie, lat 56. Rodzicami chrzestnymi zostali wspomniany Kulisch i Emilia Wojnowska."
+                }
               ]
             }
           ]
