@@ -17,7 +17,7 @@
     {
       "id": "zenon-i-irma",
       "pokolenie": 1,
-      "on": {"imie": "Zenon", "nazwisko": "Kulisz", "ur": "1922", "zm": "1973", "ojciec": "Mieczysław Kulisz", "matka": "Władysława z d. Frisewitte", "rodzice": "mieczyslaw-i-wladyslawa"},
+      "on": {"imie": "Zenon", "nazwisko": "Kulisz", "ur": "1922", "zm": "1973", "ojciec": "Mieczysław Kulisz", "matka": "Władysława z d. Frezewitte", "rodzice": "mieczyslaw-i-wladyslawa"},
       "ona": {"imie": "Irma", "nazwisko": "Kulisz", "ur": "1923", "zm": "2004"},
       "dzieci": [],
       "tresc": [
@@ -60,7 +60,7 @@
       },
       "ona": {
         "imie": "Władysława",
-        "nazwisko": "Frisewitte",
+        "nazwisko": "Frezewitte",
         "ur": "1887",
         "fakty": [
           [
@@ -72,7 +72,7 @@
             "Frisewitte, Fryzewicz, Fresewit"
           ]
         ],
-        "uwaga": "Rok urodzenia według nagrobka. Nazwisko panieńskie w każdym akcie zapisano inaczej, na nagrobku: Frezewitte."
+        "uwaga": "Rok urodzenia i nazwisko panieńskie według nagrobka. W każdym akcie nazwisko zapisano inaczej."
       },
       "lista_dzieci": [
         {
@@ -182,13 +182,13 @@
                       "Ś.P.",
                       "Władysława Kulisz",
                       "z d. Frezewitte",
-                      "ur. […] 1887, zm. […]",
+                      "ur. 17.0[?].1887, zm. 18.11.194[?]",
                       "Mieczysław Kulisz",
-                      "ur. […] 1885, zm. […]",
+                      "ur. 1[?].0[?].1885, zm. 26.04.194[?]",
                       "zakatowany przez milicję",
                       "Błogosławieni, którzy w […] umierają"
                     ],
-                    "uwaga": "[…] oznacza miejsca nieczytelne na zdjęciu, a w ostatnim wersie zasłonięte kwiatami."
+                    "uwaga": "Zdjęcie jest nieostre, więc odczyt dziennych dat i dat śmierci jest niepewny. [?] oznacza nieczytelną cyfrę, […] słowo zasłonięte kwiatami."
                   }
                 }
               ]
