@@ -166,6 +166,24 @@
         "Urzędnik Stanu Cywilnego [podpis nieczytelny]",
         "Podpisy: Wilhelm Wojnowski, Ludwik Szrajber"
       ]
+    },
+    "jan-i-emilia-1900": {
+      "jezyk": "rosyjski",
+      "oryginal": [
+        "№ 3. Поздзенице и Анелинъ.",
+        "Состоялось въ городѣ Здунской Волѣ четырнадцатаго, двадцать шестаго Февраля тысяча девятсотаго года въ два часа по полудни. Объявляемъ что въ присутствіи свидѣтелей Александра Денель тридцати трехъ лѣтъ отъ роду и Юзефа Шульцъ пятидесяти пяти лѣтъ отъ роду обоихъ земледѣльцевъ жительствующихъ перваго въ Маркувкѣ, второго же въ Анелинѣ, заключено сего числа въ здѣшнемъ евангелическомъ костелѣ религіозный брачный союзъ между Яномъ Давидъ /:Dawid Jan:/ холостымъ земледѣльцемъ жительствующимъ въ колоніи Поздзенице, сыномъ земледѣльца Войцѣха Давидъ и его жены Маріанны урожденной Гоцлихъ, жительствующихъ въ Поздзеницахъ, родившимся въ деревни Острувъ около Ласка евангелическаго вѣроисповѣданія, тридцати трехъ лѣтъ отъ роду и дѣвицею Эмиліею Эйхельтъ /:Emilja Eichelt:/ дочерью Карла и Дороты урожденной Шаубъ супруговъ Эйхельтъ земледѣльцевъ, родившеюся въ колоніи Анелинѣ, евангелическаго вѣроисповѣданія двадцати одинъ лѣтъ отъ роду, жительствующею въ Анелинѣ при своихъ родителяхъ.",
+        "Браку сему предшествовали три оглашенія опубликованные въ Ласко-Здунсковольскомъ костелѣ какъ приходскимъ новобрачной и въ Поздзеницко-Белхатовскомъ костелѣ какъ приходскомъ новобрачнаго въ дняхъ одиннадцатомъ, восемнадцатомъ и двадцать пятомъ Февраля текущаго года. Новобрачные объявили что брачный договоръ между ними заключенъ не былъ. Актъ сей новобрачнымъ и свидѣтелямъ прочитанъ, Нами и новобрачными подписанъ, свидѣтели же объявили что они писать не знаютъ.",
+        "Пасторъ Кс. Ф. Бернеръ",
+        "Podpisy: Jan Dawid, Emilie Eichelt"
+      ],
+      "przeklad": [
+        "Nr 3. Pożdżenice i Anielin.",
+        "Działo się w mieście Zduńskiej Woli czternastego (dwudziestego szóstego) lutego tysiąc dziewięćsetnego roku o godzinie drugiej po południu. Oświadczamy, że w obecności świadków Aleksandra Denela, lat trzydzieści trzy, i Józefa Szulca, lat pięćdziesiąt pięć, obydwu rolników, zamieszkałych pierwszy w Markówce, a drugi w Anielinie, zawarty został dnia dzisiejszego w tutejszym kościele ewangelickim religijny związek małżeński między Janem Dawidem (Dawid Jan), kawalerem, rolnikiem zamieszkałym w kolonii Pożdżenice, synem rolnika Wojciecha Dawida i jego żony Marianny z domu Goclich, zamieszkałych w Pożdżenicach, urodzonym we wsi Ostrów koło Łasku, wyznania ewangelickiego, lat trzydzieści trzy, a panną Emilią Eichelt (Emilja Eichelt), córką Karola i Doroty z domu Szaub, małżonków Eicheltów, rolników, urodzoną w kolonii Anielin, wyznania ewangelickiego, lat dwadzieścia jeden, zamieszkałą w Anielinie przy swoich rodzicach.",
+        "Małżeństwo to poprzedziły trzy zapowiedzi ogłoszone w kościele łasko-zduńskowolskim jako parafialnym panny młodej i w kościele pożdżenicko-bełchatowskim jako parafialnym pana młodego w dniach jedenastym, osiemnastym i dwudziestym piątym lutego bieżącego roku. Nowożeńcy oświadczyli, że umowa przedślubna między nimi nie została zawarta. Akt ten nowożeńcom i świadkom przeczytany, przez Nas i nowożeńców podpisany, świadkowie zaś oświadczyli, że pisać nie umieją.",
+        "Pastor ks. F. Berner",
+        "Podpisy: Jan Dawid, Emilie Eichelt"
+      ],
+      "uwaga": "Odczyt nazwisk Denel, Goclich i Berner jest niepewny."
     }
   },
   "pary": [
@@ -1588,27 +1606,122 @@
         "ojciec": "Wojciech Dawid",
         "matka": "Marianna z d. Gotzlich",
         "rodzice": "wojciech-i-marianna",
-        "uwaga": "Daty i rodzice według MyHeritage. Akt ślubu córki Olgi z 1924 roku potwierdza, że Jan był jej ojcem i już nie żył."
+        "uwaga": "Miejsce urodzenia i rodzice według aktu ślubu z 1900 roku (33 lata), lata urodzenia i śmierci według MyHeritage. W październiku 1924 roku Jan już nie żył, co podaje akt ślubu córki Olgi.",
+        "ur_miejsce": "Ostrów koło Łasku",
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik"
+          ],
+          [
+            "Ślub",
+            "26 lutego 1900, Zduńska Wola"
+          ],
+          [
+            "Mieszkał",
+            "Pożdżenice (1900)"
+          ],
+          [
+            "Wyznanie",
+            "ewangelickie"
+          ]
+        ]
       },
       "ona": {
         "imie": "Emilia",
         "nazwisko": "Eichelt",
         "fakty": [
           [
+            "Ślub",
+            "26 lutego 1900, Zduńska Wola"
+          ],
+          [
+            "Mieszkała",
+            "Anielin (do ślubu)"
+          ],
+          [
+            "Wyznanie",
+            "ewangelickie"
+          ],
+          [
             "Nazwisko po mężu",
             "Dawid"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu córki Olgi. W październiku 1924 roku Emilia żyła."
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (21 lat). W październiku 1924 roku Emilia żyła, co podaje akt ślubu córki Olgi.",
+        "ur": "ok. 1879",
+        "ur_miejsce": "Anielin",
+        "ojciec": "Karol Eichelt",
+        "matka": "Dorota z d. Szaub",
+        "rodzice": "karol-i-dorota"
       },
       "lista_dzieci": [
+        {
+          "imie": "Emma",
+          "strona": "emma-dawid",
+          "opis": "1901–1922"
+        },
         {
           "imie": "Olga",
           "strona": "reinhold-i-olga",
           "opis": "ur. 16 kwietnia 1903, Pożdżenice, zm. 3 stycznia 1984; po mężu Schliefke"
+        },
+        {
+          "imie": "Rudolf",
+          "strona": "rudolf-i-teofila",
+          "opis": "ur. 1905; ślub w 1929 z Teofilą Kirbs"
+        },
+        {
+          "imie": "Rozamunda",
+          "strona": "rozamunda-dawid",
+          "opis": "1910–1918"
+        },
+        {
+          "imie": "Adolf",
+          "strona": "adolf-dawid",
+          "opis": "1912–1932"
+        },
+        {
+          "imie": "Klara",
+          "strona": "klara-dawid",
+          "opis": "ur. 1918"
+        },
+        {
+          "imie": "Wanda",
+          "strona": "wanda-i-aleksander",
+          "opis": "rok urodzenia nieznany, zm. 1930; ślub w 1927 z Aleksandrem Kirbsem"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Ślub",
+          "lata": "26 lutego 1900",
+          "historie": [
+            {
+              "tytul": "Akt ślubu Jana i Emilii",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/jan-i-emilia-akt-slubu-1900.jpg",
+                    "podpis": "Akt ślubu Jana i Emilii, w języku rosyjskim, z podpisami nowożeńców",
+                    "zrodlo": "Parafia ewangelicka Łask, akt nr 3/1900",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Jan i Emilia pobrali się w kościele ewangelickim w Zduńskiej Woli 26 lutego 1900 roku (14 lutego starego stylu) o drugiej po południu. Jan był rolnikiem w Pożdżenicach i miał 33 lata. Emilia miała 21 lat i mieszkała z rodzicami w Anielinie."
+                },
+                {
+                  "akapit": "Świadkami byli rolnicy Aleksander Denel z Markówki, lat 33, i Józef Szulc z Anielina, lat 55. Nowożeńcy podpisali się pod aktem."
+                },
+                {
+                  "akt": "jan-i-emilia-1900"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "wojciech-i-marianna",
@@ -1618,7 +1731,7 @@
         "nazwisko": "Dawid",
         "ur": "1828",
         "zm": "1904",
-        "uwaga": "Dane, także lista dzieci, według MyHeritage. Datę urodzenia wyliczono tam z wieku i oznaczono jako niepewną. Przy śmierci wskazano akt nr 32/1904 z Pożdżenic.",
+        "uwaga": "Daty, pierwsza żona i lista dzieci według MyHeritage. Datę urodzenia wyliczono tam z wieku i oznaczono jako niepewną. Przy śmierci wskazano akt nr 32/1904 z Pożdżenic. Zawód i miejsce zamieszkania w 1900 roku według aktu ślubu syna Jana.",
         "ur_data": "21 grudnia 1828",
         "ur_miejsce": "Sternalice, powiat oleski",
         "zm_data": "20 grudnia 1904",
@@ -1634,7 +1747,11 @@
           ],
           [
             "Zawód",
-            "owczarz (1860, 1861)"
+            "owczarz (1860, 1861), rolnik (1900)"
+          ],
+          [
+            "Mieszkał",
+            "Pożdżenice (1900)"
           ]
         ]
       },
@@ -1651,9 +1768,17 @@
           [
             "Nazwisko po mężu",
             "Dawid"
+          ],
+          [
+            "Mieszkała",
+            "Pożdżenice (1900)"
+          ],
+          [
+            "W akcie z 1900",
+            "Goclich"
           ]
         ],
-        "uwaga": "Dane według MyHeritage, bez potwierdzenia w aktach."
+        "uwaga": "Daty według MyHeritage. Akt ślubu Jana z 1900 roku potwierdza, że była jego matką."
       },
       "lista_dzieci": [
         {
@@ -1729,6 +1854,306 @@
         }
       ],
       "tresc": []
+    },
+    {
+      "id": "karol-i-dorota",
+      "pokolenie": 4,
+      "on": {
+        "imie": "Karol",
+        "nazwisko": "Eichelt",
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik"
+          ],
+          [
+            "Mieszkał",
+            "Anielin (1900)"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu córki Emilii z 1900 roku."
+      },
+      "ona": {
+        "imie": "Dorota",
+        "nazwisko": "Szaub",
+        "fakty": [
+          [
+            "Mieszkała",
+            "Anielin (1900)"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Eichelt"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu córki Emilii z 1900 roku."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Emilia",
+          "strona": "jan-i-emilia",
+          "opis": "ur. ok. 1879, Anielin; po mężu Dawid"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "emma-dawid",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "on": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "ona": {
+        "imie": "Emma",
+        "nazwisko": "Dawid",
+        "ojciec": "Jan Dawid",
+        "matka": "Emilia z d. Eichelt",
+        "rodzice": "jan-i-emilia",
+        "ur": "1901",
+        "ur_miejsce": "Anielin",
+        "zm": "1922",
+        "zm_miejsce": "Pożdżenice",
+        "fakty": [
+          [
+            "Akt urodzenia",
+            "nr 42/1901, parafia ewangelicka Łask"
+          ],
+          [
+            "Akt zgonu",
+            "nr 7/1922, parafia ewangelicka Pożdżenice"
+          ]
+        ],
+        "uwaga": "Dane według indeksów Geneteki. Lata to roczniki aktów."
+      },
+      "dzieci": [],
+      "tresc": [],
+      "kolejnosc": [
+        "ona",
+        "on"
+      ]
+    },
+    {
+      "id": "rudolf-i-teofila",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "on": {
+        "imie": "Rudolf",
+        "nazwisko": "Dawid",
+        "ojciec": "Jan Dawid",
+        "matka": "Emilia z d. Eichelt",
+        "rodzice": "jan-i-emilia",
+        "ur": "1905",
+        "ur_miejsce": "Pożdżenice",
+        "fakty": [
+          [
+            "Ślub",
+            "1929, Pożdżenice"
+          ],
+          [
+            "Akt urodzenia",
+            "nr 27/1905, parafia ewangelicka Pożdżenice"
+          ],
+          [
+            "Akt ślubu",
+            "nr 18/1929, parafia ewangelicka Pożdżenice"
+          ]
+        ],
+        "uwaga": "Dane według indeksów Geneteki. Rok urodzenia to rocznik aktu."
+      },
+      "ona": {
+        "imie": "Teofila",
+        "nazwisko": "Kirbs",
+        "ojciec": "Ferdynand Kirbs",
+        "matka": "Rozalia z d. Niewiadomska",
+        "fakty": [
+          [
+            "Ślub",
+            "1929, Pożdżenice"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Dawid"
+          ],
+          [
+            "Akt ślubu",
+            "nr 18/1929, parafia ewangelicka Pożdżenice"
+          ]
+        ],
+        "uwaga": "Dane według indeksów Geneteki."
+      },
+      "dzieci": [],
+      "tresc": []
+    },
+    {
+      "id": "wanda-i-aleksander",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "on": {
+        "imie": "Aleksander",
+        "nazwisko": "Kirbs",
+        "ojciec": "Ferdynand Kirbs",
+        "matka": "Rozalia z d. Niewiadomska",
+        "fakty": [
+          [
+            "Ślub",
+            "1927, Pożdżenice"
+          ],
+          [
+            "Akt ślubu",
+            "nr 6/1927, parafia ewangelicka Pożdżenice"
+          ]
+        ],
+        "uwaga": "Dane według indeksów Geneteki."
+      },
+      "ona": {
+        "imie": "Wanda",
+        "nazwisko": "Dawid",
+        "ojciec": "Jan Dawid",
+        "matka": "Emilia z d. Eichelt",
+        "rodzice": "jan-i-emilia",
+        "zm": "1930",
+        "zm_miejsce": "Wola Pożdżenicka",
+        "fakty": [
+          [
+            "Ślub",
+            "1927, Pożdżenice"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Kirbs"
+          ],
+          [
+            "Akt ślubu",
+            "nr 6/1927, parafia ewangelicka Pożdżenice"
+          ],
+          [
+            "Akt zgonu",
+            "nr 15/1930, parafia ewangelicka Pożdżenice"
+          ]
+        ],
+        "uwaga": "Dane według indeksów Geneteki. Rok śmierci to rocznik aktu."
+      },
+      "dzieci": [],
+      "tresc": [],
+      "kolejnosc": [
+        "ona",
+        "on"
+      ]
+    },
+    {
+      "id": "rozamunda-dawid",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "on": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "ona": {
+        "imie": "Rozamunda",
+        "nazwisko": "Dawid",
+        "ojciec": "Jan Dawid",
+        "matka": "Emilia z d. Eichelt",
+        "rodzice": "jan-i-emilia",
+        "ur": "1910",
+        "ur_miejsce": "Pożdżenice",
+        "zm": "1918",
+        "zm_miejsce": "Pożdżenice",
+        "fakty": [
+          [
+            "Akt urodzenia",
+            "nr 25/1910, parafia ewangelicka Pożdżenice"
+          ],
+          [
+            "Akt zgonu",
+            "nr 2/1918, parafia ewangelicka Pożdżenice"
+          ]
+        ],
+        "uwaga": "Dane według indeksów Geneteki. Lata to roczniki aktów."
+      },
+      "dzieci": [],
+      "tresc": [],
+      "kolejnosc": [
+        "ona",
+        "on"
+      ]
+    },
+    {
+      "id": "adolf-dawid",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "on": {
+        "imie": "Adolf",
+        "nazwisko": "Dawid",
+        "ojciec": "Jan Dawid",
+        "matka": "Emilia z d. Eichelt",
+        "rodzice": "jan-i-emilia",
+        "ur": "1912",
+        "ur_miejsce": "Pożdżenice",
+        "zm": "1932",
+        "zm_miejsce": "Pożdżenice",
+        "fakty": [
+          [
+            "Akt urodzenia",
+            "nr 61/1912, parafia ewangelicka Pożdżenice"
+          ],
+          [
+            "Akt zgonu",
+            "nr 16/1932, parafia ewangelicka Pożdżenice"
+          ]
+        ],
+        "uwaga": "Dane według indeksów Geneteki. Lata to roczniki aktów."
+      },
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [],
+      "tresc": []
+    },
+    {
+      "id": "klara-dawid",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "on": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "ona": {
+        "imie": "Klara",
+        "nazwisko": "Dawid",
+        "ojciec": "Jan Dawid",
+        "matka": "Emilia z d. Eichelt",
+        "rodzice": "jan-i-emilia",
+        "ur": "1918",
+        "ur_miejsce": "Pożdżenice",
+        "fakty": [
+          [
+            "Akt urodzenia",
+            "nr 24/1918, parafia ewangelicka Pożdżenice"
+          ]
+        ],
+        "uwaga": "Dane według indeksów Geneteki. Rok urodzenia to rocznik aktu."
+      },
+      "dzieci": [],
+      "tresc": [],
+      "kolejnosc": [
+        "ona",
+        "on"
+      ]
     }
   ]
 }

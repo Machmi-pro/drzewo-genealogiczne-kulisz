@@ -27,7 +27,7 @@
     });
     svg.setAttribute('width',W);svg.setAttribute('height',H);svg.innerHTML=paths.join('');
     cv.style.width=W+'px';cv.style.height=H+'px';
-    if(!laid)S=Math.min(1,Math.floor(sc.clientWidth/W*100)/100);  // na start: całe drzewo, jeśli się mieści
+    if(!laid)S=Math.max(0.45,Math.min(1,Math.floor(sc.clientWidth/W*100)/100));  // na start: całe drzewo, ale nie mniejsze niż czytelne
     zoom(S,true);laid=true;labels();
   }
   function zoom(s,keep){
