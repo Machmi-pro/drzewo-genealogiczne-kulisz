@@ -359,6 +359,15 @@
       "oryginal": [
         "1. Działo się w Poddębicach dnia siedemnastego Stycznia tysiąc ośmset sześćdziesiątego drugiego roku o godzinie pierwszej po południu. Stawili się Marcin Kulisz lat trzydzieści pięć i Krystyan Schulz lat czterdzieści pięć mający obaj okupnicy w Wilkowie zamieszkali i oświadczyli iż dnia piętnastego miesiąca bieżącego o godzinie czwartej po południu w Wilkowie umarł Jerzy Kulisz, przy synie w Wilkowie zamieszkały lat siedemdziesiąt ośm mający, rodem z Lubowa, syn Krystyana i Anny Doroty małżonków Kulisz owczarzów zmarłych, wdowiec po żonie Maryannie Kulisz. Po przekonaniu się naocznie o zejściu Jerzego Kulisz Akt ten stawającym z których pierwszy jest synem zmarłego przeczytany a że pisać nie umieją przez Nas samych podpisany został."
       ]
+    },
+    "krystian-kohlisch-1803": {
+      "jezyk": "niemiecki",
+      "oryginal": [
+        "44. d. 28. Julius ist in Lubowe der freigesessene Wirth Christjan Kohlisch begraben, welcher am 26. hujus am Scharlach Fieber in seinem Alter von 53 Jahren verstorben."
+      ],
+      "przeklad": [
+        "44. Dnia 28 lipca pochowano w Lubowie wolnego gospodarza Christiana Kohlischa, który zmarł 26 tego miesiąca na szkarlatynę w wieku 53 lat."
+      ]
     }
   },
   "pary": [
@@ -1516,7 +1525,7 @@
                   "akapit": "Zapowiedzi ogłoszono dwa razy, w niedziele 7 i 14 maja 1809 roku o jedenastej przed południem. Proboszcz odczytał je przed drzwiami domu gminnego w Kałowie i przybił na drzwiach."
                 },
                 {
-                  "akapit": "Ojciec Georga zmarł w 1806 roku we wsi Lubowo koło Wronek. Matka, Anna z domu Sidow, nadal tam mieszkała i zgodziła się na ślub."
+                  "akapit": "Ojciec Georga, Krystian, zmarł w 1803 roku we wsi Lubowo koło Wronek. Matka, Anna z domu Sidow, nadal tam mieszkała i zgodziła się na ślub."
                 },
                 {
                   "akt": "georg-zapowiedz-1-1809"
@@ -1777,15 +1786,26 @@
       "on": {
         "imie": "Krystian",
         "nazwisko": "Kulisz",
-        "zm": "1806",
+        "zm": "1803",
         "zm_miejsce": "Lubowo koło Wronek",
         "fakty": [
           [
             "Zawód",
-            "owczarz"
+            "wolny gospodarz (1803), owczarz (według aktu z 1862)"
+          ],
+          [
+            "Pochowany",
+            "28 lipca 1803"
+          ],
+          [
+            "W aktach",
+            "Christjan Kohlisch, Krystian Kulisz"
           ]
         ],
-        "uwaga": "Imię i zawód według aktu zgonu syna z 1862 roku, rok śmierci według zapowiedzi i aktu ślubu syna z 1809 roku."
+        "uwaga": "Data śmierci i wiek według aktu pochówku, rok urodzenia obliczony z wieku (53 lata).",
+        "ur": "ok. 1750",
+        "zm_data": "26 lipca 1803",
+        "ojciec": "Michael Kohlisch (według drzewa FamilySearch)"
       },
       "ona": {
         "imie": "Anna Dorota",
@@ -1804,7 +1824,7 @@
             "Sidówna, z Sidow"
           ]
         ],
-        "uwaga": "Dane według zapowiedzi i aktu ślubu syna Georga z 1809 roku oraz jego aktu zgonu z 1862 roku. W 1809 roku była wdową."
+        "uwaga": "Dane według zapowiedzi i aktu ślubu syna Georga z 1809 roku oraz jego aktu zgonu z 1862 roku. Od 1803 roku była wdową."
       },
       "lista_dzieci": [
         {
@@ -1856,7 +1876,34 @@
           "opis": ""
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Śmierć Krystiana",
+          "lata": "1803",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Akt pochówku Krystiana",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/krystian-kohlisch-akt-zgonu-1803.jpg",
+                    "podpis": "Księga zgonów, wpis nr 44 (lewa strona), w języku niemieckim",
+                    "zrodlo": "Parafia ewangelicka we Wronkach, wpis nr 44/1803. Archiwum Państwowe w Poznaniu",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Christian Kohlisch, wolny gospodarz z Lubowa, zmarł 26 lipca 1803 roku na szkarlatynę, mając 53 lata. Pochowano go dwa dni później."
+                },
+                {
+                  "akt": "krystian-kohlisch-1803"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "jan-i-katarzyna",
