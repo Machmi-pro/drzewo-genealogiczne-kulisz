@@ -41,7 +41,7 @@
       "on": {
         "imie": "Mieczysław",
         "nazwisko": "Kulisz",
-        "ur": "ok. 1884",
+        "ur": "1885",
         "fakty": [
           [
             "Zawód",
@@ -56,12 +56,12 @@
             "Kulisch"
           ]
         ],
-        "uwaga": "Rok urodzenia wyliczony z wieku podanego w aktach dzieci. W indeksie ślubu córki Emilii: Emil Mieczysław."
+        "uwaga": "Rok urodzenia według nagrobka. W indeksie ślubu córki Emilii: Emil Mieczysław."
       },
       "ona": {
         "imie": "Władysława",
         "nazwisko": "Frisewitte",
-        "ur": "ok. 1886",
+        "ur": "1887",
         "fakty": [
           [
             "Nazwisko po mężu",
@@ -72,7 +72,7 @@
             "Frisewitte, Fryzewicz, Fresewit"
           ]
         ],
-        "uwaga": "Rok urodzenia wyliczony z wieku podanego w aktach dzieci. Nazwisko panieńskie w każdym akcie zapisano inaczej."
+        "uwaga": "Rok urodzenia według nagrobka. Nazwisko panieńskie w każdym akcie zapisano inaczej, na nagrobku: Frezewitte."
       },
       "lista_dzieci": [
         {
@@ -156,6 +156,40 @@
                 },
                 {
                   "akapit": "Świadkami byli Józef Kulisch, kupiec z Wadlewa, lat 45, i Wilhelm Wojnowski, właściciel domu w Piotrkowie, lat 56. Rodzicami chrzestnymi zostali wspomniany Kulisch i Emilia Wojnowska."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Miejsce pamięci",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Nagrobek Mieczysława i Władysławy",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/nagrobek-mieczyslaw-i-wladyslawa.jpg",
+                    "podpis": "Nagrobek Władysławy i Mieczysława Kuliszów",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Napis na nagrobku",
+                    "linie": [
+                      "Ś.P.",
+                      "Władysława Kulisz",
+                      "z d. Frezewitte",
+                      "ur. […] 1887, zm. […]",
+                      "Mieczysław Kulisz",
+                      "ur. […] 1885, zm. […]",
+                      "zakatowany przez milicję",
+                      "Błogosławieni, którzy w Panu umierają"
+                    ],
+                    "uwaga": "[…] oznacza daty nieczytelne na zdjęciu. Część ostatniego wersu zasłaniają kwiaty."
+                  }
                 }
               ]
             }
