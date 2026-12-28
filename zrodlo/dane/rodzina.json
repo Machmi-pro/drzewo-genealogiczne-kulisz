@@ -2953,7 +2953,7 @@
           ],
           [
             "Urząd",
-            "sołtys (1802)"
+            "sołtys kolonii czermińskiej (1802)"
           ],
           [
             "Mieszkał",
@@ -3142,6 +3142,43 @@
                 },
                 {
                   "akt": "katarzyna-pospisil-1802"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Kupno Zelowa",
+          "lata": "21 grudnia 1802",
+          "historie": [
+            {
+              "tytul": "Umowa o kupno wsi Zelów",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/umowa-kupna-zelowa-1802.jpg",
+                    "podpis": "Umowa z 21 grudnia 1802 roku w druku",
+                    "zrodlo": "„Przegląd Historyczny” 1957, t. 48, z. 2, s. 289–318",
+                    "url": "https://bazhum.muzhp.pl/media/texts/przeglad-historyczny/1957-tom-48-numer-2/przeglad_historyczny-r1957-t48-n2-s289-318.pdf",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "21 grudnia 1802 roku w Zelowie zawarto umowę o kupno wsi od dziedzica Józefa Świdzińskiego. Kupującymi byli Alexander de Korvin Petrozelin z kompanią oraz pełnomocnicy kolonistów czermińskich, taborskich i bachowskich. Pierwszy na liście jest Jan Pospiszył, sołtys kolonii czermińskiej."
+                },
+                {
+                  "akapit": "Obok niego występują Jan Polaczek z tej samej kolonii, Jan Jersak, ławnik kolonii bachowskiej, i Jan Macieyka. Cenę ustalono na 154 000 złotych polskich, czyli 25 666⅔ talara pruskiego."
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Fragment umowy",
+                    "linie": [
+                      "Dat w Zelowie dnia 21-go grudnia 1802. […] umocowanemi od kollonistów Czerminskich Taborskich y Bachowskich jakoto",
+                      "1. Janem Pospiszyłem Sołtysem Kollonij Czermińskiej",
+                      "2. Janem Polaczkiem obywatelem teyże kollonij",
+                      "3. Janem Jersakiem Ławnikiem Kollonij Bachowski y Janem Macieyką z drugi strony Imieniem wszystkich współmieszkańców czyniący. O kupno Dóbr wsi Zelowa w Powiecie Szadkowskim Woiewodztwie Sieradzkim Sytowany zawierają punkta […]"
+                    ]
+                  }
                 }
               ]
             }
