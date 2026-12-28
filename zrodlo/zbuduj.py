@@ -328,7 +328,6 @@ def couple_page(p):
     </article>'''
     tresc = p.get("tresc") or []
     chap = []
-    chap_after = []
     chap_end = []
     for c in tresc:
         if c.get("ukryte"): continue  # rozdział ukryty: dane zostają w źródle, ale nie trafiają na stronę
@@ -339,9 +338,8 @@ def couple_page(p):
             elif sz == "on": parts.append(story(p["on"], False))
             elif sz == "wspolna": parts.append(shared_default())
             else: parts.append(custom_story(h))
-        (chap_end if c.get("na_koncu") else chap_after if c.get("po_dzieciach") else chap).append(f'<section class="chapter"><h2>{e(c["tytul"])}</h2>{f'<div class="years">{e(c["lata"])}</div>' if c.get("lata") else ""}{"".join(parts)}</section>')
+        (chap_end if c.get("na_koncu") else chap).append(f'<section class="chapter"><h2>{e(c["tytul"])}</h2>{f'<div class="years">{e(c["lata"])}</div>' if c.get("lata") else ""}{"".join(parts)}</section>')
     chapters_html = "".join(chap)
-    after_html = "".join(chap_after)
     end_html = "".join(chap_end)
     body = f'''
 <div class="wrap page">
@@ -354,7 +352,6 @@ def couple_page(p):
   <section class="pair" aria-label="{e(title)}">{"".join(person(p[w], w == "ona") for w in kol(p))}</section>
   {chapters_html}
   {kids_html}
-  {after_html}
   {f'<section class="chapter"><h2>Dalej w drzewie</h2><div class="next">{"".join(nxt)}</div></section>' if nxt else ""}
   {end_html}
   <footer><span>{e(SITE)}</span><a href="{home()}">Strona główna</a></footer>
