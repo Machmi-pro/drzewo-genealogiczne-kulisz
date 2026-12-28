@@ -499,6 +499,20 @@
         "Utrzymujący Akta Stanu Cywilnego Administrator parafii Krzepczów Ks. M. Sławiński (?)"
       ],
       "uwaga": "Znakiem (?) oznaczone są słowa o niepewnym odczycie."
+    },
+    "jan-pospisil-1777": {
+      "jezyk": "niemiecki",
+      "oryginal": [
+        "Nr 1. 1777, d. 2 Febr.",
+        "Ist in dem Dorfe Klein Friedr[ichs] Tabor Wartenberg Kreyses der dasige Einwohner, Ackersmann und Aeltester Johann Pospiszyl […] an auszehrender Krankheit d. 29 Jenner a. c. abends um 8 Uhr verschieden und den 2 Febr. darauf bey allhiesiger Kirche dem Schooß der Erden übergeben worden im 66 Jahre seines Alters.",
+        "Uwagi (rubryka VIII): An der Abzehrung."
+      ],
+      "przeklad": [
+        "Nr 1. Rok 1777, dnia 2 lutego.",
+        "We wsi Mały Tabor w powiecie sycowskim tamtejszy mieszkaniec, rolnik i starszy wsi Jan Pospiszyl […] zmarł 29 stycznia bieżącego roku o ósmej wieczorem na chorobę wyniszczającą, a 2 lutego został pochowany przy tutejszym kościele, w 66. roku życia.",
+        "Uwagi: Na wyniszczenie."
+      ],
+      "uwaga": "Znakiem […] oznaczono krótki nieodczytany fragment."
     }
   },
   "pary": [
@@ -2983,8 +2997,25 @@
         "zm": "1777",
         "zm_data": "29 stycznia 1777",
         "zm_miejsce": "Malý Friedrichův Tábor",
-        "fakty": [],
-        "uwaga": "Dane według drzewa na MyHeritage."
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik, starszy wsi"
+          ],
+          [
+            "Mieszkał",
+            "Mały Tabor (Klein Friedrichs Tabor)"
+          ],
+          [
+            "Pochowany",
+            "2 lutego 1777"
+          ],
+          [
+            "W akcie zgonu",
+            "Johann Pospiszyl"
+          ]
+        ],
+        "uwaga": "Rok i miejsce urodzenia według drzewa na MyHeritage, śmierć i pochówek według aktu zgonu."
       },
       "ona": {
         "imie": "Anna",
@@ -3026,7 +3057,37 @@
           "opis": "1767–1821"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Śmierć Jana",
+          "lata": "1777",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Jana",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/jan-pospisil-akt-zgonu-1777.jpg",
+                    "podpis": "Księga zmarłych, rok 1777, wpis nr 1, w języku niemieckim",
+                    "zrodlo": "Archiwum Państwowe w Poznaniu. Szukaj w Archiwach",
+                    "url": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/5fd6b4416dcb4b55ceab984117ae645913be72ee85d8ea2c193ad2c16309c2a4",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Jan zmarł 29 stycznia 1777 roku o ósmej wieczorem we wsi Klein Friedrichs Tabor (Mały Tabor) w powiecie sycowskim. Miał 66 lat. Był tam rolnikiem i starszym wsi."
+                },
+                {
+                  "akapit": "Jako przyczynę śmierci zapisano wyniszczenie (Abzehrung). Pochowano go 2 lutego przy miejscowym kościele."
+                },
+                {
+                  "akt": "jan-pospisil-1777"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "jozef-i-elzbieta",
