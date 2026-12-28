@@ -534,6 +534,18 @@
         "Nr 6. Rok 1792, dnia 23 września.",
         "W tutejszym kościele zawiązano węzeł małżeński między czcigodnym wdowcem Janem Pospiszylem, mieszkańcem Małego Taboru, a uczciwą i cnotliwą panną Marią Mathis, najstarszą córką Macieja Mathisa, mieszkańca Tschermina."
       ]
+    },
+    "anna-jirsakova-1792": {
+      "jezyk": "niemiecki",
+      "oryginal": [
+        "Nr 12. d. 6 Aug.",
+        "Ist aus dem Dorfe Kl. Fr. T[a]b[o]r Wartenberg Kreises des dortigen Einwoh[ners] Ehewirthin und Sechswöchnerin Anna Pospiszylen geb. Jirschaken (?) d. 4 vorher in der Nacht an zurückgelaßener Nachgeburth gestorben und anhero zur Beerdigung gebracht worden."
+      ],
+      "przeklad": [
+        "Nr 12. Dnia 6 sierpnia.",
+        "Ze wsi Mały Tabor w powiecie sycowskim sprowadzono tu na pogrzeb Annę Pospiszyl z domu Jirsák, żonę tamtejszego mieszkańca, położnicę, która zmarła w nocy 4 dnia tego miesiąca z powodu pozostałego łożyska."
+      ],
+      "uwaga": "Znakiem (?) oznaczono zapis nazwiska o niepewnym odczycie."
     }
   },
   "pary": [
@@ -2925,7 +2937,7 @@
         "fakty": [
           [
             "Pierwszy ślub",
-            "23 czerwca 1776, z Anną Jirsákovą (1760–1792)"
+            "23 czerwca 1776, z Anną Jirsákovą (zm. 4 sierpnia 1792)"
           ],
           [
             "Drugi ślub",
@@ -3027,7 +3039,7 @@
       "tresc": [
         {
           "tytul": "Pierwsze małżeństwo Jana",
-          "lata": "1776",
+          "lata": "1776–1792",
           "po_dzieciach": true,
           "historie": [
             {
@@ -3042,6 +3054,26 @@
                     "tekst": "Księga ślubów, rok 1776. Szukaj w Archiwach",
                     "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1512826#scan11"
                   }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Anny, pierwszej żony",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/anna-jirsakova-akt-zgonu-1792.jpg",
+                    "podpis": "Księga zmarłych, rok 1792, wpis nr 12, w języku niemieckim",
+                    "zrodlo": "Archiwum Państwowe w Poznaniu. Szukaj w Archiwach",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/1826d29d698a98d2aa85e9d52fd586e26f3097f9b189d61f8dcbe983f5438224",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Anna, żona Jana, zmarła w nocy 4 sierpnia 1792 roku w Małym Taborze, w połogu, z powodu nieurodzonego do końca łożyska. Pochowano ją 6 sierpnia."
+                },
+                {
+                  "akt": "anna-jirsakova-1792"
                 }
               ]
             }
