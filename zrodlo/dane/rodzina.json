@@ -467,6 +467,29 @@
         "Pastor K. F. Berner. Podpisy: Dorothea Weichert, Heinrich Schaub."
       ],
       "uwaga": "Odczyt nazwisk Herman i Bastian może być niedokładny."
+    },
+    "juliusz-kulisz-1920": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Tymczasowy dowód osobisty № 21",
+        "Nazwa Urzędu, który wydał dowód: Wadlewie",
+        "Imię i nazwisko osoby, na którą wydany został dowód osobisty: Juliusz Kulisz",
+        "Imię ojca i matki: matki niezamężnej Justyny Kulisz",
+        "Miejsce stałego zamieszkania: m. Bełchatów",
+        "Data urodzenia: 28 października 1867 r.",
+        "Miejsce urodzenia: w. Stoki",
+        "Zawód: piekarz",
+        "Wzrost: średni",
+        "Włosy: czarne",
+        "Oczy: piwne",
+        "Znamiona szczególne: niema",
+        "Dokumenty, na zasadzie których wydany został tymczasowy dowód osobisty: Księga ludności wsi Gęboszów (?) str. 489",
+        "Stan rodzinny: żonaty żona Olga ur. 1886 r. i dzieci Stela (?) ur. 1909 r. Edward ur. 1913 r. Otto ur. 1915 r.",
+        "Stosunek do wojskowości: —",
+        "dnia 15 stycznia 1920 r.",
+        "Wójt gminy, Sekretarz (podpisy)"
+      ],
+      "uwaga": "Znakiem (?) oznaczone są słowa o niepewnym odczycie."
     }
   },
   "pary": [
@@ -1407,7 +1430,7 @@
         },
         {
           "imie": "Justyna",
-          "opis": "ur. 31 stycznia 1841"
+          "opis": "ur. 31 stycznia 1841; syn Juliusz Kulisz, ur. 28 października 1867, Stoki"
         },
         {
           "imie": "Michał",
@@ -1584,6 +1607,44 @@
               ]
             }
           ]
+        },
+        {
+          "tytul": "Wnuk Juliusz",
+          "lata": "1867–1920",
+          "historie": [
+            {
+              "tytul": "Tymczasowy dowód osobisty Juliusza, syna Justyny (1920)",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/juliusz-kulisz-dowod-1920.jpg",
+                    "podpis": "Tymczasowy dowód osobisty nr 21 Juliusza Kulisza",
+                    "zrodlo": "Gmina Wadlew, 15 stycznia 1920. Archiwum Państwowe w Piotrkowie Trybunalskim",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/4ca959fc0d97493f15d44fa2b2572e3228b3a5c33cc40db3d1d7ff152ce9b6da",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "akapit": "Juliusz, syn niezamężnej Justyny Kulisz, urodził się 28 października 1867 roku we wsi Stoki. Był piekarzem i mieszkał w Bełchatowie. Dowód opisuje go jako człowieka średniego wzrostu, o czarnych włosach i piwnych oczach."
+                },
+                {
+                  "akapit": "W 1920 roku był żonaty z Olgą, urodzoną w 1886 roku. Mieli troje dzieci: Stelę (ur. 1909, odczyt imienia niepewny), Edwarda (ur. 1913) i Ottona (ur. 1915)."
+                },
+                {
+                  "akt": "juliusz-kulisz-1920"
+                }
+              ]
+            },
+            {
+              "tytul": "Ślub Juliusza i Olgi (1905)",
+              "elementy": [
+                {
+                  "akapit": "Według indeksu Geneteki Juliusz Kulisch, syn Justyny, ożenił się w 1905 roku z Olgą Wittich, córką Edwarda i Karoliny z domu Neldner. Ślub zapisano w parafii ewangelicko-augsburskiej w Bełchatowie, akt nr 14."
+                }
+              ]
+            }
+          ],
+          "po_dzieciach": true
         }
       ]
     },
