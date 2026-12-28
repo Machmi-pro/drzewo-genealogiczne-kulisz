@@ -570,6 +570,19 @@
         "Nr 17. Rok 1802, dnia 30 maja.",
         "Z Czermina w powiecie sycowskim, z tutejszej parafii, przyniesiono do chrztu świętego córeczkę tamtejszego mieszkańca i sołtysa Jana Pospiszila i jego żony Marii z domu Matys, urodzoną 25 tego miesiąca wieczorem. Nadano jej imię Katarzyna. Chrzestnymi byli: 1) Jakub Steyskal, 2) Jerzy Jirsak, 3) Jan Jelinek starszy z Czermina, 4) Zofia Pospiszil z domu Steglik, 5) Anna Hetman z domu Tuczek."
       ]
+    },
+    "jiri-pelnomocnictwo-1810": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Nro 190.",
+        "Działo się w Szadku dnia siódmego miesiąca lipca tysiąc osmset dziesiątego roku. Przed Urzędem Pisarstwa Aktowego w obrębie Sądu Pokoiu Powiatu Szadkowskiego w mieście Szadku w ulicy Warszawskiey pod numerem dwadzieścia dziewięć mieszkalnym w przytomności dwóch świadków prawem przepisane własności posiadaiących Urzędowi znanych obywateli osiadłych miasta Szadku mianowicie Gottfrieda Rothe kunsztu rzeźnickiego maystra i Jakuba Komorowskiego woźnego Sądu Pokoiu Powiatu Szadkowskiego stanąwszy osobiście Jrzy Pospech woyt gminy w kolonii Zelowa zwaney w powiecie szadkowskim w departamencie kaliskim leżącey tudzież tey samey gminy ławnik Tomasz Kulawy, lubo Urzędowi Aktowemu nie znani lecz przez powyższych świadków o aktualney ich osobistości zaręczeni, moc i zdatność do działania posiadaiący, produkowali plenipotencyą ręczną w dniu szóstym miesiąca lipca w Zelowie datowaną i przez całą gminę kolonii Zelowa zwaney wraz z dziedzicem i mieyscowem Urzędem podpisaną na papierze stemplu sześć osmaków spisaną i żądali: aby na mocy teyże udzieloney sobie plenipotencyi i do ninieyszego aktu w oryginale pod literą A załączoney, na rzecz członków przez rzeczoną gminę kolonii Zelowa zwaney za plenipotentów wybranych, plenipotencya urzędowa wystawiona była. Gdy takowemu żądaniu nic na przeszkodzie nie stanęło, przystąpili zatym do oświadczenia: iż z mocy pomienioney dopiero plenipotencyi członki te mianowicie: Frederyka Zayler, Jana Wesołowskiego, Macieia Łukuszka i Jana Stare[…] za swych pełnomocników do uzupełnienia tego wszystkiego cokolwiek się ściąga do approbaty i hypoteki udzielonego im prawa względem osiadłości tyle razy zmiankowaney kolonii za swoich uznaią, stanowią i zapisuią pełnomocników, deklaruiąc się wyraźnie iż cokolwiek ciż rzeczeni pełnomocniki urobią i uskutecznią, oni to wszystko za ważne trwałe i niewzruszone przyiąć obowięzuią się. I takowe zeznanie udzielonego sobie pełnomocnictwa na papierze stemplu wartości dwóch złotych polskich spisane po głośnym przeczytaniu własnoręcznemi i obecnych świadków utwierdzili podpisami.",
+        "Girzi Pospěch woit",
+        "+++ Znaczy Tomasz Kulawy, nie umieiącego pisać położone własnoręcznie znaki Urząd zaświadcza.",
+        "Johan Gottfrit Rode",
+        "Jakub Komorowski, iako świadek",
+        "Działo się iako wyżey Józef Dydyński"
+      ],
+      "uwaga": "[…] to końcówka nazwiska, której nie dało się pewnie odczytać."
     }
   },
   "pary": [
@@ -3001,7 +3014,7 @@
         },
         {
           "imie": "Jiří",
-          "opis": "1783–1873; z pierwszego małżeństwa, z Anną Jirsákovą"
+          "opis": "1783–1873; wójt Zelowa (1810); z pierwszego małżeństwa, z Anną Jirsákovą"
         },
         {
           "imie": "Marianna",
@@ -3182,6 +3195,59 @@
                       "3. Janem Jersakiem Ławnikiem Kollonij Bachowski y Janem Macieyką z drugi strony Imieniem wszystkich współmieszkańców czyniący. O kupno Dóbr wsi Zelowa w Powiecie Szadkowskim Woiewodztwie Sieradzkim Sytowany zawierają punkta […]"
                     ]
                   }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Syn Jiří wójtem Zelowa",
+          "lata": "7 lipca 1810",
+          "historie": [
+            {
+              "tytul": "",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/jiri-pospech-wojt-1810-1.jpg",
+                    "podpis": "Akt nr 190 z 7 lipca 1810, strona 1 z 4",
+                    "zrodlo": "Archiwum Państwowe w Łodzi, Oddział w Sieradzu",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9396799?_Jednostka_delta=200&_Jednostka_resetCur=false&_Jednostka_cur=7&_Jednostka_id_jednostki=9396799",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/jiri-pospech-wojt-1810-2.jpg",
+                    "podpis": "Akt nr 190 z 7 lipca 1810, strona 2 z 4",
+                    "zrodlo": "Archiwum Państwowe w Łodzi, Oddział w Sieradzu",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9396799?_Jednostka_delta=200&_Jednostka_resetCur=false&_Jednostka_cur=7&_Jednostka_id_jednostki=9396799",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/jiri-pospech-wojt-1810-3.jpg",
+                    "podpis": "Akt nr 190 z 7 lipca 1810, strona 3 z 4",
+                    "zrodlo": "Archiwum Państwowe w Łodzi, Oddział w Sieradzu",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9396799?_Jednostka_delta=200&_Jednostka_resetCur=false&_Jednostka_cur=7&_Jednostka_id_jednostki=9396799",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/jiri-pospech-wojt-1810-4.jpg",
+                    "podpis": "Akt nr 190 z 7 lipca 1810, strona 4 z 4",
+                    "zrodlo": "Archiwum Państwowe w Łodzi, Oddział w Sieradzu",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9396799?_Jednostka_delta=200&_Jednostka_resetCur=false&_Jednostka_cur=7&_Jednostka_id_jednostki=9396799",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Jiří Pospěch, syn Jana, był wójtem gminy w kolonii Zelów. 7 lipca 1810 roku stanął w Szadku razem z ławnikiem Tomaszem Kulawym. Na podstawie pełnomocnictwa z 6 lipca, podpisanego przez gminę, dziedzica i miejscowy urząd, ustanowili urzędowo pełnomocników: Frederyka Zaylera, Jana Wesołowskiego, Macieja Łukuszka i Jana Stare[…]. Mieli oni załatwić zatwierdzenie i wpis do hipoteki praw kolonistów do ich osad. Jiří podpisał się sam, po czesku: „Girzi Pospěch woit”."
+                },
+                {
+                  "akt": "jiri-pelnomocnictwo-1810"
                 }
               ]
             }
