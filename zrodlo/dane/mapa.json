@@ -1,0 +1,476 @@
+{
+  "regiony": {
+    "belch": {
+      "n": "Bełchatów i Zelów",
+      "k": "Bełchatów"
+    },
+    "lask": {
+      "n": "Łask i Zduńska Wola",
+      "k": "Łask"
+    },
+    "podd": {
+      "n": "Kałów i Wilków",
+      "k": "Kałów"
+    }
+  },
+  "miejsca": [
+    {
+      "id": "belchatow",
+      "n": "Bełchatów",
+      "kod": "9F3X9994+GH",
+      "reg": "belch",
+      "s": "parafia ewangelicko-augsburska",
+      "e": [
+        [
+          "Michał Kulisz i Wilhelmina Kwast",
+          "michal-i-wilhelmina",
+          "ślub 24 stycznia 1865"
+        ],
+        [
+          "Wilhelmina Kwast",
+          "michal-i-wilhelmina",
+          "chrzest w 1847",
+          "3"
+        ],
+        [
+          "Ferdynand Kulisz",
+          "krystian-i-anna-elzbieta",
+          "chrzest w 1853",
+          "r"
+        ],
+        [
+          "Adam August Schulz",
+          "karol-i-karolina",
+          "ślub z Wilhelminą Berndt, 1894",
+          "r"
+        ],
+        [
+          "Emilia Kulisz i Paweł Kimmer",
+          "emilia-i-pawel",
+          "ślub 1 grudnia 1934"
+        ]
+      ]
+    },
+    {
+      "id": "wadlew",
+      "n": "Wadlew",
+      "kod": "9F3XGC49+V7",
+      "reg": "belch",
+      "s": "",
+      "e": [
+        [
+          "Michał Kulisz",
+          "michal-i-wilhelmina",
+          "zmarł w 1929"
+        ],
+        [
+          "Józef Kulisz",
+          "michal-i-wilhelmina",
+          "urodzony około 1871, zmarł w 1930",
+          "r"
+        ],
+        [
+          "Mieczysław Kulisz i Władysława Frezewitte",
+          "mieczyslaw-i-wladyslawa",
+          "mieszkali tu"
+        ],
+        [
+          "Janina Mieczysława Kulisz",
+          "janina-mieczyslawa-kulisz",
+          "urodzona w 1911"
+        ],
+        [
+          "Włodzimierz Reinhold Kulisz",
+          "mieczyslaw-i-wladyslawa",
+          "urodzony w 1916",
+          "r"
+        ],
+        [
+          "Ilona Kulisz",
+          "mieczyslaw-i-wladyslawa",
+          "urodzona w 1927",
+          "r"
+        ]
+      ]
+    },
+    {
+      "id": "pozdzenice",
+      "n": "Pożdżenice",
+      "kod": "9F3XC5XP+XP",
+      "reg": "belch",
+      "s": "parafia ewangelicka",
+      "e": [
+        [
+          "Reinhold Schliefke i Olga Dawid",
+          "reinhold-i-olga",
+          "oboje urodzeni tu; ślub w 1924"
+        ],
+        [
+          "Martin Schliefke i Karoline Schulz",
+          "martin-i-karoline",
+          "ślub w 1893"
+        ],
+        [
+          "Jan Dawid",
+          "jan-i-emilia",
+          "mieszkał tu w 1900"
+        ],
+        [
+          "Wojciech Dawid",
+          "wojciech-i-marianna",
+          "mieszkał tu w 1900, zmarł w 1904"
+        ],
+        [
+          "Karol Schulz",
+          "karol-i-karolina",
+          "mieszkał tu w 1893 i 1894"
+        ],
+        [
+          "Reinhold Kulisz i Johanna Pelzer",
+          "michal-i-wilhelmina",
+          "ślub w 1907",
+          "r"
+        ],
+        [
+          "Rudolf, Rozamunda, Adolf i Klara Dawidowie",
+          "jan-i-emilia",
+          "urodzeni tu",
+          "r"
+        ],
+        [
+          "Martha i Lydia Schliefke",
+          "martin-i-karoline",
+          "urodzone tu",
+          "r"
+        ]
+      ]
+    },
+    {
+      "id": "stoki",
+      "n": "Stoki",
+      "kod": "9F3XC9W3+8R",
+      "reg": "belch",
+      "s": "",
+      "e": [
+        [
+          "Wilhelmina Kwast",
+          "michal-i-wilhelmina",
+          "urodzona w 1847"
+        ],
+        [
+          "Michał Kulisz",
+          "michal-i-wilhelmina",
+          "mieszkał tu w 1865"
+        ],
+        [
+          "Krystian Kwast i Luiza Tamm",
+          "krystian-i-luiza",
+          "mieszkali tu"
+        ],
+        [
+          "Krystian Kulisz",
+          "krystian-i-anna-elzbieta",
+          "gospodarz w 1853"
+        ],
+        [
+          "Ferdynand Kulisz",
+          "krystian-i-anna-elzbieta",
+          "urodzony w 1853",
+          "r"
+        ]
+      ],
+      "ls": "l"
+    },
+    {
+      "id": "kazmierzow",
+      "n": "Kaźmierzów",
+      "kod": "9F3XCCV2+RF",
+      "reg": "belch",
+      "s": "na mapie: Kazimierzów",
+      "e": [
+        [
+          "Reinhold Kulisz",
+          "michal-i-wilhelmina",
+          "urodzony tu",
+          "r"
+        ]
+      ]
+    },
+    {
+      "id": "zelow",
+      "n": "Zelów",
+      "kod": "9F3XF679+PW",
+      "reg": "belch",
+      "s": "parafia ewangelicko-reformowana",
+      "e": [
+        [
+          "Mieczysław Kulisz i Władysława Frezewitte",
+          "mieczyslaw-i-wladyslawa",
+          "mieszkali tu; ślub w 1909 (MyHeritage)"
+        ],
+        [
+          "Emilia Kulisz",
+          "emilia-i-pawel",
+          "urodzona w 1910"
+        ],
+        [
+          "Julian Frezewitte i Amalia Pospiech",
+          "julian-i-amalia",
+          "ślub w 1879; Amalia urodzona tu w 1863"
+        ],
+        [
+          "Leopold Henryk Frezewitte i Elżbieta Gąsiorowska",
+          "leopold-henryk-i-elzbieta",
+          "ślub w 1853"
+        ],
+        [
+          "Józef Pospiech i Marianna Gąsiorowska",
+          "jozef-i-marianna",
+          "ślub w 1858; Marianna urodzona tu w 1829"
+        ],
+        [
+          "Józef Gąsiorowski i Elżbieta Jersak",
+          "jozef-i-elzbieta",
+          "mieszkali tu"
+        ],
+        [
+          "Martin Schliefke",
+          "martin-i-karoline",
+          "mieszkał tu w 1924"
+        ],
+        [
+          "Gustav Schliefke i Lydia Krüger",
+          "gustav-i-lydia",
+          "ślub w 1955"
+        ]
+      ],
+      "ls": "l"
+    },
+    {
+      "id": "lobudzice",
+      "n": "Łobudzice",
+      "kod": "9F3XC7X3+C3",
+      "reg": "belch",
+      "s": "koło Zelowa",
+      "e": [
+        [
+          "Michał Kulisz",
+          "michal-i-wilhelmina",
+          "urodzony w 1843"
+        ]
+      ]
+    },
+    {
+      "id": "kleszczow",
+      "n": "Kleszczów",
+      "kod": "9F3X68F3+4R",
+      "reg": "belch",
+      "s": "",
+      "e": [
+        [
+          "Martin Schliefke",
+          "martin-i-karoline",
+          "tu spisano akt chrztu, 1872"
+        ]
+      ]
+    },
+    {
+      "id": "trzas",
+      "n": "Trząs",
+      "kod": "9F3X76QM+HP",
+      "reg": "belch",
+      "s": "",
+      "e": [
+        [
+          "Martin Schliefke",
+          "martin-i-karoline",
+          "mieszkał tu w 1893"
+        ],
+        [
+          "Alexander Schliefke",
+          "martin-i-karoline",
+          "urodzony w 1905",
+          "r"
+        ]
+      ],
+      "ls": "l"
+    },
+    {
+      "id": "truszczanek",
+      "n": "Truszczanek",
+      "kod": "9F3X7HP4+4R",
+      "reg": "belch",
+      "s": "",
+      "e": [
+        [
+          "Karoline Schulz",
+          "martin-i-karoline",
+          "urodzona tu"
+        ]
+      ]
+    },
+    {
+      "id": "piotrkow",
+      "n": "Piotrków Trybunalski",
+      "kod": "9F3XCP43+36",
+      "reg": "belch",
+      "s": "parafia ewangelicka",
+      "e": [
+        [
+          "Janina Mieczysława Kulisz",
+          "janina-mieczyslawa-kulisz",
+          "tu spisano akt urodzenia, 1912"
+        ],
+        [
+          "Włodzimierz Reinhold Kulisz",
+          "mieczyslaw-i-wladyslawa",
+          "tu spisano akt urodzenia, 1916",
+          "r"
+        ]
+      ]
+    },
+    {
+      "id": "lask",
+      "n": "Łask",
+      "kod": "9F3XH4RM+74",
+      "reg": "lask",
+      "s": "parafia ewangelicka",
+      "e": [
+        [
+          "Karol Eichelt i Dorota Szaub",
+          "karol-i-dorota",
+          "ślub w 1874"
+        ],
+        [
+          "Amalia Dawid",
+          "wojciech-i-marianna",
+          "chrzest w 1871",
+          "r"
+        ],
+        [
+          "Emma Dawid",
+          "jan-i-emilia",
+          "akt urodzenia z 1901",
+          "r"
+        ]
+      ]
+    },
+    {
+      "id": "zdunska-wola",
+      "n": "Zduńska Wola",
+      "kod": "9F3WHWXQ+JP",
+      "reg": "lask",
+      "s": "",
+      "e": [
+        [
+          "Jan Dawid i Emilia Eichelt",
+          "jan-i-emilia",
+          "ślub w 1900"
+        ],
+        [
+          "Rozalia, Joanna i Józef Dawidowie",
+          "wojciech-i-marianna",
+          "chrzty w latach 1861–1864",
+          "r"
+        ]
+      ],
+      "ls": "l"
+    },
+    {
+      "id": "anielin",
+      "n": "Anielin",
+      "kod": "9F3XJ4JG+X9",
+      "reg": "lask",
+      "s": "",
+      "e": [
+        [
+          "Emilia Eichelt",
+          "jan-i-emilia",
+          "urodzona około 1879"
+        ],
+        [
+          "Karol Eichelt i Dorota Szaub",
+          "karol-i-dorota",
+          "mieszkali tu w 1900"
+        ],
+        [
+          "Emma Dawid",
+          "jan-i-emilia",
+          "urodzona w 1901",
+          "r"
+        ]
+      ]
+    },
+    {
+      "id": "kalow",
+      "n": "Kałów",
+      "kod": "9F3XR2RC+HP",
+      "reg": "podd",
+      "s": "parafia",
+      "e": [
+        [
+          "Georg Kulisz i Marianna Szulc",
+          "georg-i-marianna",
+          "ślub w 1809"
+        ],
+        [
+          "Marcin Kruschel i Krystyna Szulc",
+          "marcin-i-krystyna",
+          "ślub w 1816"
+        ],
+        [
+          "Krystian Kulisz i Anna Elżbieta Kruschel",
+          "krystian-i-anna-elzbieta",
+          "ślub w 1838"
+        ],
+        [
+          "Wilhelmina Kulisz",
+          "krystian-i-anna-elzbieta",
+          "urodzona w 1839",
+          "r"
+        ]
+      ],
+      "ls": "l"
+    },
+    {
+      "id": "wilkow",
+      "n": "Wilków",
+      "kod": "9F3XR2PX+3W",
+      "reg": "podd",
+      "s": "",
+      "e": [
+        [
+          "Georg Kulisz",
+          "georg-i-marianna",
+          "zmarł w 1862"
+        ],
+        [
+          "Marcin Kulisz",
+          "georg-i-marianna",
+          "mieszkał tu w 1862",
+          "r"
+        ],
+        [
+          "Andrzej i Marcin Kruschelowie",
+          "marcin-i-krystyna",
+          "zmarli tu w 1867 i 1850",
+          "r"
+        ]
+      ]
+    },
+    {
+      "id": "schkona",
+      "n": "Schköna",
+      "kod": "9F3JMGJP+MV",
+      "reg": null,
+      "s": "Saksonia-Anhalt, Niemcy",
+      "e": [
+        [
+          "Reinhold Schliefke",
+          "reinhold-i-olga",
+          "zmarł w 1983"
+        ]
+      ]
+    }
+  ]
+}

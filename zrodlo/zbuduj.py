@@ -156,7 +156,9 @@ def nav(current):
     tc = current == "drzewo"
     tree_tile = (f'<section><div class="tiles">'
                  f'<a class="tile main{" cur" if tc else ""}" href="drzewo.html"{' aria-current="page"' if tc else ""}>'
-                 f'<span class="nm">Podsumowanie – całe drzewo</span></a></div></section>')
+                 f'<span class="nm">Podsumowanie – całe drzewo</span></a>'
+                 f'<a class="tile main{" cur" if current == "mapa" else ""}" href="mapa.html"{' aria-current="page"' if current == "mapa" else ""}>'
+                 f'<span class="nm">Mapa miejsc</span></a></div></section>')
     return (f'<div class="site"><div class="wrap"><button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="Menu">'
             f'<span class="bars" aria-hidden="true"></span></button>'
             f'<a class="brand" href="{home()}"><span class="bt">{e(SITE)}</span><small>{e(SUB)}</small></a></div></div>'
@@ -383,7 +385,7 @@ def fragment(title, body):  # wersja do podglądu w Claude (bez własnego <html>
 
 OUT.mkdir(exist_ok=True)
 (OUT / ".nojekyll").write_text("", encoding="utf-8")
-for f in ("styl.css", "strona.js", "drzewo.css", "drzewo.js"): shutil.copy(SRC / "zasoby" / f, OUT / f)
+for f in ("styl.css", "strona.js", "drzewo.css", "drzewo.js", "mapa.css"): shutil.copy(SRC / "zasoby" / f, OUT / f)
 for f in OUT.glob("*.html"): f.unlink()
 for p in data["pary"]:
     t, b = couple_page(p)
@@ -516,4 +518,69 @@ t, b = tree_page()
 (OUT / "drzewo.html").write_text(doc(t, b), encoding="utf-8")
 if len(sys.argv) > 2:  # podgląd drzewa (fragment bez własnego <html>)
     Path(sys.argv[2]).write_text(fragment(t.split(" · ")[0], b), encoding="utf-8")
+# --- mapa miejsc (podstrona mapa.html, w menu pod „Podsumowanie – całe drzewo”) ---
+# Miejsca i osoby: dane/mapa.json ("kod" to pełny Plus Code z Google Maps). Podkład: dane/podklad.json
+# (granice z Natural Earth, pakiet world-atlas). Osoba: [kto, id strony, opis, "r" gdy rodzeństwo].
+def plus_code(kod):
+    """Pełny Plus Code (np. 9F3X9994+GH) -> (szerokość, długość) środka pola."""
+    znaki, c = "23456789CFGHJMPQRVWX", kod.replace("+", "")
+    lat, lon, krok = -90.0, -180.0, 20.0
+    for i in range(0, 10, 2):
+        lat += znaki.index(c[i]) * krok; lon += znaki.index(c[i + 1]) * krok
+        if i < 8: krok /= 20
+    return round(lat + krok / 2, 6), round(lon + krok / 2, 6)
+def map_js():
+    m = json.loads((SRC / "dane" / "mapa.json").read_text(encoding="utf-8"))
+    for x in m["miejsca"]:
+        x["lat"], x["lon"] = plus_code(x.pop("kod"))
+        osoby = []
+        for kto, pid, opis, *r in x["e"]:
+            pok = PARY[pid]["pokolenie"]
+            gen = r[0] if r else str(int(pok)) if pok == int(pok) else "r"
+            osoby.append([kto, url(pid), side.get(pid) or "his", gen, opis])
+        x["e"] = osoby
+    m["linie"] = LINIE
+    bm = (SRC / "dane" / "podklad.json").read_text(encoding="utf-8").strip()
+    return (f'const MAPA={json.dumps(m, ensure_ascii=False, separators=(",", ":"))};\nconst BM={bm};\n'
+            + (SRC / "zasoby" / "mapa.js").read_text(encoding="utf-8"))
+MAPA_BODY = """<main class="wrap page mappage">
+  <header class="title">
+    <h1>Mapa miejsc</h1>
+    <p class="sub">Miejsca urodzeń, chrztów, ślubów, zamieszkania i zgonów zapisane na stronach rodziny. Kliknij pinezkę, aby zobaczyć osoby z tego miejsca.</p>
+  </header>
+  <div class="filters" role="group" aria-label="Filtry">
+    <div class="fgroup" id="f-linia"><span class="label">Linia</span>
+      <button class="chip" data-v="all" aria-pressed="true">obie</button>
+      %LINIE%
+    </div>
+    <div class="fgroup" id="f-gen"><span class="label">Pokolenie</span>
+      <button class="chip" data-v="all" aria-pressed="true">wszystkie</button>
+      %POKOLENIA%
+      <button class="chip" data-v="r" aria-pressed="false">rodzeństwo</button>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="mapcard">
+      <div class="zooms" id="zooms"></div>
+      <div class="mapbox"><svg class="map" id="map" role="img" aria-label="Mapa miejsc związanych z rodziną"></svg><div class="zbtns"><button type="button" id="zin" aria-label="Przybliż">+</button><button type="button" id="zout" aria-label="Oddal">−</button><button type="button" id="zreset" aria-label="Cała mapa" title="Cała mapa">⤢</button></div></div>
+      <div class="mlegend"><span>Kółko z liczbą to skupisko miejsc. Powiększ mapę (kółko myszy, dwa palce albo przyciski +/−) i przeciągaj ją, aby zobaczyć miejsca osobno.</span></div>
+    </div>
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+  </div>
+  <p class="mfoot">Granice na mapie są współczesne. <a href="index.html">Strona główna</a></p>
+</main>
+"""
+def map_page():
+    js = map_js()
+    (OUT / "mapa.js").write_text(js, encoding="utf-8")
+    body = MAPA_BODY.replace("%LINIE%", "".join(
+        f'<button class="chip" data-v="{k}" aria-pressed="false"><span class="dot d-{k}"></span>{e(v)}</button>' for k, v in LINIE.items()))
+    gens = sorted({int(p["pokolenie"]) for p in data["pary"]})
+    body = body.replace("%POKOLENIA%", "".join(f'<button class="chip" data-v="{g}" aria-pressed="false">{g}</button>' for g in gens))
+    vc = _h.md5((SRC / "zasoby" / "mapa.css").read_bytes()).hexdigest()[:8]
+    vj = _h.md5(js.encode("utf-8")).hexdigest()[:8]
+    return (f'Mapa miejsc · {SITE}',
+            f'<link rel="stylesheet" href="mapa.css?v={vc}">' + nav("mapa") + body + f'<script src="mapa.js?v={vj}" defer></script>')
+t, b = map_page()
+(OUT / "mapa.html").write_text(doc(t, b), encoding="utf-8")
 print("Zbudowano", len(data["pary"]), "stron w", OUT)
