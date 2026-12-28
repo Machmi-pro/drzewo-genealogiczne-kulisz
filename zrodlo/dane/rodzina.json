@@ -583,6 +583,22 @@
         "Działo się iako wyżey Józef Dydyński"
       ],
       "uwaga": "[…] to końcówka nazwiska, której nie dało się pewnie odczytać."
+    },
+    "sklep-wladyslawy-1930": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Do rejestru handlowego sądu okręgowego, jako rejestrowego, w Piotrkowie, w dziale A, wpisano:",
+        "dnia 27 maja 1930 roku.",
+        "5464. Władysława Kulisz, sprzedaż artykułów spożywczych i masarskich, Wadlew, powiat piotrkowski. Od 1 stycznia 1927 roku. Właścicielką jest Władysława Kulisz, zamieszkała we wsi Wadlew, pow. piotrkowski. Prokury nie ustanowiono. Intercyzy nie zawierano."
+      ]
+    },
+    "sklep-jozefa-1930": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Do rejestru handlowego sądu okręgowego, jako rejestrowego, w Piotrkowie, w dziale A, wpisano:",
+        "dnia 10 maja 1930 roku.",
+        "5433. Józef Kulisz, sklep spożywczo-tytoniowy, Wadlew, powiatu piotrkowskiego. Istnieje od 1905 roku. Właśc. jest Józef Kulisz, zamieszkały w gminie Wadlew, pow. piotrkowskiego. Prokury nie udzielono. Intercyzy nie zawierano."
+      ]
     }
   },
   "pary": [
@@ -778,6 +794,10 @@
           [
             "Akt urodzenia",
             "nr 42/1887, parafia ewangelicko-reformowana Zelów (Geneteka)"
+          ],
+          [
+            "Sklep",
+            "spożywczo-masarski w Wadlewie, od 1 stycznia 1927"
           ]
         ],
         "uwaga": "Daty według BillionGraves i nagrobka, nazwisko panieńskie według nagrobka. W każdym akcie nazwisko zapisano inaczej. Rodzice według Geneteki.",
@@ -920,6 +940,32 @@
                     "etykieta": "Źródło:",
                     "tekst": "BillionGraves, wyniki wyszukiwania: Mieczysław Kulisz, Władysława Kulisz (Frezewitte)"
                   }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Sklep Władysławy",
+          "lata": "od 1927",
+          "historie": [
+            {
+              "tytul": "Wpis do rejestru handlowego",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/wladyslawa-sklep-wadlew-1930.jpg",
+                    "podpis": "Wpis nr 5464 w rejestrze handlowym",
+                    "zrodlo": "„Obwieszczenia Publiczne” (dodatek do Dziennika Urzędowego Ministerstwa Sprawiedliwości), nr 86 z 25 października 1930, s. 63",
+                    "url": "https://jbc.bj.uj.edu.pl/Content/430916/PDF/NDIGCZAS019313_67779736.pdf#page=63",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Od 1 stycznia 1927 roku Władysława prowadziła w Wadlewie sprzedaż artykułów spożywczych i masarskich i była właścicielką firmy. 27 maja 1930 roku wpisano ją do rejestru handlowego Sądu Okręgowego w Piotrkowie pod numerem 5464."
+                },
+                {
+                  "akt": "sklep-wladyslawy-1930"
                 }
               ]
             }
@@ -1141,7 +1187,7 @@
       "lista_dzieci": [
         {
           "imie": "Józef",
-          "opis": "ur. ok. 1871, Wadlew, zm. 28 maja 1930, Wadlew"
+          "opis": "ur. ok. 1871, Wadlew, zm. 28 maja 1930, Wadlew; sklep w Wadlewie od 1905"
         },
         {
           "imie": "Reinhold",
@@ -1268,6 +1314,35 @@
                 },
                 {
                   "akt": "jozef-1930"
+                }
+              ]
+            },
+            {
+              "tytul": "Sklep Józefa w Wadlewie",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/jozef-sklep-wadlew-1930-1.jpg",
+                    "podpis": "Wpis nr 5433 w rejestrze handlowym, początek",
+                    "zrodlo": "„Obwieszczenia Publiczne” (dodatek do Dziennika Urzędowego Ministerstwa Sprawiedliwości), nr 86 z 25 października 1930, s. 61",
+                    "url": "https://jbc.bj.uj.edu.pl/Content/430916/PDF/NDIGCZAS019313_67779736.pdf#page=61",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/jozef-sklep-wadlew-1930-2.jpg",
+                    "podpis": "Wpis nr 5433, dokończenie",
+                    "zrodlo": "„Obwieszczenia Publiczne” (dodatek do Dziennika Urzędowego Ministerstwa Sprawiedliwości), nr 86 z 25 października 1930, s. 62",
+                    "url": "https://jbc.bj.uj.edu.pl/Content/430916/PDF/NDIGCZAS019313_67779736.pdf#page=62",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Józef prowadził w Wadlewie sklep spożywczo-tytoniowy, istniejący od 1905 roku. Do rejestru handlowego Sądu Okręgowego w Piotrkowie wpisano go 10 maja 1930 roku pod numerem 5433."
+                },
+                {
+                  "akt": "sklep-jozefa-1930"
                 }
               ]
             }
