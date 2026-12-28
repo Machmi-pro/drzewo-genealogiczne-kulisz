@@ -158,9 +158,6 @@ a.kid:hover{border-color:var(--sepia)}
 .kidlist strong a{color:var(--link)}
 .kidlist strong{font-family:var(--display);font-weight:500;font-size:1.4rem}
 .kidlist li>span{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
-.kidlist .kidmore{flex-basis:100%;min-width:0}
-.kidlist .kidmore p,.kidlist .kidmore .srcnote,.kidlist .kidmore .cap{font-family:var(--mono);font-size:.8rem;color:var(--muted);line-height:1.5}
-.kidlist .kidmore p{margin:.5rem 0}
 
 /* Kolejne strony */
 .next{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
@@ -193,7 +190,7 @@ footer{border-top:1px solid var(--rule);padding-top:1.25rem;display:flex;flex-wr
 
 /* Desktop: tekst w blokach wyjustowany, grafiki wycentrowane (telefon bez zmian) */
 @media (min-width:641px){
-  .story p,.story ul.punkty,.kidlist .kidmore p{max-width:none;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+  .story p,.story ul.punkty{max-width:none;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
   .story>.inline,.story>.inline.right{align-self:center}
   .story>.inline figcaption.cap,.gallery figcaption.cap{text-align:center}
   .gallery{grid-template-columns:repeat(auto-fit,minmax(10.5rem,15rem));justify-content:center}
