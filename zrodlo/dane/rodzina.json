@@ -523,6 +523,29 @@
         "Józef Gąsiorowski. Karol Weber. Bogumił Fiebich.",
         "Xiądz Alexander Głowacki V. D. M. Pastor Zelowski, Urzędnik Stanu Cywilnego."
       ]
+    },
+    "jan-i-maria-1792": {
+      "jezyk": "niemiecki",
+      "oryginal": [
+        "Nr 6. 1792, d. 23 7ber.",
+        "Ist das Band der Vollkommenheit in hiesiger Kirche geknüpfet worden zwischen dem Erbaren Wittwer Johann Pospiszyl Einwohner in Kl. Fr. Tabor und der Ehr und Tugendsahmen Jungfer Maria Mathisen ältesten Tochter Mathias Mathis Einwohner in Tschermin."
+      ],
+      "przeklad": [
+        "Nr 6. Rok 1792, dnia 23 września.",
+        "W tutejszym kościele zawiązano węzeł małżeński między czcigodnym wdowcem Janem Pospiszylem, mieszkańcem Małego Taboru, a uczciwą i cnotliwą panną Marią Mathis, najstarszą córką Macieja Mathisa, mieszkańca Tschermina."
+      ]
+    },
+    "anna-jirsakova-1792": {
+      "jezyk": "niemiecki",
+      "oryginal": [
+        "Nr 12. d. 6 Aug.",
+        "Ist aus dem Dorfe Kl. Fr. T[a]b[o]r Wartenberg Kreises des dortigen Einwoh[ners] Ehewirthin und Sechswöchnerin Anna Pospiszylen geb. Jirschaken (?) d. 4 vorher in der Nacht an zurückgelaßener Nachgeburth gestorben und anhero zur Beerdigung gebracht worden."
+      ],
+      "przeklad": [
+        "Nr 12. Dnia 6 sierpnia.",
+        "Ze wsi Mały Tabor w powiecie sycowskim sprowadzono tu na pogrzeb Annę Pospiszyl z domu Jirsák, żonę tamtejszego mieszkańca, położnicę, która zmarła w nocy 4 dnia tego miesiąca z powodu pozostałego łożyska."
+      ],
+      "uwaga": "Znakiem (?) oznaczono zapis nazwiska o niepewnym odczycie."
     }
   },
   "pary": [
@@ -2913,15 +2936,23 @@
         "rodzice": "jan-i-anna",
         "fakty": [
           [
-            "Pierwsza żona",
-            "Anna Jirsáková (1760–1792)"
+            "Pierwszy ślub",
+            "23 czerwca 1776, z Anną Jirsákovą (zm. 4 sierpnia 1792)"
           ],
           [
-            "Druga żona",
-            "Anna Marie Matisová"
+            "Drugi ślub",
+            "23 września 1792, z Marią Mathis"
+          ],
+          [
+            "Mieszkał",
+            "Mały Tabor (1792)"
+          ],
+          [
+            "W aktach",
+            "Johann Pospischil, Johann Pospiszyl"
           ]
         ],
-        "uwaga": "Dane według drzewa na MyHeritage."
+        "uwaga": "Rok i miejsce urodzenia według drzewa na MyHeritage, śluby według ksiąg ślubów."
       },
       "ona": {
         "imie": "Anna Marie",
@@ -2929,11 +2960,23 @@
         "ur": "1774",
         "fakty": [
           [
+            "Ślub",
+            "23 września 1792"
+          ],
+          [
+            "Mieszkała",
+            "Tschermin (1792)"
+          ],
+          [
             "Nazwisko po mężu",
             "Pospíšilová"
+          ],
+          [
+            "W akcie ślubu",
+            "Maria Mathis"
           ]
         ],
-        "uwaga": "Dane według drzewa na MyHeritage."
+        "uwaga": "Rok urodzenia według drzewa na MyHeritage."
       },
       "lista_dzieci": [
         {
@@ -2993,7 +3036,76 @@
           "opis": ""
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Pierwsze małżeństwo Jana",
+          "lata": "1776–1792",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Ślub Jana i Anny Jirsákovej",
+              "elementy": [
+                {
+                  "akapit": "Jan, syn Jana, zapisany jako Johann Pospischil, ożenił się 23 czerwca 1776 roku z Anną, córką Wacława Jirsáka. On miał 25 lat, ona 16."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Księga ślubów, rok 1776. Szukaj w Archiwach",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1512826#scan11"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Anny, pierwszej żony",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/anna-jirsakova-akt-zgonu-1792.jpg",
+                    "podpis": "Księga zmarłych, rok 1792, wpis nr 12, w języku niemieckim",
+                    "zrodlo": "Archiwum Państwowe w Poznaniu. Szukaj w Archiwach",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/1826d29d698a98d2aa85e9d52fd586e26f3097f9b189d61f8dcbe983f5438224",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Anna, żona Jana, zmarła w nocy 4 sierpnia 1792 roku w Małym Taborze, w połogu, z powodu nieurodzonego do końca łożyska. Pochowano ją 6 sierpnia."
+                },
+                {
+                  "akt": "anna-jirsakova-1792"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Drugi ślub",
+          "lata": "23 września 1792",
+          "historie": [
+            {
+              "tytul": "Akt ślubu Jana i Marii",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/jan-i-maria-akt-slubu-1792.jpg",
+                    "podpis": "Księga ślubów, rok 1792, wpis nr 6, w języku niemieckim",
+                    "zrodlo": "Archiwum Państwowe w Poznaniu. Szukaj w Archiwach",
+                    "url": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/11f5be7bdbbed89e6787e3c73ecb78e62bb6fa20249681ed4ab600bfc31b67f5",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Jan, wdowiec z Małego Taboru, zapisany jako Johann Pospiszyl, ożenił się 23 września 1792 roku z Marią Mathis, najstarszą córką Macieja Mathisa z Tschermina. Miał 42 lata."
+                },
+                {
+                  "akt": "jan-i-maria-1792"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "jan-i-anna",
