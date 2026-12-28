@@ -435,6 +435,14 @@
         "Podpisy: August Schulz, Eduard Petrich, August Berndt. Pastor Edward Fidler."
       ],
       "uwaga": "Odczyt nazwy miejsca urodzenia (Гѣскахъ) i nazwiska Wistnagel jest niepewny."
+    },
+    "wojciech-i-marianna-1861": {
+      "jezyk": "polski",
+      "oryginal": [
+        "№ 4. Skrzynno.",
+        "Działo się w Wieluniu dnia trzeciego Lutego roku tysiąc ośm set sześćdziesiąt pierwszego o godzinie dziewiątej z rana. Wiadomo czyniemy iż w obecności Karola Mencel, szwagra oraz Opiekuna Narzeczonej, w Skrzynnie zamieszkałego, lat trzydzieści dwa i Bogumiła Zorgi, w Starzenicach mieszkającego, lat pięćdziesiąt siedm mającego, obydwóch owczarzy – w dniu dzisiejszym zawarte zostało małżeństwo religijne między Wojciechem Dawid, wdowcem po Rozalii z Goślików, zmarłej dnia dwudziestego czwartego maja, roku zeszłego, owczarzem we wsi Masłowicach zamieszkałym, liczącym wieku lat trzydzieści trzy, urodzonym we wsi Sternalicach na Szląsku z ojca Wojciecha teraz przy nim z dożywocia utrzymującego się i zmarłej już matki Rozalii ze Słocińskich – a panną Maryanną Goślik, przy siostrze swojej we wsi Skrzynnie mieszkającą, liczącą wieku lat szesnaście, dni dwadzieścia trzy, urodzoną we wsi Skomlinie z Karola i Zuzanny z Cieślaków zmarłych małżonków Goślików, byłych owczarzy, w Chotowie niegdy zamieszkałych. Małżeństwo to poprzedziły trzy zapowiedzie w tutejszym Kościele ewangelickim w dniach: trzynastym, dwudziestym i dwudziestym siódmym zeszłego miesiąca ogłoszone tudzież zezwolenie Opiekuna Nowoślubnej. Nowożeńcy oświadczają iż nie zawarli Umowy przedślubnej. Akt ten przeczytany im i Świadkom z których żadne pisać nie umie – przez nas podpisany zostaje."
+      ],
+      "uwaga": "Odczyt nazwisk Mencel, Zorga i Słocińska może być niedokładny. Podpis pastora pominięto."
     }
   },
   "pary": [
@@ -3123,7 +3131,7 @@
         "ur": "1866",
         "zm": "1920",
         "ojciec": "Wojciech Dawid",
-        "matka": "Marianna z d. Gotzlich",
+        "matka": "Marianna z d. Goślik",
         "rodzice": "wojciech-i-marianna",
         "uwaga": "Data i miejsce urodzenia według aktu urodzenia, rok śmierci według MyHeritage. W październiku 1924 roku Jan już nie żył, co podaje akt ślubu córki Olgi.",
         "ur_miejsce": "Ostrów koło Łasku",
@@ -3308,7 +3316,7 @@
         "nazwisko": "Dawid",
         "ur": "1828",
         "zm": "1904",
-        "uwaga": "Daty, pierwsza żona i syn Karol według MyHeritage. Datę urodzenia wyliczono tam z wieku i oznaczono jako niepewną. Przy śmierci wskazano akt nr 32/1904 z Pożdżenic. Zawód i miejsca zamieszkania według aktów dzieci.",
+        "uwaga": "Daty urodzenia i śmierci oraz syn Karol według MyHeritage; datę urodzenia wyliczono tam z wieku i oznaczono jako niepewną. Przy śmierci wskazano akt nr 32/1904 z Pożdżenic. Pozostałe dane według aktu ślubu i aktów dzieci.",
         "ur_data": "21 grudnia 1828",
         "ur_miejsce": "Sternalice, powiat oleski",
         "zm_data": "20 grudnia 1904",
@@ -3316,11 +3324,11 @@
         "fakty": [
           [
             "Ślub",
-            "1861, z Marianną"
+            "3 lutego 1861, Wieluń"
           ],
           [
             "Pierwsza żona",
-            "Rozalia z d. Gotzlich (1838–1860)"
+            "Rozalia z d. Goślik, zm. 24 maja 1860"
           ],
           [
             "Zawód",
@@ -3328,19 +3336,22 @@
           ],
           [
             "Mieszkał",
-            "Wola Łaska (1861–1863), Ostrów (1864–1871), Pożdżenice (1900)"
+            "Masłowice (1861), Wola Łaska (1861–1863), Ostrów (1864–1871), Pożdżenice (1900)"
           ]
-        ]
+        ],
+        "ojciec": "Wojciech Dawid",
+        "matka": "Rozalia z d. Słocińska",
+        "rodzice": "wojciech-dawid-i-rozalia"
       },
       "ona": {
         "imie": "Marianna",
-        "nazwisko": "Gotzlich",
+        "nazwisko": "Goślik",
         "ur": "1845",
         "zm": "1913",
         "fakty": [
           [
             "Ślub",
-            "1861"
+            "3 lutego 1861, Wieluń"
           ],
           [
             "Nazwisko po mężu",
@@ -3348,14 +3359,18 @@
           ],
           [
             "Mieszkała",
-            "Wola Łaska, Ostrów, Pożdżenice (1900)"
+            "Skrzynno (1861), Wola Łaska, Ostrów, Pożdżenice (1900)"
           ],
           [
             "W aktach",
-            "Goelik (1861), Gotzlig (1863, 1864), Goclig (1866, 1871), Goclich (1900)"
+            "Goślik (ślub 1861), Goelik (chrzest 1861), Gotzlig (1863, 1864), Goclig (1866, 1871), Goclich (1900)"
           ]
         ],
-        "uwaga": "Daty według MyHeritage. Akty urodzenia dzieci potwierdzają, że Marianna była ich matką."
+        "uwaga": "Urodzenie i rodzice według aktu ślubu z 1861 roku, rok śmierci według MyHeritage. Akty urodzenia dzieci potwierdzają, że Marianna była ich matką.",
+        "ojciec": "Karol Goślik",
+        "matka": "Zuzanna z d. Cieślak",
+        "rodzice": "karol-i-zuzanna",
+        "ur_miejsce": "Skomlin"
       },
       "lista_dzieci": [
         {
@@ -3389,6 +3404,35 @@
         }
       ],
       "tresc": [
+        {
+          "tytul": "Ślub",
+          "lata": "3 lutego 1861",
+          "historie": [
+            {
+              "tytul": "Akt ślubu Wojciecha i Marianny",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/wojciech-i-marianna-akt-slubu-1861.jpg",
+                    "podpis": "Akt ślubu Wojciecha i Marianny, w języku polskim",
+                    "zrodlo": "Parafia ewangelicka Wieluń, akt nr 4/1861",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=Saw2dC4R6NqxUJJ_ZihJIkCg_Nbb3HR0I3G5m_K0McwgDLPS5gYFVugkUNMDlMZ-&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=04-05.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Wojciech i Marianna pobrali się w Wieluniu 3 lutego 1861 roku o dziewiątej rano. Wojciech był wdowcem po Rozalii z domu Goślik, która zmarła 24 maja 1860 roku. Miał 33 lata, był owczarzem w Masłowicach, a urodził się w Sternalicach na Śląsku. Jego ojciec, Wojciech, żył przy nim na dożywociu, matka Rozalia z domu Słocińska już nie żyła."
+                },
+                {
+                  "akapit": "Marianna miała 16 lat i 23 dni, urodziła się w Skomlinie i mieszkała u siostry w Skrzynnie. Jej rodzice, Karol Goślik i Zuzanna z domu Cieślak, byli owczarzami w Chotowie i już nie żyli. Opiekunem Marianny był szwagier Karol Mencel z Skrzynna, lat 32, który był też świadkiem. Drugim świadkiem był Bogumił Zorga, owczarz ze Starzenic, lat 57."
+                },
+                {
+                  "akt": "wojciech-i-marianna-1861"
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Akta urodzenia dzieci",
           "lata": "1861–1871",
@@ -3485,6 +3529,84 @@
           ]
         }
       ]
+    },
+    {
+      "id": "wojciech-dawid-i-rozalia",
+      "pokolenie": 5,
+      "linia": "her",
+      "on": {
+        "imie": "Wojciech",
+        "nazwisko": "Dawid",
+        "fakty": [
+          [
+            "Żył",
+            "1861, na dożywociu przy synu"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu syna Wojciecha z 1861 roku."
+      },
+      "ona": {
+        "imie": "Rozalia",
+        "nazwisko": "Słocińska",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Dawid"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu syna Wojciecha z 1861 roku. W lutym 1861 roku już nie żyła."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Wojciech",
+          "strona": "wojciech-i-marianna",
+          "opis": "1828–1904; ur. w Sternalicach"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "karol-i-zuzanna",
+      "pokolenie": 5,
+      "linia": "her",
+      "on": {
+        "imie": "Karol",
+        "nazwisko": "Goślik",
+        "fakty": [
+          [
+            "Zawód",
+            "owczarz"
+          ],
+          [
+            "Mieszkał",
+            "Chotów"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu córki Marianny z 1861 roku. W lutym 1861 roku już nie żył."
+      },
+      "ona": {
+        "imie": "Zuzanna",
+        "nazwisko": "Cieślak",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Goślik"
+          ],
+          [
+            "Mieszkała",
+            "Chotów"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu córki Marianny z 1861 roku. W lutym 1861 roku już nie żyła."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Marianna",
+          "strona": "wojciech-i-marianna",
+          "opis": "1845–1913; ur. w Skomlinie, po mężu Dawid"
+        }
+      ],
+      "tresc": []
     },
     {
       "id": "martin-i-karoline",
