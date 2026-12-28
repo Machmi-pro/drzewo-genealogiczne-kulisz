@@ -398,6 +398,14 @@
         "76. Działo się we Wsi i Gminie Zelowie dnia siódmego Listopada Tysiąc Ośiem Set Dwódziestego Dziewiątego Roku o Godzinie jedenastey przed Południem. Stawił się Józef Gąsiorowski, Fabrykant tutayszy, Lat dwadzieścia siedem maiący, w Obecności Gottlieba Fiebicha, Gospodarza i Obrusiarza tutayszego, Lat dwadzieścia i ośiem, tudzież Wilhelma Andersza Gospodarza i Okupnika tutayszego, Lat trzydzieści i sześć maiących, i okazał nam Dziecię płci żeńskiey, urodzone tu w Zelowie dnia trzydziestego Października Roku bieżącego, o Godzinie trzeciey z rana z jego Małżonki Elżbiety z Jersaków, Lat siedemnaście maiącey. Dziecięciu temu na Chrzcie Świętym odbytym w dniu dzisieyszym, nadane zostało Imie Maryanna, a Rodzicami jego Chrzestnymi byli wyż wspomnieni Gottlieb Fiebich i Elżbieta Anderszowa. Akt ten Stawaiącemu i Świadkom przeczytany, został podpisanym.",
         "Gottlieb Fiebich. Xiądz Alexander Głowacki, Pastor Zelowski, Urzędnik Stanu Cywilnego."
       ]
+    },
+    "leopold-i-elzbieta-1853": {
+      "jezyk": "polski",
+      "oryginal": [
+        "N. 28.",
+        "Działo się we wsi i Gminie Zelowie Powiecie Sieradzkim Gubernii Warszawskiej dnia trzeciego/piętnastego Listopada tysiąc ośmset pięćdziesiątego trzeciego roku o godzinie trzeciej z południa.",
+        "Wiadomo czyniemy iż w przytomności świadków Fryderyka Garguli gospodarza lat trzydzieści sześć, tudzież Jana Cejnara stolarza lat czterdzieści pięć liczących w Zelowie zamieszkałych na dniu dzisiejszym zawarte zostało religijnie małżeństwo między Leopoldem Henrykiem Frizewitt, młodzianem gospodarzem w kolonii Janowka zamieszkałym, urodzonym we wsi Kopy Powiecie Gostyninskim synem Fryderyka Frizewitta geometry i iego małżonki Szarloty Zofii z Klopfów we wsi Józefowie zamieszkałych, lat trzydzieści pięć liczącym, a panną Elżbietą Gąsiorowską córką Józefa i Elżbiety z Jersaków małżonków Gąsiorowskich fabrykantów i propinatorów w Zelowie zamieszkałych lat siedmnaście liczącą w Zelowie zrodzoną dnia jedenastego Kwietnia tysiąc ośmset trzydziestego szóstego roku i przy rodzicach zostaiącą. Małżeństwo to poprzedziły trzy zapowiedzie w dniach jedenastego/dwudziestego trzeciego, ośmnastego/trzydziestego Października i dwudziestego piątego Października/szóstego Listopada roku bieżącego w kościele parafialnym Ewangelicko-Reformowanym w Zelowie zaś w dniach ośmnastego/trzydziestego Października, dwudziestego piątego Października/szóstego Listopada i pierwszego/trzynastego Listopada roku bieżącego w kościele Ewangelicko-Augsburskim w Mieście Bełchatowie iako też zezwolenie obecnych aktowi małżeństwa oyców nowo zaślubionych ustnie było oświadczone. Tamowanie małżeństwa nie zaszło. Małżonkowie nowi oświadczaią iż nie zawarli umowy przedślubnej. Akt ten stawaiącym i świadkom przeczytany przez nich podpisany został."
+      ]
     }
   },
   "pary": [
@@ -1053,12 +1061,12 @@
       "on": {
         "imie": "Julian",
         "nazwisko": "Frezewitte",
-        "ur": "ok. 1855",
+        "ur": "1855",
         "zm": "1936",
         "ojciec": "Leopold Henryk Frezewitte",
         "matka": "Elżbieta z d. Gąsiorowska",
         "rodzice": "leopold-henryk-i-elzbieta",
-        "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (24 lata). Rok śmierci według MyHeritage.",
+        "uwaga": "Rok urodzenia według indeksu Geneteka (akt nr 35/1855). Rok śmierci według MyHeritage.",
         "ur_miejsce": "Janów",
         "fakty": [
           [
@@ -1208,7 +1216,7 @@
                   "akapit": "Julian i Amalia pobrali się w Zelowie 18 listopada 1879 roku (6 listopada starego stylu) o szóstej wieczorem. Julian miał 24 lata, był rolnikiem w Buczkowskiej Woli, a urodził się w Janowie. Jego ojciec Henryk już nie żył. Amalia miała 16 lat i mieszkała z rodzicami w Zelowie, gdzie się urodziła."
                 },
                 {
-                  "akapit": "Matki obojga nosiły to samo nazwisko panieńskie: Gąsiorowska. Świadkami byli Jan Smetana, rolnik, lat 27, i Wilhelm Engel, nauczyciel, lat 40, obaj z Zelowa."
+                  "akapit": "Matki obojga, Elżbieta i Marianna, były siostrami, córkami Józefa Gąsiorowskiego i Elżbiety z domu Jersak. Julian i Amalia byli więc ciotecznym rodzeństwem. Świadkami byli Jan Smetana, rolnik, lat 27, i Wilhelm Engel, nauczyciel, lat 40, obaj z Zelowa."
                 },
                 {
                   "akt": "julian-i-amalia-1879"
@@ -2197,23 +2205,31 @@
       "on": {
         "imie": "Leopold Henryk",
         "nazwisko": "Frezewitte",
-        "ur": "1818",
-        "uwaga": "Rok urodzenia, pierwsze imię i syn Henryk według MyHeritage, pozostałe dane według aktu ślubu syna Juliana z 1879 roku.",
+        "ur": "ok. 1818",
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (35 lat). Zmarł przed ślubem syna Juliana w 1879 roku.",
         "zm_data": "przed 18 listopada 1879",
         "fakty": [
           [
             "Zawód",
-            "rolnik"
+            "gospodarz, rolnik"
+          ],
+          [
+            "Ślub",
+            "15 listopada 1853, Zelów"
           ],
           [
             "Mieszkał",
-            "Buczkowska Wola"
+            "Janówka (1853), Buczkowska Wola"
           ],
           [
-            "W akcie",
-            "Henryk Fryzewit"
+            "W aktach",
+            "Frizewitt, Henryk Fryzewit; w podpisie Frösewitt"
           ]
-        ]
+        ],
+        "ur_miejsce": "Kopy, powiat gostyniński",
+        "ojciec": "Fryderyk Frezewitte",
+        "matka": "Szarlotta Zofia z d. Klopf",
+        "rodzice": "fryderyk-i-szarlotta"
       },
       "ona": {
         "imie": "Elżbieta",
@@ -2222,21 +2238,157 @@
         "zm": "1926",
         "fakty": [
           [
+            "Ślub",
+            "15 listopada 1853, Zelów"
+          ],
+          [
             "Nazwisko po mężu",
             "Frezewitte"
           ]
         ],
-        "uwaga": "Lata życia według MyHeritage. Nazwisko panieńskie potwierdza akt ślubu syna Juliana z 1879 roku, z którego wynika też, że Elżbieta wtedy żyła."
+        "uwaga": "Data urodzenia według aktu ślubu. Rok śmierci według MyHeritage.",
+        "ur_data": "11 kwietnia 1836",
+        "ur_miejsce": "Zelów",
+        "ojciec": "Józef Gąsiorowski",
+        "matka": "Elżbieta z d. Jersak",
+        "rodzice": "jozef-i-elzbieta"
       },
       "lista_dzieci": [
         {
           "imie": "Julian",
           "strona": "julian-i-amalia",
-          "opis": "ur. ok. 1855, Janów, zm. 1936"
+          "opis": "ur. 1855, Janów, zm. 1936"
+        },
+        {
+          "grupa": "Rodzeństwo Juliana według indeksu Geneteka"
+        },
+        {
+          "imie": "Emilian Radosław",
+          "opis": "ur. 1857, zm. 1887"
+        },
+        {
+          "imie": "Amalia Bronisława",
+          "opis": "ur. 1858"
+        },
+        {
+          "imie": "Anna Elżbieta",
+          "opis": "ur. 1861"
+        },
+        {
+          "imie": "Ludwik",
+          "opis": "ur. 1863"
+        },
+        {
+          "imie": "Apolonia Teresa",
+          "opis": "ur. 1865; ślub 1885 z Pawłem Stejskałem"
+        },
+        {
+          "imie": "Leopold Henryk",
+          "opis": "ur. 1867"
+        },
+        {
+          "imie": "Maria Elżbieta",
+          "opis": "ur. 1869; ślub 1889 z Konradem Juliuszem Jeske"
+        },
+        {
+          "imie": "Konstancja",
+          "opis": "ur. 1871, zm. 1873"
+        },
+        {
+          "imie": "Stanisława Gustawa",
+          "opis": "ur. 1873; ślub 1894 z Janem Swobodą"
+        },
+        {
+          "imie": "Władysław",
+          "opis": "ur. 1874"
         },
         {
           "imie": "Henryk",
-          "opis": "dat nie znamy"
+          "opis": "ur. 1877"
+        },
+        {
+          "imie": "Amalia Teresa",
+          "opis": "w 1889 pod nazwiskiem Stejskał; ślub z Józefem Kimmerem (być może ta sama osoba co Apolonia Teresa)"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Ślub",
+          "lata": "15 listopada 1853",
+          "historie": [
+            {
+              "tytul": "Akt ślubu Leopolda Henryka i Elżbiety",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/leopold-i-elzbieta-akt-slubu-1853.jpg",
+                    "podpis": "Akt ślubu Leopolda Henryka i Elżbiety, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-reformowana Zelów, akt nr 28/1853",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Leopold Henryk i Elżbieta pobrali się w Zelowie 15 listopada 1853 roku (3 listopada starego stylu) o trzeciej po południu. Pan młody miał 35 lat, gospodarował w Janówce, a urodził się we wsi Kopy w powiecie gostynińskim. Jego ojciec Fryderyk był geometrą, matką była Szarlotta Zofia z domu Klopf; mieszkali w Józefowie."
+                },
+                {
+                  "akapit": "Elżbieta, córka Józefa Gąsiorowskiego i Elżbiety z domu Jersak, miała 17 lat i mieszkała z rodzicami. Zapowiedzi ogłoszono w kościele reformowanym w Zelowie i w kościele ewangelicko-augsburskim w Bełchatowie. Świadkami byli gospodarz Fryderyk Gargula i stolarz Jan Cejnar."
+                },
+                {
+                  "akt": "leopold-i-elzbieta-1853"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fryderyk-i-szarlotta",
+      "pokolenie": 5,
+      "podtytul": "rodzice Leopolda Henryka Frezewitte",
+      "on": {
+        "imie": "Fryderyk",
+        "nazwisko": "Frezewitte",
+        "fakty": [
+          [
+            "Zawód",
+            "geometra"
+          ],
+          [
+            "Mieszkał",
+            "Józefów (1853)"
+          ],
+          [
+            "W akcie",
+            "Frizewitt"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu syna Leopolda Henryka z 1853 roku."
+      },
+      "ona": {
+        "imie": "Szarlotta Zofia",
+        "nazwisko": "Klopf",
+        "fakty": [
+          [
+            "Mieszkała",
+            "Józefów (1853)"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Frezewitte"
+          ],
+          [
+            "W akcie",
+            "z Klopfów"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu syna Leopolda Henryka z 1853 roku."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Leopold Henryk",
+          "strona": "leopold-henryk-i-elzbieta",
+          "opis": "ur. ok. 1818, Kopy"
         }
       ],
       "tresc": []
@@ -2501,7 +2653,7 @@
     {
       "id": "jozef-i-elzbieta",
       "pokolenie": 5,
-      "podtytul": "rodzice Marianny Pospiech z d. Gąsiorowskiej",
+      "podtytul": "rodzice Marianny Pospiech i Elżbiety Frezewitte",
       "on": {
         "imie": "Józef",
         "nazwisko": "Gąsiorowski",
@@ -2509,14 +2661,14 @@
         "fakty": [
           [
             "Zawód",
-            "fabrykant tkacki, gospodarz"
+            "fabrykant tkacki, gospodarz, propinator"
           ],
           [
             "Mieszkał",
             "Zelów"
           ]
         ],
-        "uwaga": "Dane według aktu urodzenia córki Marianny z 1829 roku i aktów jej ślubów z 1845 i 1858 roku. Rok urodzenia obliczony z wieku w 1829 roku (27 lat).",
+        "uwaga": "Dane według aktu urodzenia córki Marianny z 1829 roku i aktów ślubu córek z 1845, 1853 i 1858 roku. Rok urodzenia obliczony z wieku w 1829 roku (27 lat).",
         "ur": "ok. 1802"
       },
       "ona": {
@@ -2532,7 +2684,7 @@
             "Gąsiorowska"
           ]
         ],
-        "uwaga": "Dane według aktu urodzenia córki Marianny z 1829 roku i aktów jej ślubów z 1845 i 1858 roku. Rok urodzenia obliczony z wieku w 1829 roku (17 lat).",
+        "uwaga": "Dane według aktu urodzenia córki Marianny z 1829 roku i aktów ślubu córek z 1845, 1853 i 1858 roku. Rok urodzenia obliczony z wieku w 1829 roku (17 lat).",
         "ur": "ok. 1812"
       },
       "lista_dzieci": [
@@ -2540,6 +2692,11 @@
           "imie": "Marianna",
           "strona": "jozef-i-marianna",
           "opis": "ur. 30 października 1829, Zelów; po mężu Pospiech"
+        },
+        {
+          "imie": "Elżbieta",
+          "strona": "leopold-henryk-i-elzbieta",
+          "opis": "ur. 11 kwietnia 1836, Zelów; po mężu Frezewitte"
         }
       ],
       "tresc": []
