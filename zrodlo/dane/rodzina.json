@@ -559,6 +559,17 @@
         "W tutejszym kościele zostali zaślubieni czcigodny kawaler Jan Pospiszil, najstarszy syn Jana Pospiszila, mieszkańca, rolnika i starszego wsi w Małym Taborze, oraz uczciwa i cnotliwa panna Anna Jirsák, najmłodsza córka Wacława Jirsáka, mieszkańca, rolnika i starszego przy Małym Taborze.",
         "Wiek: pan młody miał 25 lat, panna młoda 16."
       ]
+    },
+    "katarzyna-pospisil-1802": {
+      "jezyk": "niemiecki",
+      "oryginal": [
+        "Nr 17. 1802, d. 30 May.",
+        "Ist aus Tschermin, Wartenb[erger] Kr[eises] hiesiger Parochie, des dasigen Einwohners und Schulzes Johann Pospieschils, von seinem Weibe Maria geb. Matyssen, den 25ten d[ie]s[es] Abends gebohrnes Töchterlein zur heil. Tauffe gebracht worden, und mit dem Nahmen Catharina beschencket worden. Die Pathen waren: 1.) Jacob Steyskal. 2.) George Girsak. 3.) Joh. Jelinek sen: aus Tschermin. 4.) Sophia Pospieschilen geb. Steglicken. 5.) Anna Hetmankin geb. Tutschken."
+      ],
+      "przeklad": [
+        "Nr 17. Rok 1802, dnia 30 maja.",
+        "Z Czermina w powiecie sycowskim, z tutejszej parafii, przyniesiono do chrztu świętego córeczkę tamtejszego mieszkańca i sołtysa Jana Pospiszila i jego żony Marii z domu Matys, urodzoną 25 tego miesiąca wieczorem. Nadano jej imię Katarzyna. Chrzestnymi byli: 1) Jakub Steyskal, 2) Jerzy Jirsak, 3) Jan Jelinek starszy z Czermina, 4) Zofia Pospiszil z domu Steglik, 5) Anna Hetman z domu Tuczek."
+      ]
     }
   },
   "pary": [
@@ -2941,8 +2952,12 @@
             "23 września 1792, z Marią Mathis"
           ],
           [
+            "Urząd",
+            "sołtys (1802)"
+          ],
+          [
             "Mieszkał",
-            "Mały Tabor (1792)"
+            "Mały Tabor (1792), Czermin (Tschermin, 1802)"
           ],
           [
             "W aktach",
@@ -3014,8 +3029,8 @@
           "opis": "ur. 1799"
         },
         {
-          "imie": "Kateřina",
-          "opis": "ur. 1802"
+          "imie": "Katarzyna",
+          "opis": "ur. 25 maja 1802, Czermin"
         },
         {
           "imie": "Karel",
@@ -3098,6 +3113,35 @@
                 },
                 {
                   "akt": "jan-i-maria-1792"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Córka Katarzyna",
+          "lata": "1802",
+          "historie": [
+            {
+              "tytul": "Akt chrztu Katarzyny",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/katarzyna-pospisil-akt-chrztu-1802.jpg",
+                    "podpis": "Księga chrztów, rok 1802, wpis nr 17, w języku niemieckim",
+                    "zrodlo": "Archiwum Państwowe w Poznaniu. Szukaj w Archiwach",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/cfeaffdd92e23eebea31c1b2152a04a89e41e270a8c0e5161ae8e9013af7cdc1",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Katarzyna urodziła się 25 maja 1802 roku wieczorem w Czerminie (Tschermin) w powiecie sycowskim, jako córka Jana i Marii z domu Matys. Ochrzczono ją 30 maja."
+                },
+                {
+                  "akapit": "W akcie Jan nazwany jest mieszkańcem i sołtysem (Schulze) Czermina."
+                },
+                {
+                  "akt": "katarzyna-pospisil-1802"
                 }
               ]
             }
