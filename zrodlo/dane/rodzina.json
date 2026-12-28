@@ -14,7 +14,6 @@
     "1": "Pokolenie 1",
     "1.5": "Rodzeństwo Zenona i Irmy",
     "2": "Pokolenie 2",
-    "2.5": "Rodzeństwo pokolenia 2",
     "3": "Pokolenie 3",
     "4": "Pokolenie 4",
     "5": "Pokolenie 5",
@@ -318,7 +317,7 @@
       ],
       "uwaga": "Niepewny jest odczyt nazwiska Fetter oraz imienia Chrystyana Szulca. Wiek Marianny jest w akcie poprawiany. Końcówki wyrazów podano w dzisiejszej pisowni."
     },
-    "krystiakrystian-i-anna-dorota-elzbieta-1838": {
+    "krystian-i-anna-elzbieta-1838": {
       "jezyk": "polski",
       "oryginal": [
         "Numer 1. Holendry Fułkowskie.",
@@ -926,7 +925,7 @@
         "ur_miejsce": "Łobudzice",
         "ojciec": "Krystian Kulisz",
         "matka": "Anna Elżbieta z d. Kruschel",
-        "rodzice": "krystiakrystian-i-anna-dorota-elzbieta",
+        "rodzice": "krystian-i-anna-elzbieta",
         "zm_data": "11 grudnia 1929",
         "zm_miejsce": "Wadlew"
       },
@@ -963,13 +962,43 @@
       "lista_dzieci": [
         {
           "imie": "Józef",
-          "strona": "jozef-kulisz",
-          "opis": "ur. ok. 1871, Wadlew, zm. 28 maja 1930, Wadlew"
+          "opis": "ur. ok. 1871, Wadlew, zm. 28 maja 1930, Wadlew, w wieku 59 lat; kupiec, kawaler",
+          "elementy": [
+            {
+              "zdjecie": {
+                "plik": "skany/jozef-akt-zgonu-1930.jpg",
+                "podpis": "Akt zgonu Józefa Kulisza, w języku polskim",
+                "zrodlo": "Parafia ewangelicko-augsburska Bełchatów, akt nr 31/1930",
+                "szeroko": true
+              }
+            },
+            {
+              "akapit": "Józef zmarł w Wadlewie 28 maja 1930 roku o wpół do jedenastej przed południem. Zgon zgłosili dzień później w Bełchatowie Reinhold Kulisz, biuralista z Łodzi, lat 51, i kościelny Edward Dziora."
+            },
+            {
+              "akt": "jozef-1930"
+            }
+          ]
         },
         {
           "imie": "Reinhold",
-          "strona": "reinhold-i-johanna",
-          "opis": "ślub 3 lutego 1907 z Johanną Eugenią Pelzer"
+          "opis": "ur. w Kaźmierzowie; rolnik w Wadlewie; ślub 3 lutego 1907 w Pożdżenicach z Johanną Eugenią Pelzer (ur. w Pożdżenicach, córką Ludwika Pelzera i Marii z d. Gering)",
+          "elementy": [
+            {
+              "zdjecie": {
+                "plik": "skany/reinhold-i-johanna-akt-slubu-1907.jpg",
+                "podpis": "Akt ślubu Reinholda i Johanny Eugenii, w języku rosyjskim, z podpisami nowożeńców i świadków",
+                "zrodlo": "Parafia ewangelicka Pożdżenice, akt nr 2/1907",
+                "szeroko": true
+              }
+            },
+            {
+              "akapit": "Reinhold i Johanna Eugenia pobrali się w Pożdżenicach 3 lutego 1907 roku (21 stycznia starego stylu) o ósmej wieczorem. Ojciec panny młodej, Ludwik Pelzer, był nauczycielem."
+            },
+            {
+              "akt": "reinhold-i-johanna-1907"
+            }
+          ]
         },
         {
           "imie": "Mieczysław",
@@ -1228,7 +1257,7 @@
       ]
     },
     {
-      "id": "krystiakrystian-i-anna-dorota-elzbieta",
+      "id": "krystian-i-anna-elzbieta",
       "pokolenie": 4,
       "on": {
         "imie": "Krystian",
@@ -1382,7 +1411,7 @@
               "elementy": [
                 {
                   "zdjecie": {
-                    "plik": "skany/krystiakrystian-i-anna-dorota-elzbieta-akt-slubu-1838.jpg",
+                    "plik": "skany/krystian-i-anna-elzbieta-akt-slubu-1838.jpg",
                     "podpis": "Akt ślubu Krystiana i Anny Elżbiety, w języku polskim",
                     "zrodlo": "Parafia Kałów, akt nr 1/1838",
                     "szeroko": true
@@ -1398,7 +1427,7 @@
                   "akapit": "Matka Krystiana, Marianna, i matka Anny Elżbiety, Krystyna, były siostrami, córkami Wojciecha Szulca i Reginy z domu Klaus. Krystian i Anna Elżbieta byli więc ciotecznym rodzeństwem."
                 },
                 {
-                  "akt": "krystiakrystian-i-anna-dorota-elzbieta-1838"
+                  "akt": "krystian-i-anna-elzbieta-1838"
                 }
               ]
             }
@@ -1564,7 +1593,7 @@
       "lista_dzieci": [
         {
           "imie": "Krystian",
-          "strona": "krystiakrystian-i-anna-dorota-elzbieta",
+          "strona": "krystian-i-anna-elzbieta",
           "opis": "ur. 30 listopada 1810, Olędry Fułkowskie"
         },
         {
@@ -1730,7 +1759,7 @@
       "lista_dzieci": [
         {
           "imie": "Anna Elżbieta",
-          "strona": "krystiakrystian-i-anna-dorota-elzbieta",
+          "strona": "krystian-i-anna-elzbieta",
           "opis": "ur. 5 listopada 1817, Olędry Fułkowskie; po mężu Kulisz"
         },
         {
@@ -2702,183 +2731,6 @@
       "tresc": []
     },
     {
-      "id": "jozef-kulisz",
-      "pokolenie": 2.5,
-      "linia": "his",
-      "on": {
-        "imie": "Józef",
-        "nazwisko": "Kulisz",
-        "ur": "ok. 1871",
-        "zm": "1930",
-        "ur_miejsce": "Wadlew",
-        "zm_data": "28 maja 1930",
-        "zm_miejsce": "Wadlew",
-        "ojciec": "Michał Kulisz",
-        "matka": "Wilhelmina z d. Kwast",
-        "rodzice": "michal-i-wilhelmina",
-        "fakty": [
-          [
-            "Wiek",
-            "59 lat"
-          ],
-          [
-            "Zawód",
-            "kupiec"
-          ],
-          [
-            "Mieszkał",
-            "Wadlew"
-          ],
-          [
-            "Stan cywilny",
-            "kawaler"
-          ],
-          [
-            "W akcie",
-            "Kulisch"
-          ]
-        ],
-        "uwaga": "Rok urodzenia obliczony z wieku w akcie zgonu."
-      },
-      "ona": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
-      },
-      "dzieci": [],
-      "tresc": [
-        {
-          "tytul": "Śmierć",
-          "lata": "28 maja 1930",
-          "historie": [
-            {
-              "tytul": "Akt zgonu Józefa",
-              "elementy": [
-                {
-                  "zdjecie": {
-                    "plik": "skany/jozef-akt-zgonu-1930.jpg",
-                    "podpis": "Akt zgonu Józefa Kulisza, w języku polskim",
-                    "zrodlo": "Parafia ewangelicko-augsburska Bełchatów, akt nr 31/1930",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "akapit": "Józef zmarł w Wadlewie 28 maja 1930 roku o wpół do jedenastej przed południem. Zgon zgłosili dzień później w Bełchatowie Reinhold Kulisz, biuralista z Łodzi, lat 51, i kościelny Edward Dziora."
-                },
-                {
-                  "akt": "jozef-1930"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "reinhold-i-johanna",
-      "pokolenie": 2.5,
-      "linia": "his",
-      "on": {
-        "imie": "Reinhold",
-        "nazwisko": "Kulisz",
-        "ojciec": "Michał Kulisz",
-        "matka": "Wilhelmina (w akcie: Ernestyna) z d. Kwast",
-        "rodzice": "michal-i-wilhelmina",
-        "fakty": [
-          [
-            "Miejsce urodzenia",
-            "Kaźmierzów"
-          ],
-          [
-            "Ślub",
-            "3 lutego 1907, Pożdżenice"
-          ],
-          [
-            "Wiek przy ślubie",
-            "27 lat"
-          ],
-          [
-            "Zawód",
-            "rolnik"
-          ],
-          [
-            "Mieszkał",
-            "Wadlew"
-          ],
-          [
-            "Wyznanie",
-            "ewangelicko-augsburskie"
-          ],
-          [
-            "W akcie",
-            "Kulisch"
-          ]
-        ]
-      },
-      "ona": {
-        "imie": "Johanna Eugenia",
-        "nazwisko": "Pelzer",
-        "ojciec": "Ludwik Pelzer",
-        "matka": "Maria z d. Gering",
-        "fakty": [
-          [
-            "Miejsce urodzenia",
-            "Pożdżenice"
-          ],
-          [
-            "Ślub",
-            "3 lutego 1907, Pożdżenice"
-          ],
-          [
-            "Wiek przy ślubie",
-            "23 lata"
-          ],
-          [
-            "Nazwisko po mężu",
-            "Kulisz"
-          ],
-          [
-            "Mieszkała",
-            "Pożdżenice"
-          ],
-          [
-            "Wyznanie",
-            "ewangelicko-augsburskie"
-          ]
-        ]
-      },
-      "dzieci": [],
-      "tresc": [
-        {
-          "tytul": "Ślub",
-          "lata": "3 lutego 1907",
-          "historie": [
-            {
-              "tytul": "Akt ślubu Reinholda i Johanny Eugenii",
-              "elementy": [
-                {
-                  "zdjecie": {
-                    "plik": "skany/reinhold-i-johanna-akt-slubu-1907.jpg",
-                    "podpis": "Akt ślubu Reinholda i Johanny Eugenii, w języku rosyjskim, z podpisami nowożeńców i świadków",
-                    "zrodlo": "Parafia ewangelicka Pożdżenice, akt nr 2/1907",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "akapit": "Reinhold i Johanna Eugenia pobrali się w Pożdżenicach 3 lutego 1907 roku (21 stycznia starego stylu) o ósmej wieczorem. Ojciec panny młodej, Ludwik Pelzer, był nauczycielem."
-                },
-                {
-                  "akt": "reinhold-i-johanna-1907"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "emilia-i-pawel",
       "pokolenie": 1.5,
       "linia": "his",
@@ -3279,8 +3131,7 @@
       "lista_dzieci": [
         {
           "imie": "Emma",
-          "strona": "emma-dawid",
-          "opis": "1901–1922"
+          "opis": "ur. 1901, Anielin (akt nr 42/1901, parafia ewangelicka Łask), zm. 1922, Pożdżenice (akt nr 7/1922, Pożdżenice); Geneteka"
         },
         {
           "imie": "Olga",
@@ -3289,28 +3140,23 @@
         },
         {
           "imie": "Rudolf",
-          "strona": "rudolf-i-teofila",
-          "opis": "ur. 1905; ślub w 1929 z Teofilą Kirbs"
+          "opis": "ur. 1905, Pożdżenice (akt nr 27/1905); ślub w 1929 z Teofilą Kirbs (akt nr 18/1929), córką Ferdynanda Kirbsa i Rozalii z d. Niewiadomskiej; parafia ewangelicka Pożdżenice (Geneteka)"
         },
         {
           "imie": "Rozamunda",
-          "strona": "rozamunda-dawid",
-          "opis": "1910–1918"
+          "opis": "ur. 1910 (akt nr 25/1910), zm. 1918 (akt nr 2/1918), Pożdżenice; parafia ewangelicka Pożdżenice (Geneteka)"
         },
         {
           "imie": "Adolf",
-          "strona": "adolf-dawid",
-          "opis": "1912–1932"
+          "opis": "ur. 1912 (akt nr 61/1912), zm. 1932 (akt nr 16/1932), Pożdżenice; parafia ewangelicka Pożdżenice (Geneteka)"
         },
         {
           "imie": "Klara",
-          "strona": "klara-dawid",
-          "opis": "ur. 1918"
+          "opis": "ur. 1918, Pożdżenice (akt nr 24/1918); parafia ewangelicka Pożdżenice (Geneteka)"
         },
         {
           "imie": "Wanda",
-          "strona": "wanda-i-aleksander",
-          "opis": "rok urodzenia nieznany, zm. 1930; ślub w 1927 z Aleksandrem Kirbsem"
+          "opis": "zm. 1930, Wola Pożdżenicka (akt nr 15/1930); ślub w 1927 z Aleksandrem Kirbsem (akt nr 6/1927), synem Ferdynanda Kirbsa i Rozalii z d. Niewiadomskiej; parafia ewangelicka Pożdżenice (Geneteka)"
         }
       ],
       "tresc": [
@@ -3610,23 +3456,19 @@
       "lista_dzieci": [
         {
           "imie": "Martha",
-          "strona": "martha-schliefke",
-          "opis": "1894–1985; po mężu Kautz"
+          "opis": "ur. 1894, Pożdżenice (akt nr 42/1894, Geneteka), zm. 1985; po mężu Kautz (MyHeritage)"
         },
         {
           "imie": "Lydia",
-          "strona": "lydia-schliefke",
-          "opis": "1896–1896"
+          "opis": "ur. 1896 (akt nr 37/1896), zm. 1896 (akt nr 25/1896), Pożdżenice; parafia ewangelicka Pożdżenice (Geneteka)"
         },
         {
           "imie": "Olga",
-          "strona": "olga-schliefke",
-          "opis": "1898–1901"
+          "opis": "ur. 1898, Wola Pożdżenicka (akt nr 27/1898), zm. 1901, Pożdżenice (akt nr 3/1901); parafia ewangelicka Pożdżenice (Geneteka)"
         },
         {
           "imie": "Maria",
-          "strona": "maria-schliefke",
-          "opis": "1900–1902"
+          "opis": "ur. 1900, Wola Pożdżenicka (rok według MyHeritage; akt nr 4/1901), zm. 1902, Nowa Wola (akt nr 6/1902); parafia ewangelicka Pożdżenice (Geneteka)"
         },
         {
           "imie": "Reinhold",
@@ -3635,8 +3477,7 @@
         },
         {
           "imie": "Alexander",
-          "strona": "alexander-schliefke",
-          "opis": "1905–1970"
+          "opis": "ur. 1905, Trząs (akt nr 46/1905, Geneteka), zm. 1970 (MyHeritage)"
         }
       ],
       "tresc": [
@@ -3713,264 +3554,6 @@
       "tresc": []
     },
     {
-      "id": "emma-dawid",
-      "pokolenie": 2.5,
-      "linia": "her",
-      "on": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
-      },
-      "ona": {
-        "imie": "Emma",
-        "nazwisko": "Dawid",
-        "ojciec": "Jan Dawid",
-        "matka": "Emilia z d. Eichelt",
-        "rodzice": "jan-i-emilia",
-        "ur": "1901",
-        "ur_miejsce": "Anielin",
-        "zm": "1922",
-        "zm_miejsce": "Pożdżenice",
-        "fakty": [
-          [
-            "Akt urodzenia",
-            "nr 42/1901, parafia ewangelicka Łask"
-          ],
-          [
-            "Akt zgonu",
-            "nr 7/1922, parafia ewangelicka Pożdżenice"
-          ]
-        ],
-        "uwaga": "Dane według indeksów Geneteki. Lata to roczniki aktów."
-      },
-      "dzieci": [],
-      "tresc": [],
-      "kolejnosc": [
-        "ona",
-        "on"
-      ]
-    },
-    {
-      "id": "rudolf-i-teofila",
-      "pokolenie": 2.5,
-      "linia": "her",
-      "on": {
-        "imie": "Rudolf",
-        "nazwisko": "Dawid",
-        "ojciec": "Jan Dawid",
-        "matka": "Emilia z d. Eichelt",
-        "rodzice": "jan-i-emilia",
-        "ur": "1905",
-        "ur_miejsce": "Pożdżenice",
-        "fakty": [
-          [
-            "Ślub",
-            "1929, Pożdżenice"
-          ],
-          [
-            "Akt urodzenia",
-            "nr 27/1905, parafia ewangelicka Pożdżenice"
-          ],
-          [
-            "Akt ślubu",
-            "nr 18/1929, parafia ewangelicka Pożdżenice"
-          ]
-        ],
-        "uwaga": "Dane według indeksów Geneteki. Rok urodzenia to rocznik aktu."
-      },
-      "ona": {
-        "imie": "Teofila",
-        "nazwisko": "Kirbs",
-        "ojciec": "Ferdynand Kirbs",
-        "matka": "Rozalia z d. Niewiadomska",
-        "fakty": [
-          [
-            "Ślub",
-            "1929, Pożdżenice"
-          ],
-          [
-            "Nazwisko po mężu",
-            "Dawid"
-          ],
-          [
-            "Akt ślubu",
-            "nr 18/1929, parafia ewangelicka Pożdżenice"
-          ]
-        ],
-        "uwaga": "Dane według indeksów Geneteki."
-      },
-      "dzieci": [],
-      "tresc": []
-    },
-    {
-      "id": "wanda-i-aleksander",
-      "pokolenie": 2.5,
-      "linia": "her",
-      "on": {
-        "imie": "Aleksander",
-        "nazwisko": "Kirbs",
-        "ojciec": "Ferdynand Kirbs",
-        "matka": "Rozalia z d. Niewiadomska",
-        "fakty": [
-          [
-            "Ślub",
-            "1927, Pożdżenice"
-          ],
-          [
-            "Akt ślubu",
-            "nr 6/1927, parafia ewangelicka Pożdżenice"
-          ]
-        ],
-        "uwaga": "Dane według indeksów Geneteki."
-      },
-      "ona": {
-        "imie": "Wanda",
-        "nazwisko": "Dawid",
-        "ojciec": "Jan Dawid",
-        "matka": "Emilia z d. Eichelt",
-        "rodzice": "jan-i-emilia",
-        "zm": "1930",
-        "zm_miejsce": "Wola Pożdżenicka",
-        "fakty": [
-          [
-            "Ślub",
-            "1927, Pożdżenice"
-          ],
-          [
-            "Nazwisko po mężu",
-            "Kirbs"
-          ],
-          [
-            "Akt ślubu",
-            "nr 6/1927, parafia ewangelicka Pożdżenice"
-          ],
-          [
-            "Akt zgonu",
-            "nr 15/1930, parafia ewangelicka Pożdżenice"
-          ]
-        ],
-        "uwaga": "Dane według indeksów Geneteki. Rok śmierci to rocznik aktu."
-      },
-      "dzieci": [],
-      "tresc": [],
-      "kolejnosc": [
-        "ona",
-        "on"
-      ]
-    },
-    {
-      "id": "rozamunda-dawid",
-      "pokolenie": 2.5,
-      "linia": "her",
-      "on": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
-      },
-      "ona": {
-        "imie": "Rozamunda",
-        "nazwisko": "Dawid",
-        "ojciec": "Jan Dawid",
-        "matka": "Emilia z d. Eichelt",
-        "rodzice": "jan-i-emilia",
-        "ur": "1910",
-        "ur_miejsce": "Pożdżenice",
-        "zm": "1918",
-        "zm_miejsce": "Pożdżenice",
-        "fakty": [
-          [
-            "Akt urodzenia",
-            "nr 25/1910, parafia ewangelicka Pożdżenice"
-          ],
-          [
-            "Akt zgonu",
-            "nr 2/1918, parafia ewangelicka Pożdżenice"
-          ]
-        ],
-        "uwaga": "Dane według indeksów Geneteki. Lata to roczniki aktów."
-      },
-      "dzieci": [],
-      "tresc": [],
-      "kolejnosc": [
-        "ona",
-        "on"
-      ]
-    },
-    {
-      "id": "adolf-dawid",
-      "pokolenie": 2.5,
-      "linia": "her",
-      "on": {
-        "imie": "Adolf",
-        "nazwisko": "Dawid",
-        "ojciec": "Jan Dawid",
-        "matka": "Emilia z d. Eichelt",
-        "rodzice": "jan-i-emilia",
-        "ur": "1912",
-        "ur_miejsce": "Pożdżenice",
-        "zm": "1932",
-        "zm_miejsce": "Pożdżenice",
-        "fakty": [
-          [
-            "Akt urodzenia",
-            "nr 61/1912, parafia ewangelicka Pożdżenice"
-          ],
-          [
-            "Akt zgonu",
-            "nr 16/1932, parafia ewangelicka Pożdżenice"
-          ]
-        ],
-        "uwaga": "Dane według indeksów Geneteki. Lata to roczniki aktów."
-      },
-      "ona": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
-      },
-      "dzieci": [],
-      "tresc": []
-    },
-    {
-      "id": "klara-dawid",
-      "pokolenie": 2.5,
-      "linia": "her",
-      "on": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
-      },
-      "ona": {
-        "imie": "Klara",
-        "nazwisko": "Dawid",
-        "ojciec": "Jan Dawid",
-        "matka": "Emilia z d. Eichelt",
-        "rodzice": "jan-i-emilia",
-        "ur": "1918",
-        "ur_miejsce": "Pożdżenice",
-        "fakty": [
-          [
-            "Akt urodzenia",
-            "nr 24/1918, parafia ewangelicka Pożdżenice"
-          ]
-        ],
-        "uwaga": "Dane według indeksów Geneteki. Rok urodzenia to rocznik aktu."
-      },
-      "dzieci": [],
-      "tresc": [],
-      "kolejnosc": [
-        "ona",
-        "on"
-      ]
-    },
-    {
       "id": "jan-i-rozalia",
       "pokolenie": 4,
       "on": {
@@ -4044,216 +3627,6 @@
           "opis": "1867–1910; ur. w Truszczanku, po mężu Schliefke"
         }
       ],
-      "tresc": []
-    },
-    {
-      "id": "martha-schliefke",
-      "pokolenie": 2.5,
-      "linia": "her",
-      "on": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
-      },
-      "ona": {
-        "imie": "Martha",
-        "nazwisko": "Schliefke",
-        "ojciec": "Martin Schliefke",
-        "matka": "Karoline z d. Schulz",
-        "rodzice": "martin-i-karoline",
-        "ur": "1894",
-        "ur_miejsce": "Pożdżenice",
-        "zm": "1985",
-        "fakty": [
-          [
-            "Nazwisko po mężu",
-            "Kautz"
-          ],
-          [
-            "Akt urodzenia",
-            "nr 42/1894, parafia ewangelicka Pożdżenice"
-          ],
-          [
-            "W indeksie",
-            "Marta Schlifke"
-          ]
-        ],
-        "uwaga": "Akt urodzenia według indeksu Geneteki, rok śmierci i nazwisko po mężu według MyHeritage."
-      },
-      "dzieci": [],
-      "tresc": [],
-      "kolejnosc": [
-        "ona",
-        "on"
-      ]
-    },
-    {
-      "id": "lydia-schliefke",
-      "pokolenie": 2.5,
-      "linia": "her",
-      "on": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
-      },
-      "ona": {
-        "imie": "Lydia",
-        "nazwisko": "Schliefke",
-        "ojciec": "Martin Schliefke",
-        "matka": "Karoline z d. Schulz",
-        "rodzice": "martin-i-karoline",
-        "ur": "1896",
-        "ur_miejsce": "Pożdżenice",
-        "zm": "1896",
-        "zm_miejsce": "Pożdżenice",
-        "fakty": [
-          [
-            "Akt urodzenia",
-            "nr 37/1896, parafia ewangelicka Pożdżenice"
-          ],
-          [
-            "Akt zgonu",
-            "nr 25/1896, parafia ewangelicka Pożdżenice"
-          ],
-          [
-            "W indeksie",
-            "Lidia Schlifke"
-          ]
-        ],
-        "uwaga": "Dane według indeksów Geneteki. Lata to roczniki aktów."
-      },
-      "dzieci": [],
-      "tresc": [],
-      "kolejnosc": [
-        "ona",
-        "on"
-      ]
-    },
-    {
-      "id": "olga-schliefke",
-      "pokolenie": 2.5,
-      "linia": "her",
-      "on": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
-      },
-      "ona": {
-        "imie": "Olga",
-        "nazwisko": "Schliefke",
-        "ojciec": "Martin Schliefke",
-        "matka": "Karoline z d. Schulz",
-        "rodzice": "martin-i-karoline",
-        "ur": "1898",
-        "ur_miejsce": "Wola Pożdżenicka",
-        "zm": "1901",
-        "zm_miejsce": "Pożdżenice",
-        "fakty": [
-          [
-            "Akt urodzenia",
-            "nr 27/1898, parafia ewangelicka Pożdżenice"
-          ],
-          [
-            "Akt zgonu",
-            "nr 3/1901, parafia ewangelicka Pożdżenice"
-          ],
-          [
-            "W indeksie",
-            "Schlifke"
-          ]
-        ],
-        "uwaga": "Dane według indeksów Geneteki. Lata to roczniki aktów."
-      },
-      "dzieci": [],
-      "tresc": [],
-      "kolejnosc": [
-        "ona",
-        "on"
-      ]
-    },
-    {
-      "id": "maria-schliefke",
-      "pokolenie": 2.5,
-      "linia": "her",
-      "on": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
-      },
-      "ona": {
-        "imie": "Maria",
-        "nazwisko": "Schliefke",
-        "ojciec": "Martin Schliefke",
-        "matka": "Karoline z d. Schulz",
-        "rodzice": "martin-i-karoline",
-        "ur": "1900",
-        "ur_miejsce": "Wola Pożdżenicka",
-        "zm": "1902",
-        "zm_miejsce": "Nowa Wola",
-        "fakty": [
-          [
-            "Akt urodzenia",
-            "nr 4/1901, parafia ewangelicka Pożdżenice"
-          ],
-          [
-            "Akt zgonu",
-            "nr 6/1902, parafia ewangelicka Pożdżenice"
-          ],
-          [
-            "W indeksie",
-            "Schlifke"
-          ]
-        ],
-        "uwaga": "Rok urodzenia według MyHeritage, numery aktów i miejscowości według indeksów Geneteki."
-      },
-      "dzieci": [],
-      "tresc": [],
-      "kolejnosc": [
-        "ona",
-        "on"
-      ]
-    },
-    {
-      "id": "alexander-schliefke",
-      "pokolenie": 2.5,
-      "linia": "her",
-      "on": {
-        "imie": "Alexander",
-        "nazwisko": "Schliefke",
-        "ojciec": "Martin Schliefke",
-        "matka": "Karoline z d. Schulz",
-        "rodzice": "martin-i-karoline",
-        "ur": "1905",
-        "ur_miejsce": "Trząs",
-        "zm": "1970",
-        "fakty": [
-          [
-            "Akt urodzenia",
-            "nr 46/1905, parafia ewangelicka Pożdżenice"
-          ],
-          [
-            "W indeksie",
-            "Aleksander Schliefke"
-          ]
-        ],
-        "uwaga": "Akt urodzenia według indeksu Geneteki, rok śmierci według MyHeritage."
-      },
-      "ona": {
-        "imie": "",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": []
-      },
-      "dzieci": [],
       "tresc": []
     }
   ]
