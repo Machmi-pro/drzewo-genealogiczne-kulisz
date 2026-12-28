@@ -483,6 +483,20 @@
           "zmarł w 1983"
         ]
       ]
+    },
+    {
+      "id": "tabor-wielki",
+      "n": "Tabor Wielki",
+      "kod": "9F3V7VQ7+4Q",
+      "reg": null,
+      "s": "Wielkopolska",
+      "e": [
+        [
+          "Józef Pospiech",
+          "jozef-i-anna",
+          "urodzony w 1796"
+        ]
+      ]
     }
   ]
 }
