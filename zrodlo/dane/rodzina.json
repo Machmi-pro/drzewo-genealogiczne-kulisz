@@ -546,6 +546,19 @@
         "Ze wsi Mały Tabor w powiecie sycowskim sprowadzono tu na pogrzeb Annę Pospiszyl z domu Jirsák, żonę tamtejszego mieszkańca, położnicę, która zmarła w nocy 4 dnia tego miesiąca z powodu pozostałego łożyska."
       ],
       "uwaga": "Znakiem (?) oznaczono zapis nazwiska o niepewnym odczycie."
+    },
+    "jan-i-anna-jirsakova-1776": {
+      "jezyk": "niemiecki",
+      "oryginal": [
+        "1776, d. 23 Junij. Nr 1.",
+        "Sind in allhiesiger Kirche getraut worden der Erbare Junggesell Johann Pospieszyl, aeltester Sohn Johann Pospieszyls, Einwoh[ners], Ackermanns und Aeltesten in Klein Friedr[ichs] Tabor, mit der Ehr und Tugendsamen Jungfer Anna Jirsakin, jüngsten Tochter Wentzel Jirsaks, Einwoh[ners], Ackermanns und Aeltesten bei Klein Friedr[ichs] Tabor.",
+        "Rubryka III: Der Bräutigam war 25, die Braut 16 Jahr alt."
+      ],
+      "przeklad": [
+        "Rok 1776, dnia 23 czerwca. Nr 1.",
+        "W tutejszym kościele zostali zaślubieni czcigodny kawaler Jan Pospiszil, najstarszy syn Jana Pospiszila, mieszkańca, rolnika i starszego wsi w Małym Taborze, oraz uczciwa i cnotliwa panna Anna Jirsák, najmłodsza córka Wacława Jirsáka, mieszkańca, rolnika i starszego przy Małym Taborze.",
+        "Wiek: pan młody miał 25 lat, panna młoda 16."
+      ]
     }
   },
   "pary": [
@@ -3043,17 +3056,22 @@
           "po_dzieciach": true,
           "historie": [
             {
-              "tytul": "Ślub Jana i Anny Jirsákovej",
+              "tytul": "Akt ślubu Jana i Anny Jirsákovej",
               "elementy": [
                 {
-                  "akapit": "Jan, syn Jana, zapisany jako Johann Pospischil, ożenił się 23 czerwca 1776 roku z Anną, córką Wacława Jirsáka. On miał 25 lat, ona 16."
+                  "zdjecie": {
+                    "plik": "skany/jan-i-anna-jirsakova-akt-slubu-1776.jpg",
+                    "podpis": "Księga ślubów, rok 1776, wpis nr 1, w języku niemieckim",
+                    "zrodlo": "Archiwum Państwowe w Poznaniu. Szukaj w Archiwach",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/cb58853449e27f1bbdd6f3a4e1de660adbff18b952c82714a192e4d6aff5dc3d",
+                    "szeroko": true
+                  }
                 },
                 {
-                  "przypis": {
-                    "etykieta": "Źródło",
-                    "tekst": "Księga ślubów, rok 1776. Szukaj w Archiwach",
-                    "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1512826#scan11"
-                  }
+                  "akapit": "Jan, najstarszy syn Jana Pospiszila, gospodarza i starszego wsi w Małym Taborze, ożenił się 23 czerwca 1776 roku z Anną, najmłodszą córką Wacława Jirsáka, także gospodarza i starszego. On miał 25 lat, ona 16."
+                },
+                {
+                  "akt": "jan-i-anna-jirsakova-1776"
                 }
               ]
             },
