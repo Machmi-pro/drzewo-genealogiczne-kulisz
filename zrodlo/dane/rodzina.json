@@ -3186,6 +3186,33 @@
               ]
             }
           ]
+        },
+        {
+          "tytul": "Tabor i Czermin w artykule z 1957 r.",
+          "lata": "od 1749 do 1954",
+          "historie": [
+            {
+              "tytul": "",
+              "elementy": [
+                {
+                  "akapit": "Czescy koloniści osiedli w Taborze Wielkim (56 rodzin) i Taborze Małym (14 rodzin). W latach 60. XVIII wieku część z nich założyła kolonię w Czerminie, około 3 km od Taboru Małego. Zajmowali się głównie rolnictwem i tkactwem."
+                },
+                {
+                  "akapit": "Autor, który zbierał materiały w 1954 roku, pisze, że w Czerminie spośród kolonistów czeskich została już tylko staruszka o nazwisku Matys."
+                },
+                {
+                  "akapit": "W dodatku do artykułu jest czeska piosenka „Louka zelená” z podpisem „śpiewał P. Pospíšil”."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "J. Śliziński, „Śladami Braci Czeskich na Śląsku i w Małopolsce”, „Przegląd Historyczny” 1957, t. 48, z. 2, s. 295 i 303.",
+                    "url": "https://bazhum.muzhp.pl/media/texts/przeglad-historyczny/1957-tom-48-numer-2/przeglad_historyczny-r1957-t48-n2-s289-318.pdf"
+                  }
+                }
+              ]
+            }
+          ]
         }
       ]
     },
