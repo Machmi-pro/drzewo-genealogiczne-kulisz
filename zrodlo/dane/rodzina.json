@@ -443,6 +443,14 @@
         "Działo się w Wieluniu dnia trzeciego Lutego roku tysiąc ośm set sześćdziesiąt pierwszego o godzinie dziewiątej z rana. Wiadomo czyniemy iż w obecności Karola Mencel, szwagra oraz Opiekuna Narzeczonej, w Skrzynnie zamieszkałego, lat trzydzieści dwa i Bogumiła Zorgi, w Starzenicach mieszkającego, lat pięćdziesiąt siedm mającego, obydwóch owczarzy – w dniu dzisiejszym zawarte zostało małżeństwo religijne między Wojciechem Dawid, wdowcem po Rozalii z Goślików, zmarłej dnia dwudziestego czwartego maja, roku zeszłego, owczarzem we wsi Masłowicach zamieszkałym, liczącym wieku lat trzydzieści trzy, urodzonym we wsi Sternalicach na Szląsku z ojca Wojciecha teraz przy nim z dożywocia utrzymującego się i zmarłej już matki Rozalii ze Słocińskich – a panną Maryanną Goślik, przy siostrze swojej we wsi Skrzynnie mieszkającą, liczącą wieku lat szesnaście, dni dwadzieścia trzy, urodzoną we wsi Skomlinie z Karola i Zuzanny z Cieślaków zmarłych małżonków Goślików, byłych owczarzy, w Chotowie niegdy zamieszkałych. Małżeństwo to poprzedziły trzy zapowiedzie w tutejszym Kościele ewangelickim w dniach: trzynastym, dwudziestym i dwudziestym siódmym zeszłego miesiąca ogłoszone tudzież zezwolenie Opiekuna Nowoślubnej. Nowożeńcy oświadczają iż nie zawarli Umowy przedślubnej. Akt ten przeczytany im i Świadkom z których żadne pisać nie umie – przez nas podpisany zostaje."
       ],
       "uwaga": "Odczyt nazwisk Mencel, Zorga i Słocińska może być niedokładny. Podpis pastora pominięto."
+    },
+    "roza-dawid-1834": {
+      "jezyk": "polski",
+      "oryginal": [
+        "169. Kowale.",
+        "Działo się w Praszce dnia dwudziestego czwartego Grudnia, tysiąc ośmset trzydziestego czwartego roku o godzinie dziesiątey przed południem. Stawił się Woyciech Dawid lat czterdzieści maiący, Owczarz na folwarku Kiermachowskim, należącym do Dominium Kowale, służący, w obecności Tomasza Uty Owczarza służącego przy Dworze we wsi Komornikach, tamże zamieszkałego lat pięćdziesiąt, tudzież Floryana Owczarka, rolnika, włościanina we wsi Kowale zamieszkałego, lat dwadzieścia siedm, maiących, i okazał nam dziecię płci żeńskiey urodzone w Kowalach dnia siedmnastego bieżącego miesiąca i roku, o godzinie dziesiątey przed południem, z iego małżonki Rozy ze Słocińskich, lat czterdzieści cztery maiącey. Dziecięciu temu na chrzcie świętym w dniu dzisieyszym odbytym, nadane zostało imie Róża, a rodzicami iego chrzestnemi byli wyżey wspomniany Tomasz Uty, i Zuzanna Hofmayster. Akt ten stawaiącemu i świadkom przeczytany, przez nas tylko podpisany został gdyż tamci pisać nie umieią. X. Wolicki Proboszcz Praszki."
+      ],
+      "uwaga": "Odczyt nazwy folwarku i nazwisk Uty, Hofmayster i Wolicki jest niepewny."
     }
   },
   "pary": [
@@ -3539,11 +3547,20 @@
         "nazwisko": "Dawid",
         "fakty": [
           [
+            "Zawód",
+            "owczarz"
+          ],
+          [
+            "Mieszkał",
+            "Kowale koło Praszki (1834)"
+          ],
+          [
             "Żył",
             "1861, na dożywociu przy synu"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu syna Wojciecha z 1861 roku."
+        "uwaga": "Dane według aktu urodzenia córki Róży z 1834 roku i aktu ślubu syna Wojciecha z 1861 roku. Rok urodzenia obliczony z wieku w akcie z 1834 roku.",
+        "ur": "ok. 1794"
       },
       "ona": {
         "imie": "Rozalia",
@@ -3552,18 +3569,70 @@
           [
             "Nazwisko po mężu",
             "Dawid"
+          ],
+          [
+            "Mieszkała",
+            "Kowale koło Praszki (1834)"
+          ],
+          [
+            "W indeksie",
+            "Słocianka (1817, 1820)"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu syna Wojciecha z 1861 roku. W lutym 1861 roku już nie żyła."
+        "uwaga": "Dane według aktu urodzenia córki Róży z 1834 roku i aktu ślubu syna Wojciecha z 1861 roku. Rok urodzenia obliczony z wieku w akcie z 1834 roku. W lutym 1861 roku już nie żyła.",
+        "ur": "ok. 1790"
       },
       "lista_dzieci": [
+        {
+          "imie": "Jakub",
+          "opis": "ur. 1817, Cieciołów (Geneteka, parafia Sternalice)"
+        },
+        {
+          "imie": "Karol",
+          "opis": "ur. 1820, Sternalice (Geneteka)"
+        },
         {
           "imie": "Wojciech",
           "strona": "wojciech-i-marianna",
           "opis": "1828–1904; ur. w Sternalicach"
+        },
+        {
+          "imie": "Róża",
+          "opis": "ur. 17 grudnia 1834, Kowale"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Akt urodzenia córki",
+          "lata": "1834",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Róży",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/roza-dawid-akt-urodzenia-1834.jpg",
+                    "podpis": "Akt urodzenia Róży, w języku polskim",
+                    "zrodlo": "Parafia katolicka Praszka, akt nr 169/1834",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=8YYcGPZIX8kmU4kd5k9McpIUq87ZBRbumMA6W1K1IW_pzGnvnDoydLILAR48cdb8&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=166-171.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Róża urodziła się w Kowalach 17 grudnia 1834 roku o dziesiątej przed południem, a tydzień później ochrzczono ją w Praszce. Jej ojciec, Wojciech Dawid, miał 40 lat i był owczarzem na folwarku należącym do dóbr Kowale. Matka, Róża (Rozalia) ze Słocińskich, miała 44 lata."
+                },
+                {
+                  "akapit": "Świadkami byli Tomasz Uty, owczarz z Komornik, lat 50, i Florian Owczarek, rolnik z Kowal, lat 27. Rodzicami chrzestnymi zostali Tomasz Uty i Zuzanna Hofmayster."
+                },
+                {
+                  "akt": "roza-dawid-1834"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "karol-i-zuzanna",
