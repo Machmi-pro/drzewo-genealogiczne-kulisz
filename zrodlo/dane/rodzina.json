@@ -513,6 +513,17 @@
         "Uwagi: Na wyniszczenie."
       ],
       "uwaga": "Znakiem […] oznaczono krótki nieodczytany fragment."
+    },
+    "jozef-i-elzbieta-1828": {
+      "jezyk": "polski",
+      "oryginal": [
+        "18. Działo się we Wsi i Gminie Zelów dnia dwudziestego piątego Listopada, Tysiąc Osiem Set Dwudziestego Ósmego Roku, o Godzinie czwartej po Południu.",
+        "Wiadomo czyniemy, że w przytomności Świadków Karola Webera Płóciennika tutayszego, Lat dwadzieścia dziewięć, i Bogumiła Fiebicha, Obrusiarza tutayszego, Lat dwadzieścia siedem mającego, na dniu dzisiayszym zawarte zostało religiynie Małżeństwo między Józefem Gąsiorowskim, Młodzianem, Maystrem kunsztu Płócienniczego, tu zamieszkałym, urodzonym w Kolonii Horscht (?) w Śląsku Pruskim z Józefa i Maryi z Anderszów Małżonków Gąsiorowskich, tamże wprzód, a potém w Zelowie zamieszkałych, Lat dwadzieścia sześć mającym, a Panną Elżbietą, Córką Jana i Anny Małżonków Jersaków, tu w Zelowie zamieszkałych, Lat szesnaście liczącą, tu w Zelowie zrodzoną i przy Rodzicach zostającą.",
+        "Małżeństwo to poprzedziły trzy zapowiedzi w dniach dziewiątym, szesnastym i dwudziestym trzecim Listopada Roku bieżącego w Parafii tutayszéy, jako też zezwolenie ustne obecnych Aktowi Małżeństwa Rodziców Nowozaślubionéy. Ze strony zaś Rodziców Józefa Gąsiorowskiego takowe nie potrzebne było. Tamowanie Małżeństwa nie zaszło. Małżonkowie nowi oświadczają, iż nie zawarli Umowy przedślubney. Akt ten Stawaiącym i Świadkom przeczytany, został podpisany.",
+        "Józef Gąsiorowski. Karol Weber. Bogumił Fiebich.",
+        "Xiądz Alexander Głowacki V. D. M. Pastor Zelowski, Urzędnik Stanu Cywilnego."
+      ],
+      "uwaga": "Znakiem (?) oznaczono nazwę o niepewnym odczycie."
     }
   },
   "pary": [
@@ -3103,17 +3114,29 @@
             "fabrykant tkacki, gospodarz, propinator"
           ],
           [
+            "Ślub",
+            "25 listopada 1828, Zelów"
+          ],
+          [
             "Mieszkał",
             "Zelów"
           ]
         ],
-        "uwaga": "Dane według aktu urodzenia córki Marianny z 1829 roku i aktów ślubu córek z 1845, 1853 i 1858 roku. Rok urodzenia obliczony z wieku w 1829 roku (27 lat).",
-        "ur": "ok. 1802"
+        "uwaga": "Dane według aktu ślubu z 1828 roku, aktu urodzenia córki Marianny z 1829 roku i aktów ślubu córek z 1845, 1853 i 1858 roku. Rok urodzenia obliczony z wieku w akcie ślubu (26 lat).",
+        "ur": "ok. 1802",
+        "ur_miejsce": "kolonia Horscht (?), Śląsk Pruski",
+        "ojciec": "Józef Gąsiorowski",
+        "matka": "Maria z d. Anders",
+        "rodzice": "jozef-i-maria"
       },
       "ona": {
         "imie": "Elżbieta",
         "nazwisko": "Jersak",
         "fakty": [
+          [
+            "Ślub",
+            "25 listopada 1828, Zelów"
+          ],
           [
             "Mieszkała",
             "Zelów (1845, 1858)"
@@ -3123,8 +3146,12 @@
             "Gąsiorowska"
           ]
         ],
-        "uwaga": "Dane według aktu urodzenia córki Marianny z 1829 roku i aktów ślubu córek z 1845, 1853 i 1858 roku. Rok urodzenia obliczony z wieku w 1829 roku (17 lat).",
-        "ur": "ok. 1812"
+        "uwaga": "Dane według aktu ślubu z 1828 roku, aktu urodzenia córki Marianny z 1829 roku i aktów ślubu córek z 1845, 1853 i 1858 roku. Rok urodzenia obliczony z wieku w akcie ślubu (16 lat).",
+        "ur": "ok. 1812",
+        "ur_miejsce": "Zelów",
+        "ojciec": "Jan Jersak",
+        "matka": "Anna",
+        "rodzice": "jan-i-anna-jersak"
       },
       "lista_dzieci": [
         {
@@ -3133,9 +3160,141 @@
           "opis": "ur. 30 października 1829, Zelów; po mężu Pospiech"
         },
         {
+          "imie": "Józef",
+          "opis": "ur. 1831, zm. 1895; ślub w 1852 z Elżbietą Hajek (Geneteka)"
+        },
+        {
+          "imie": "Elżbieta",
+          "opis": "ur. 1834, Kącik, zm. 1835 (Geneteka)"
+        },
+        {
           "imie": "Elżbieta",
           "strona": "leopold-henryk-i-elzbieta",
           "opis": "ur. 11 kwietnia 1836, Zelów; po mężu Frezewitte"
+        },
+        {
+          "imie": "Anna",
+          "opis": "ur. 1838, zm. 1839 (Geneteka)"
+        },
+        {
+          "imie": "Karol",
+          "opis": "ur. 1840, zm. 1875 (Geneteka)"
+        },
+        {
+          "imie": "Wilhelm Fryderyk",
+          "opis": "ur. 1842 (Geneteka)"
+        },
+        {
+          "imie": "Anna Maria",
+          "opis": "ur. 1844; ślub w 1862 z Janem Leopoldem Hajkiem (Geneteka)"
+        },
+        {
+          "imie": "Karolina",
+          "opis": "ur. 1847, zm. 1876; ślub w 1864 z Krzysztofem Frejem (Geneteka)"
+        },
+        {
+          "imie": "Ludwik",
+          "opis": "zm. 1852 (Geneteka)"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Ślub",
+          "lata": "25 listopada 1828",
+          "historie": [
+            {
+              "tytul": "Akt ślubu Józefa i Elżbiety",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/jozef-i-elzbieta-akt-slubu-1828.jpg",
+                    "podpis": "Akt ślubu Józefa i Elżbiety, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-reformowana Zelów, akt nr 18/1828. Metryki GenBaza",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=tUNjv3Mhs77U5F-wpSD6XyvheEY6dGmqi5niD8NCRoy9GLlZeKF_dSTTFumCxJuO&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=017-018.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Józef i Elżbieta pobrali się w Zelowie 25 listopada 1828 roku o czwartej po południu. Józef miał 26 lat i był mistrzem płócienniczym. Urodził się na Śląsku Pruskim jako syn Józefa Gąsiorowskiego i Marii z domu Anders, którzy potem zamieszkali w Zelowie."
+                },
+                {
+                  "akapit": "Elżbieta, córka Jana i Anny Jersaków, miała 16 lat, urodziła się w Zelowie i mieszkała z rodzicami, którzy byli obecni na ślubie. Świadkami byli Karol Weber, płóciennik, i Bogumił Fiebich, obrusiarz."
+                },
+                {
+                  "akt": "jozef-i-elzbieta-1828"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jozef-i-maria",
+      "pokolenie": 6,
+      "podtytul": "rodzice Józefa Gąsiorowskiego",
+      "on": {
+        "imie": "Józef",
+        "nazwisko": "Gąsiorowski",
+        "fakty": [
+          [
+            "Mieszkał",
+            "Śląsk Pruski, potem Zelów"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu syna Józefa z 1828 roku."
+      },
+      "ona": {
+        "imie": "Maria",
+        "nazwisko": "Anders",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Gąsiorowska"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu syna Józefa z 1828 roku."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Józef",
+          "opis": "ur. ok. 1802",
+          "strona": "jozef-i-elzbieta"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "jan-i-anna-jersak",
+      "pokolenie": 6,
+      "podtytul": "rodzice Elżbiety Gąsiorowskiej",
+      "on": {
+        "imie": "Jan",
+        "nazwisko": "Jersak",
+        "fakty": [
+          [
+            "Mieszkał",
+            "Zelów (1828)"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu córki Elżbiety z 1828 roku."
+      },
+      "ona": {
+        "imie": "Anna",
+        "nazwisko": "Jersak",
+        "fakty": [
+          [
+            "Mieszkała",
+            "Zelów (1828)"
+          ]
+        ],
+        "uwaga": "Dane według aktu ślubu córki Elżbiety z 1828 roku. Nazwisko panieńskie nieznane."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Elżbieta",
+          "opis": "ur. ok. 1812, Zelów",
+          "strona": "jozef-i-elzbieta"
         }
       ],
       "tresc": []
