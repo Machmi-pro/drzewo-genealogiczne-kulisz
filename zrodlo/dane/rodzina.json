@@ -419,6 +419,22 @@
         "Pastor F. Gefke, utrzymujący akta stanu cywilnego."
       ],
       "uwaga": "Odczyt nazw Daichland, Metner, Hartwig i Gefke jest niepewny."
+    },
+    "adam-august-1894": {
+      "jezyk": "rosyjski",
+      "oryginal": [
+        "№ 3. Пождзенице и Павлова.",
+        "Состоялось въ Белхатовѣ въ второй /:четырнадцатый:/ день Августа, тысяча восемьсотъ девяносто четвертаго года, въ семь часовъ по полудни. Объявляемъ, что въ присутствіи свидѣтелей Эдуарда Петрихъ, земледѣльца въ Пождзеницахъ, двадцати семи лѣтъ, и Августа Берндтъ, поденщика въ Павловѣ, двадцати три года, сего числа, въ Белхатовской Евангелическо-Аугсбургской церкви заключено брачный союзъ между Адамомъ Августомъ Шульцъ /:Adamem Augustem Schulz:/, холостымъ, жительствующимъ при своихъ родителяхъ, земледѣльцахъ въ Пождзеницахъ, родившимся въ Гѣскахъ, сыномъ Карла Шульцъ и покойной его жены Каролины урожденной Рау, двадцати пяти лѣтъ, Евангелическо-Аугсбургскаго вѣроисповѣданія — и Вильгельминою Берндтъ /:Wilhelminą Berndt:/, дѣвицею, жительствующею при своихъ родителяхъ земледѣльцахъ въ Павловѣ, тамже и родившеюся, дочерью Самуила и Юліянны урожденной Вистнагель супруговъ Берндтъ, семьнадцати лѣтъ, Евангелическо-Аугсбургскаго вѣроисповѣданія.",
+        "Браку сему предшествовало троекратное оглашеніе о бракѣ, опубликованное въ Белхатовъ-Пождзеницкой Евангелическо-Аугсбургской приходской церкви семьнадцатаго /:двадцать девятаго:/ Іюля, двадцать четвертаго Іюля /:пятаго Августа:/ и тридцать перваго Іюля /:двѣнадцатаго Августа:/ текущаго года. Позволеніе на бракъ отца Новобрачной было Намъ заявлено словесно. Новобрачные объявляютъ, что они не заключили предбрачнаго договора. Актъ сей прочитанъ присутствующимъ и свидѣтелямъ, Нами и ими подписанъ, кромѣ неграмотныхъ Новобрачной и ея отца.",
+        "Podpisy: August Schulz, Eduard Petrich, August Berndt. Пасторъ Эдуардъ Фидлеръ."
+      ],
+      "przeklad": [
+        "Nr 3. Pożdżenice i Pawłowa.",
+        "Działo się w Bełchatowie dnia drugiego (czternastego) sierpnia tysiąc osiemset dziewięćdziesiątego czwartego roku o godzinie siódmej po południu. Oświadczamy, że w obecności świadków Edwarda Petricha, rolnika w Pożdżenicach, lat dwadzieścia siedem, i Augusta Berndta, wyrobnika w Pawłowej, lat dwadzieścia trzy, w dniu dzisiejszym w bełchatowskim kościele ewangelicko-augsburskim zawarto związek małżeński między Adamem Augustem Schulzem, kawalerem, mieszkającym przy rodzicach, rolnikach w Pożdżenicach, urodzonym w Gieskach, synem Karola Schulza i zmarłej jego żony Karoliny z domu Rau, lat dwadzieścia pięć, wyznania ewangelicko-augsburskiego, a Wilhelminą Berndt, panną, mieszkającą przy rodzicach, rolnikach w Pawłowej, i tamże urodzoną, córką Samuela i Julianny z domu Wistnagel, małżonków Berndt, lat siedemnaście, wyznania ewangelicko-augsburskiego.",
+        "Ślub ten poprzedziły trzy zapowiedzi, ogłoszone w bełchatowsko-pożdżenickim kościele parafialnym ewangelicko-augsburskim siedemnastego (dwudziestego dziewiątego) lipca, dwudziestego czwartego lipca (piątego sierpnia) i trzydziestego pierwszego lipca (dwunastego sierpnia) roku bieżącego. Pozwolenie ojca panny młodej na ślub złożone zostało Nam ustnie. Nowożeńcy oświadczają, że nie zawarli umowy przedślubnej. Akt ten przeczytano obecnym i świadkom, przez Nas i przez nich został podpisany, z wyjątkiem niepiśmiennych panny młodej i jej ojca.",
+        "Podpisy: August Schulz, Eduard Petrich, August Berndt. Pastor Edward Fidler."
+      ],
+      "uwaga": "Odczyt nazwy miejsca urodzenia (Гѣскахъ) i nazwiska Wistnagel jest niepewny."
     }
   },
   "pary": [
@@ -3658,10 +3674,10 @@
           ],
           [
             "Mieszkał",
-            "Pożdżenice (1893)"
+            "Pożdżenice (1893, 1894)"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu córki Karoline z 1893 roku."
+        "uwaga": "Dane według aktów ślubu córki Karoline (1893) i syna Adama Augusta (1894)."
       },
       "ona": {
         "imie": "Karolina",
@@ -3672,13 +3688,36 @@
             "Schulz"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu córki Karoline z 1893 roku. We wrześniu 1893 roku już nie żyła."
+        "uwaga": "Dane według aktów ślubu córki Karoline (1893) i syna Adama Augusta (1894). We wrześniu 1893 roku już nie żyła."
       },
       "lista_dzieci": [
         {
           "imie": "Karoline",
           "strona": "martin-i-karoline",
           "opis": "1867–1910; ur. w Truszczanku, po mężu Schliefke"
+        },
+        {
+          "imie": "Adam August",
+          "opis": "ur. ok. 1869; ślub 14 sierpnia 1894 w Bełchatowie z Wilhelminą Berndt",
+          "elementy": [
+            {
+              "zdjecie": {
+                "plik": "skany/adam-august-i-wilhelmina-akt-slubu-1894.jpg",
+                "podpis": "Akt ślubu Adama Augusta i Wilhelminy, w języku rosyjskim",
+                "zrodlo": "Parafia ewangelicko-augsburska Bełchatów, akt nr 3/1894. Archiwum Państwowe w Piotrkowie Trybunalskim",
+                "szeroko": true
+              }
+            },
+            {
+              "akapit": "Adam August Schulz pobrał się z Wilhelminą Berndt w Bełchatowie 14 sierpnia 1894 roku (2 sierpnia starego stylu). Miał 25 lat i mieszkał z rodzicami w Pożdżenicach. Wilhelmina miała 17 lat i mieszkała w Pawłowej, była córką Samuela Berndta i Julianny z domu Wistnagel."
+            },
+            {
+              "akapit": "Świadkami byli Edward Petrich, rolnik z Pożdżenic, lat 27, i August Berndt, wyrobnik z Pawłowej, lat 23. Pan młody podpisał się pod aktem."
+            },
+            {
+              "akt": "adam-august-1894"
+            }
+          ]
         }
       ],
       "tresc": []
