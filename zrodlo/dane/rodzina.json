@@ -518,12 +518,11 @@
       "jezyk": "polski",
       "oryginal": [
         "18. Działo się we Wsi i Gminie Zelów dnia dwudziestego piątego Listopada, Tysiąc Osiem Set Dwudziestego Ósmego Roku, o Godzinie czwartej po Południu.",
-        "Wiadomo czyniemy, że w przytomności Świadków Karola Webera Płóciennika tutayszego, Lat dwadzieścia dziewięć, i Bogumiła Fiebicha, Obrusiarza tutayszego, Lat dwadzieścia siedem mającego, na dniu dzisiayszym zawarte zostało religiynie Małżeństwo między Józefem Gąsiorowskim, Młodzianem, Maystrem kunsztu Płócienniczego, tu zamieszkałym, urodzonym w Kolonii Horscht (?) w Śląsku Pruskim z Józefa i Maryi z Anderszów Małżonków Gąsiorowskich, tamże wprzód, a potém w Zelowie zamieszkałych, Lat dwadzieścia sześć mającym, a Panną Elżbietą, Córką Jana i Anny Małżonków Jersaków, tu w Zelowie zamieszkałych, Lat szesnaście liczącą, tu w Zelowie zrodzoną i przy Rodzicach zostającą.",
+        "Wiadomo czyniemy, że w przytomności Świadków Karola Webera Płóciennika tutayszego, Lat dwadzieścia dziewięć, i Bogumiła Fiebicha, Obrusiarza tutayszego, Lat dwadzieścia siedem mającego, na dniu dzisiayszym zawarte zostało religiynie Małżeństwo między Józefem Gąsiorowskim, Młodzianem, Maystrem kunsztu Płócienniczego, tu zamieszkałym, urodzonym w Kolonii Horscht w Śląsku Pruskim z Józefa i Maryi z Anderszów Małżonków Gąsiorowskich, tamże wprzód, a potém w Zelowie zamieszkałych, Lat dwadzieścia sześć mającym, a Panną Elżbietą, Córką Jana i Anny Małżonków Jersaków, tu w Zelowie zamieszkałych, Lat szesnaście liczącą, tu w Zelowie zrodzoną i przy Rodzicach zostającą.",
         "Małżeństwo to poprzedziły trzy zapowiedzi w dniach dziewiątym, szesnastym i dwudziestym trzecim Listopada Roku bieżącego w Parafii tutayszéy, jako też zezwolenie ustne obecnych Aktowi Małżeństwa Rodziców Nowozaślubionéy. Ze strony zaś Rodziców Józefa Gąsiorowskiego takowe nie potrzebne było. Tamowanie Małżeństwa nie zaszło. Małżonkowie nowi oświadczają, iż nie zawarli Umowy przedślubney. Akt ten Stawaiącym i Świadkom przeczytany, został podpisany.",
         "Józef Gąsiorowski. Karol Weber. Bogumił Fiebich.",
         "Xiądz Alexander Głowacki V. D. M. Pastor Zelowski, Urzędnik Stanu Cywilnego."
-      ],
-      "uwaga": "Znakiem (?) oznaczono nazwę o niepewnym odczycie."
+      ]
     }
   },
   "pary": [
@@ -3107,7 +3106,7 @@
       "on": {
         "imie": "Józef",
         "nazwisko": "Gąsiorowski",
-        "zm": "przed 1858",
+        "zm": "1855",
         "fakty": [
           [
             "Zawód",
@@ -3122,12 +3121,14 @@
             "Zelów"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu z 1828 roku, aktu urodzenia córki Marianny z 1829 roku i aktów ślubu córek z 1845, 1853 i 1858 roku. Rok urodzenia obliczony z wieku w akcie ślubu (26 lat).",
-        "ur": "ok. 1802",
-        "ur_miejsce": "kolonia Horscht (?), Śląsk Pruski",
+        "uwaga": "Daty urodzenia i śmierci według nagrobka. Pozostałe dane według aktu ślubu z 1828 roku, aktu urodzenia córki Marianny z 1829 roku i aktów ślubu córek z 1845, 1853 i 1858 roku.",
+        "ur": "1802",
+        "ur_miejsce": "Horst (Świerkle), dziś dzielnica Opola",
         "ojciec": "Józef Gąsiorowski",
         "matka": "Maria z d. Anders",
-        "rodzice": "jozef-i-maria"
+        "rodzice": "jozef-i-maria",
+        "ur_data": "5 grudnia 1802",
+        "zm_data": "22 stycznia 1855"
       },
       "ona": {
         "imie": "Elżbieta",
@@ -3215,13 +3216,51 @@
                   }
                 },
                 {
-                  "akapit": "Józef i Elżbieta pobrali się w Zelowie 25 listopada 1828 roku o czwartej po południu. Józef miał 26 lat i był mistrzem płócienniczym. Urodził się na Śląsku Pruskim jako syn Józefa Gąsiorowskiego i Marii z domu Anders, którzy potem zamieszkali w Zelowie."
+                  "akapit": "Józef i Elżbieta pobrali się w Zelowie 25 listopada 1828 roku o czwartej po południu. Józef miał 26 lat i był mistrzem płócienniczym. Urodził się we wsi Horst na Śląsku Pruskim (po polsku Świerkle, dziś dzielnica Opola) jako syn Józefa Gąsiorowskiego i Marii z domu Anders, którzy potem zamieszkali w Zelowie."
                 },
                 {
                   "akapit": "Elżbieta, córka Jana i Anny Jersaków, miała 16 lat, urodziła się w Zelowie i mieszkała z rodzicami, którzy byli obecni na ślubie. Świadkami byli Karol Weber, płóciennik, i Bogumił Fiebich, obrusiarz."
                 },
                 {
                   "akt": "jozef-i-elzbieta-1828"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Miejsce pamięci",
+          "historie": [
+            {
+              "tytul": "Grób rodziny Gąsiorowskich",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/nagrobek-gasiorowscy.jpg",
+                    "podpis": "Grób rodziny Gąsiorowskich",
+                    "zrodlo": "Fotografia z archiwum rodzinnego",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Napis na nagrobku",
+                    "linie": [
+                      "GRÓB",
+                      "RODZINY GĄSIOROWSKICH",
+                      "Tu spoczywają zwłoki",
+                      "Józefa Gąsiorowskiego",
+                      "urodzonego 5 grudnia 1802 roku",
+                      "zmarłego 22 stycznia 1855 roku",
+                      "[Poko]j Ci Boży po trudach żyw[ota]",
+                      "[…] ojca spełniłeś zada[nie]",
+                      "[Mi]łość rodzin[y] […]",
+                      "[…] puścizna dla dzieci […]"
+                    ]
+                  }
+                },
+                {
+                  "akapit": "Dolna część napisu jest częściowo zasłonięta przez znicze. W nawiasach kwadratowych podano brakujące litery według domysłu albo oznaczono nieczytelne miejsca."
                 }
               ]
             }
@@ -3239,7 +3278,7 @@
         "fakty": [
           [
             "Mieszkał",
-            "Śląsk Pruski, potem Zelów"
+            "Horst (Świerkle) na Śląsku, potem Zelów"
           ]
         ],
         "uwaga": "Dane według aktu ślubu syna Józefa z 1828 roku."
@@ -3258,7 +3297,7 @@
       "lista_dzieci": [
         {
           "imie": "Józef",
-          "opis": "ur. ok. 1802",
+          "opis": "ur. 5 grudnia 1802, zm. 22 stycznia 1855",
           "strona": "jozef-i-elzbieta"
         }
       ],
