@@ -490,6 +490,15 @@
         "Wójt gminy, Sekretarz (podpisy)"
       ],
       "uwaga": "Znakiem (?) oznaczone są słowa o niepewnym odczycie."
+    },
+    "ignacy-zaborowski-1906": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Grabica. 152.",
+        "Działo się we wsi Krzepczowie dnia dwudziestego szóstego Listopada tysiąc dziewięćset szóstego roku o godzinie dziesiątej rano. Stawił się Józef Zaborowski, gospodarz lat trzydzieści mający, w Grabicy mieszkający, w obecności Antoniego Ludny (?) lat czterdzieści i Tomasza Głowackiego lat trzydzieści sześć mających, obydwóch gospodarzy z Grabicy, i okazał Nam dziecię płci męskiej, oświadczając, iż takowe urodzone jest w Grabicy dnia dzisiejszego o godzinie siódmej rano z jego żony Józefy z Cieślaków, lat trzydzieści sześć mającej. Dziecięciu temu na chrzcie świętym w dniu dzisiejszym odbytym nadane zostało imię Ignacy, a rodzicami jego chrzestnymi byli Józef Cieślak i Józefa Cygan. Akt ten stawającemu i świadkom wszystkim pisać nieumiejącym przeczytany i przez Nas tylko podpisany został.",
+        "Utrzymujący Akta Stanu Cywilnego Administrator parafii Krzepczów Ks. M. Sławiński (?)"
+      ],
+      "uwaga": "Znakiem (?) oznaczone są słowa o niepewnym odczycie."
     }
   },
   "pary": [
@@ -3059,7 +3068,11 @@
         "nazwisko": "Zaborowski",
         "ur": "1906",
         "zm": "1940",
-        "uwaga": "Dane według MyHeritage, bez potwierdzenia w aktach."
+        "uwaga": "Data śmierci według MyHeritage.",
+        "ur_data": "26 listopada 1906",
+        "ur_miejsce": "Grabica",
+        "ojciec": "Józef Zaborowski",
+        "matka": "Józefa z d. Cieślak"
       },
       "dzieci": [],
       "tresc": [
@@ -3085,6 +3098,35 @@
                 },
                 {
                   "akt": "janina-1912"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Narodziny Ignacego",
+          "lata": "1906",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Ignacego",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/ignacy-zaborowski-akt-urodzenia-1906.jpg",
+                    "podpis": "Akt urodzenia Ignacego Zaborowskiego, w języku polskim",
+                    "zrodlo": "Parafia Krzepczów, akt nr 152/1906",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/5236af615dd6095217eaffd7a2fe175095cb52083a301efdbf79542bc9bdfa73",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Ignacy urodził się 26 listopada 1906 roku o siódmej rano w Grabicy. Jeszcze tego samego dnia o dziesiątej ojciec, gospodarz Józef Zaborowski, lat 30, zgłosił narodziny w Krzepczowie. Matka, Józefa z domu Cieślak, miała 36 lat."
+                },
+                {
+                  "akapit": "Świadkami byli dwaj gospodarze z Grabicy. Rodzicami chrzestnymi zostali Józef Cieślak i Józefa Cygan."
+                },
+                {
+                  "akt": "ignacy-zaborowski-1906"
                 }
               ]
             }
