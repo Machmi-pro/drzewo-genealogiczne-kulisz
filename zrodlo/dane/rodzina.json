@@ -405,6 +405,20 @@
         "Działo się we wsi i Gminie Zelowie Powiecie Sieradzkim Gubernii Warszawskiej dnia trzeciego/piętnastego Listopada tysiąc ośmset pięćdziesiątego trzeciego roku o godzinie trzeciej z południa.",
         "Wiadomo czyniemy iż w przytomności świadków Fryderyka Garguli gospodarza lat trzydzieści sześć, tudzież Jana Cejnara stolarza lat czterdzieści pięć liczących w Zelowie zamieszkałych na dniu dzisiejszym zawarte zostało religijnie małżeństwo między Leopoldem Henrykiem Frizewitt, młodzianem gospodarzem w kolonii Janowka zamieszkałym, urodzonym we wsi Kopy Powiecie Gostyninskim synem Fryderyka Frizewitta geometry i iego małżonki Szarloty Zofii z Klopfów we wsi Józefowie zamieszkałych, lat trzydzieści pięć liczącym, a panną Elżbietą Gąsiorowską córką Józefa i Elżbiety z Jersaków małżonków Gąsiorowskich fabrykantów i propinatorów w Zelowie zamieszkałych lat siedmnaście liczącą w Zelowie zrodzoną dnia jedenastego Kwietnia tysiąc ośmset trzydziestego szóstego roku i przy rodzicach zostaiącą. Małżeństwo to poprzedziły trzy zapowiedzie w dniach jedenastego/dwudziestego trzeciego, ośmnastego/trzydziestego Października i dwudziestego piątego Października/szóstego Listopada roku bieżącego w kościele parafialnym Ewangelicko-Reformowanym w Zelowie zaś w dniach ośmnastego/trzydziestego Października, dwudziestego piątego Października/szóstego Listopada i pierwszego/trzynastego Listopada roku bieżącego w kościele Ewangelicko-Augsburskim w Mieście Bełchatowie iako też zezwolenie obecnych aktowi małżeństwa oyców nowo zaślubionych ustnie było oświadczone. Tamowanie małżeństwa nie zaszło. Małżonkowie nowi oświadczaią iż nie zawarli umowy przedślubnej. Akt ten stawaiącym i świadkom przeczytany przez nich podpisany został."
       ]
+    },
+    "martin-1872": {
+      "jezyk": "rosyjski",
+      "oryginal": [
+        "№ 124. Дайчландъ.",
+        "Состоялось въ деревнѣ Клещовѣ, въ двадцать первый /:второй:/ день Октября /:Ноября:/, тысяча восемьсотъ семьдесятъ втораго года, въ четыре часа по полудни. Явился Янъ Шлифке /:Schliefke:/, земледѣлецъ, жительствующій въ селеніи Дайчландъ, сорока двухъ лѣтъ отъ роду, въ присутствіи свидѣтелей: Михаила Шлифке, тридцати девяти лѣтъ, а также Карла Метнера, пятидесяти девяти лѣтъ отъ роду, земледѣльцевъ, жительствующихъ въ томъ же селеніи Дайчландъ, и предъявилъ намъ младенца мужескаго пола, объявляя, что онъ родился въ селеніи Дайчландъ, пятнадцатаго /:двадцать седьмаго:/ Октября, текущаго года, въ десять часовъ вечера, отъ законной его жены, Розаліи, урожденной Гроссъ, тридцати шести лѣтъ отъ роду. Младенцу этому при святомъ Крещеніи, совершенномъ сего числа, дано имя Мартинъ, а воспріемниками были: упомянутый Михаилъ Шлифке и Вильгельмина Гартвигъ. Актъ сей объявляющему и свидѣтелямъ, изъ коихъ Михаилъ Шлифке братъ объявляющаго, прочитанъ, но по ихъ неграмотности ими не подписанъ.",
+        "Пасторъ Ф. Гефке, содержащій книги гражданскаго состоянія."
+      ],
+      "przeklad": [
+        "Nr 124. Daichland.",
+        "Działo się we wsi Kleszczów dnia dwudziestego pierwszego października (drugiego listopada) tysiąc osiemset siedemdziesiątego drugiego roku o godzinie czwartej po południu. Stawił się Jan Szlifke (Schliefke), rolnik, mieszkający we wsi Daichland, lat czterdzieści dwa, w obecności świadków: Michała Szlifke, lat trzydzieści dziewięć, oraz Karola Metnera, lat pięćdziesiąt dziewięć, rolników mieszkających w tejże wsi Daichland, i okazał nam dziecię płci męskiej, oświadczając, że urodziło się ono we wsi Daichland piętnastego (dwudziestego siódmego) października roku bieżącego o godzinie dziesiątej wieczorem z jego ślubnej małżonki Rozalii z domu Gross, lat trzydzieści sześć. Dziecięciu temu na chrzcie świętym, odbytym w dniu dzisiejszym, nadano imię Marcin, a rodzicami chrzestnymi byli wspomniany Michał Szlifke i Wilhelmina Hartwig. Akt ten oświadczającemu i świadkom, z których Michał Szlifke jest bratem oświadczającego, przeczytano, lecz z powodu niepiśmienności nie został przez nich podpisany.",
+        "Pastor F. Gefke, utrzymujący akta stanu cywilnego."
+      ],
+      "uwaga": "Odczyt nazw Daichland, Metner, Hartwig i Gefke jest niepewny."
     }
   },
   "pary": [
@@ -3414,11 +3428,12 @@
             "Marcin Schlifke, Marcin Schliefke"
           ]
         ],
-        "uwaga": "Lata urodzenia i śmierci według MyHeritage, pozostałe dane według aktu ślubu (21 lat). W 1924 roku był świadkiem na ślubie Reinholda jako wyrobnik z Zelowa, lat 52.",
-        "ur_miejsce": "Trząs",
+        "uwaga": "Urodzenie według aktu chrztu, rok śmierci według MyHeritage. W 1924 roku był świadkiem na ślubie Reinholda jako wyrobnik z Zelowa, lat 52.",
+        "ur_miejsce": "Daichland",
         "ojciec": "Jan Schliefke",
         "matka": "Rozalia z d. Gros",
-        "rodzice": "jan-i-rozalia"
+        "rodzice": "jan-i-rozalia",
+        "ur_data": "27 października 1872"
       },
       "ona": {
         "imie": "Karoline",
@@ -3481,6 +3496,35 @@
         }
       ],
       "tresc": [
+        {
+          "tytul": "Dzieciństwo",
+          "lata": "1872",
+          "historie": [
+            {
+              "tytul": "Akt chrztu Martina",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/martin-akt-urodzenia-1872.jpg",
+                    "podpis": "Akt urodzenia i chrztu Martina, w języku rosyjskim",
+                    "zrodlo": "Księgi ewangelickie, Kleszczów, akt nr 124/1872. Archiwum Państwowe w Piotrkowie Trybunalskim",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/f05ab977704d5a2b43f6ccdaffbfaf13734e8bf0168caa49bf92cc10cb7e010a",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Martin urodził się we wsi Daichland 27 października 1872 roku (15 października starego stylu) o dziesiątej wieczorem. Ochrzczono go 2 listopada, tego samego dnia, w którym spisano akt w Kleszczowie."
+                },
+                {
+                  "akapit": "Jego ojciec, Jan Schliefke, był rolnikiem w Daichland i miał 42 lata, a matka, Rozalia z domu Gross, 36 lat. Świadkami byli Michał Schliefke, brat Jana, lat 39, i Karol Metner, lat 59. Rodzicami chrzestnymi zostali Michał Schliefke i Wilhelmina Hartwig."
+                },
+                {
+                  "akt": "martin-1872"
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Ślub",
           "lata": "24 września 1893",
@@ -3565,11 +3609,16 @@
             "rolnik"
           ],
           [
+            "Mieszkał",
+            "Daichland (1872)"
+          ],
+          [
             "W akcie",
             "Schlifke"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu syna Martina z 1893 roku."
+        "uwaga": "Dane według aktu chrztu syna Martina z 1872 roku i jego aktu ślubu z 1893 roku. Rok urodzenia obliczony z wieku w akcie z 1872 roku.",
+        "ur": "ok. 1830"
       },
       "ona": {
         "imie": "Rozalia",
@@ -3578,15 +3627,20 @@
           [
             "Nazwisko po mężu",
             "Schliefke"
+          ],
+          [
+            "W akcie z 1872",
+            "Gross"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu syna Martina z 1893 roku."
+        "uwaga": "Dane według aktu chrztu syna Martina z 1872 roku i jego aktu ślubu z 1893 roku. Rok urodzenia obliczony z wieku w akcie z 1872 roku.",
+        "ur": "ok. 1836"
       },
       "lista_dzieci": [
         {
           "imie": "Martin",
           "strona": "martin-i-karoline",
-          "opis": "1872–1929; ur. w Trząsie"
+          "opis": "1872–1929; ur. we wsi Daichland"
         }
       ],
       "tresc": []
