@@ -2627,13 +2627,14 @@
             "Maryanna, Marya"
           ]
         ],
-        "uwaga": "Data i miejsce urodzenia według aktu urodzenia.",
+        "uwaga": "Data i miejsce urodzenia według aktu urodzenia. Rok śmierci według MyHeritage.",
         "ur": "1829",
         "ur_data": "30 października 1829",
         "ur_miejsce": "Zelów",
         "ojciec": "Józef Gąsiorowski",
         "matka": "Elżbieta z d. Jersak",
-        "rodzice": "jozef-i-elzbieta"
+        "rodzice": "jozef-i-elzbieta",
+        "zm": "1910"
       },
       "lista_dzieci": [
         {
@@ -2646,7 +2647,7 @@
         },
         {
           "imie": "Karol",
-          "opis": "ur. 1858"
+          "opis": "ur. 1858, zm. 1933 (MyHeritage)"
         },
         {
           "imie": "Maria",
@@ -2662,7 +2663,7 @@
         },
         {
           "imie": "Bronisława",
-          "opis": "ur. 1867"
+          "opis": "ur. 1867, zm. 1946 (MyHeritage)"
         },
         {
           "imie": "Józef",
@@ -2791,7 +2792,7 @@
       "on": {
         "imie": "Józef",
         "nazwisko": "Pospiech",
-        "zm": "przed 1858",
+        "zm": "1856",
         "fakty": [
           [
             "Zawód",
@@ -2800,9 +2801,21 @@
           [
             "Mieszkał",
             "pustkowie Veronikenpol"
+          ],
+          [
+            "W drzewie MyHeritage",
+            "Josef Pospíšil"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu syna Józefa z 1858 roku."
+        "uwaga": "Daty, miejsca i rodzice według drzewa na MyHeritage; zawód i miejsce zamieszkania według aktu ślubu syna Józefa z 1858 roku.",
+        "ur": "1796",
+        "ur_data": "7 lutego 1796",
+        "ur_miejsce": "Velký Friedrichův Tábor (Tabor Wielki)",
+        "zm_data": "28 marca 1856",
+        "zm_miejsce": "Najtki",
+        "ojciec": "Jan Pospíšil",
+        "matka": "Anna Marie Matisová",
+        "rodzice": "jan-i-anna-marie"
       },
       "ona": {
         "imie": "Anna",
@@ -2815,15 +2828,202 @@
           [
             "Nazwisko po mężu",
             "Pospiech"
+          ],
+          [
+            "W drzewie MyHeritage",
+            "Anna Jelínková"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu syna Józefa z 1858 roku."
+        "uwaga": "Lata życia według drzewa na MyHeritage; pozostałe dane według aktu ślubu syna Józefa z 1858 roku.",
+        "ur": "1801",
+        "zm": "1879"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Daniel",
+          "opis": "1818–1862 (MyHeritage)"
+        },
+        {
+          "imie": "Paul",
+          "opis": "1823–1876 (MyHeritage)"
+        },
+        {
+          "imie": "Józef",
+          "opis": "ur. ok. 1826, Veronikenpol",
+          "strona": "jozef-i-marianna"
+        },
+        {
+          "imie": "Anna Elisabeth",
+          "opis": "1830–1905 (MyHeritage)"
+        },
+        {
+          "imie": "Karel",
+          "opis": "ur. 1832 (MyHeritage)"
+        },
+        {
+          "imie": "Mathias",
+          "opis": "ur. 1839 (MyHeritage)"
+        },
+        {
+          "imie": "Caroline",
+          "opis": "ur. 1842 (MyHeritage)"
+        },
+        {
+          "imie": "Katherina",
+          "opis": "1844–1923 (MyHeritage)"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "jan-i-anna-marie",
+      "pokolenie": 6,
+      "podtytul": "rodzice Józefa Pospiecha (ur. 1796)",
+      "on": {
+        "imie": "Jan",
+        "nazwisko": "Pospíšil",
+        "ur": "1750",
+        "ur_miejsce": "Malý Friedrichův Tábor",
+        "ojciec": "Jan Pospíšil",
+        "matka": "Anna Komárková",
+        "rodzice": "jan-i-anna",
+        "fakty": [
+          [
+            "Pierwsza żona",
+            "Anna Jirsáková (1760–1792)"
+          ],
+          [
+            "Druga żona",
+            "Anna Marie Matisová"
+          ]
+        ],
+        "uwaga": "Dane według drzewa na MyHeritage."
+      },
+      "ona": {
+        "imie": "Anna Marie",
+        "nazwisko": "Matisová",
+        "ur": "1774",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Pospíšilová"
+          ]
+        ],
+        "uwaga": "Dane według drzewa na MyHeritage."
       },
       "lista_dzieci": [
         {
           "imie": "Józef",
-          "strona": "jozef-i-marianna",
-          "opis": "ur. ok. 1826, Veronikenpol"
+          "opis": "1796–1856",
+          "strona": "jozef-i-anna"
+        },
+        {
+          "imie": "Pavel",
+          "opis": "1794–1804"
+        },
+        {
+          "imie": "Tomáš",
+          "opis": "ur. 1797"
+        },
+        {
+          "imie": "Žofie",
+          "opis": "ur. 1799"
+        },
+        {
+          "imie": "Kateřina",
+          "opis": "ur. 1802"
+        },
+        {
+          "imie": "Karel",
+          "opis": "ur. 1804"
+        },
+        {
+          "imie": "Matěj",
+          "opis": "ur. 1810"
+        },
+        {
+          "imie": "Pavel",
+          "opis": "ur. 1816"
+        },
+        {
+          "grupa": "Dzieci Jana z pierwszego małżeństwa, z Anną Jirsákovą"
+        },
+        {
+          "imie": "Jan",
+          "opis": "1778–1778"
+        },
+        {
+          "imie": "Jan",
+          "opis": "1780–1830"
+        },
+        {
+          "imie": "Jiří",
+          "opis": "1783–1873"
+        },
+        {
+          "imie": "Marianna",
+          "opis": "1784–1832"
+        },
+        {
+          "imie": "Alžběta",
+          "opis": ""
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "jan-i-anna",
+      "pokolenie": 7,
+      "podtytul": "rodzice Jana Pospíšila (ur. 1750)",
+      "on": {
+        "imie": "Jan",
+        "nazwisko": "Pospíšil",
+        "ur": "1711",
+        "ur_miejsce": "Sovolusky (parafia Turkovice), okręg Pardubice, Czechy",
+        "zm": "1777",
+        "zm_data": "29 stycznia 1777",
+        "zm_miejsce": "Malý Friedrichův Tábor",
+        "fakty": [],
+        "uwaga": "Dane według drzewa na MyHeritage."
+      },
+      "ona": {
+        "imie": "Anna",
+        "nazwisko": "Komárková",
+        "ur": "1731",
+        "zm": "1786",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Pospíšilová"
+          ]
+        ],
+        "uwaga": "Dane według drzewa na MyHeritage."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Jan",
+          "opis": "ur. 1750",
+          "strona": "jan-i-anna-marie"
+        },
+        {
+          "imie": "Anna Dorota",
+          "opis": "1752–1821"
+        },
+        {
+          "imie": "Pavel",
+          "opis": "1752–1833"
+        },
+        {
+          "imie": "Kateřina",
+          "opis": "ur. 1763"
+        },
+        {
+          "imie": "Matěj",
+          "opis": "ur. 1763"
+        },
+        {
+          "imie": "Marianna",
+          "opis": "1767–1821"
         }
       ],
       "tresc": []
