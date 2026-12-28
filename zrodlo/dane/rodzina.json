@@ -907,6 +907,32 @@
           ]
         },
         {
+          "tytul": "Sklep Władysławy",
+          "lata": "1927–1930",
+          "historie": [
+            {
+              "tytul": "Wpis do rejestru handlowego",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/wladyslawa-sklep-wadlew-1930.jpg",
+                    "podpis": "Wpis nr 5464 w rejestrze handlowym",
+                    "zrodlo": "„Obwieszczenia Publiczne” (dodatek do Dziennika Urzędowego Ministerstwa Sprawiedliwości), nr 86 z 25 października 1930, s. 63",
+                    "url": "https://jbc.bj.uj.edu.pl/Content/430916/PDF/NDIGCZAS019313_67779736.pdf#page=63",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Od 1 stycznia 1927 roku Władysława prowadziła w Wadlewie sprzedaż artykułów spożywczych i masarskich i była właścicielką firmy. 27 maja 1930 roku wpisano ją do rejestru handlowego Sądu Okręgowego w Piotrkowie pod numerem 5464."
+                },
+                {
+                  "akt": "sklep-wladyslawy-1930"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "tytul": "Miejsce pamięci",
           "historie": [
             {
@@ -940,32 +966,6 @@
                     "etykieta": "Źródło:",
                     "tekst": "BillionGraves, wyniki wyszukiwania: Mieczysław Kulisz, Władysława Kulisz (Frezewitte)"
                   }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "tytul": "Sklep Władysławy",
-          "lata": "od 1927",
-          "historie": [
-            {
-              "tytul": "Wpis do rejestru handlowego",
-              "elementy": [
-                {
-                  "zdjecie": {
-                    "plik": "skany/wladyslawa-sklep-wadlew-1930.jpg",
-                    "podpis": "Wpis nr 5464 w rejestrze handlowym",
-                    "zrodlo": "„Obwieszczenia Publiczne” (dodatek do Dziennika Urzędowego Ministerstwa Sprawiedliwości), nr 86 z 25 października 1930, s. 63",
-                    "url": "https://jbc.bj.uj.edu.pl/Content/430916/PDF/NDIGCZAS019313_67779736.pdf#page=63",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "akapit": "Od 1 stycznia 1927 roku Władysława prowadziła w Wadlewie sprzedaż artykułów spożywczych i masarskich i była właścicielką firmy. 27 maja 1930 roku wpisano ją do rejestru handlowego Sądu Okręgowego w Piotrkowie pod numerem 5464."
-                },
-                {
-                  "akt": "sklep-wladyslawy-1930"
                 }
               ]
             }
@@ -1251,6 +1251,31 @@
           ]
         },
         {
+          "tytul": "Ślub syna Reinholda",
+          "lata": "1907",
+          "historie": [
+            {
+              "tytul": "Akt ślubu Reinholda i Johanny Eugenii",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/reinhold-i-johanna-akt-slubu-1907.jpg",
+                    "podpis": "Akt ślubu Reinholda i Johanny Eugenii, w języku rosyjskim, z podpisami nowożeńców i świadków",
+                    "zrodlo": "Parafia ewangelicka Pożdżenice, akt nr 2/1907",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Reinhold i Johanna Eugenia pobrali się w Pożdżenicach 3 lutego 1907 roku (21 stycznia starego stylu) o ósmej wieczorem. Ojciec panny młodej, Ludwik Pelzer, był nauczycielem."
+                },
+                {
+                  "akt": "reinhold-i-johanna-1907"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "tytul": "Śmierć",
           "lata": "11 grudnia 1929",
           "historie": [
@@ -1276,47 +1301,9 @@
           ]
         },
         {
-          "tytul": "Akta dzieci",
-          "lata": "1907–1930",
+          "tytul": "Józef: sklep i śmierć",
+          "lata": "1930",
           "historie": [
-            {
-              "tytul": "Akt ślubu Reinholda i Johanny Eugenii",
-              "elementy": [
-                {
-                  "zdjecie": {
-                    "plik": "skany/reinhold-i-johanna-akt-slubu-1907.jpg",
-                    "podpis": "Akt ślubu Reinholda i Johanny Eugenii, w języku rosyjskim, z podpisami nowożeńców i świadków",
-                    "zrodlo": "Parafia ewangelicka Pożdżenice, akt nr 2/1907",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "akapit": "Reinhold i Johanna Eugenia pobrali się w Pożdżenicach 3 lutego 1907 roku (21 stycznia starego stylu) o ósmej wieczorem. Ojciec panny młodej, Ludwik Pelzer, był nauczycielem."
-                },
-                {
-                  "akt": "reinhold-i-johanna-1907"
-                }
-              ]
-            },
-            {
-              "tytul": "Akt zgonu Józefa",
-              "elementy": [
-                {
-                  "zdjecie": {
-                    "plik": "skany/jozef-akt-zgonu-1930.jpg",
-                    "podpis": "Akt zgonu Józefa Kulisza, w języku polskim",
-                    "zrodlo": "Parafia ewangelicko-augsburska Bełchatów, akt nr 31/1930",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "akapit": "Józef zmarł w Wadlewie 28 maja 1930 roku o wpół do jedenastej przed południem. Zgon zgłosili dzień później w Bełchatowie Reinhold Kulisz, biuralista z Łodzi, lat 51, i kościelny Edward Dziora."
-                },
-                {
-                  "akt": "jozef-1930"
-                }
-              ]
-            },
             {
               "tytul": "Sklep Józefa w Wadlewie",
               "elementy": [
@@ -1343,6 +1330,25 @@
                 },
                 {
                   "akt": "sklep-jozefa-1930"
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Józefa",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/jozef-akt-zgonu-1930.jpg",
+                    "podpis": "Akt zgonu Józefa Kulisza, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-augsburska Bełchatów, akt nr 31/1930",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Józef zmarł w Wadlewie 28 maja 1930 roku o wpół do jedenastej przed południem. Zgon zgłosili dzień później w Bełchatowie Reinhold Kulisz, biuralista z Łodzi, lat 51, i kościelny Edward Dziora."
+                },
+                {
+                  "akt": "jozef-1930"
                 }
               ]
             }
@@ -1776,6 +1782,14 @@
           "lata": "1867–1920",
           "historie": [
             {
+              "tytul": "Ślub Juliusza i Olgi (1905)",
+              "elementy": [
+                {
+                  "akapit": "Według indeksu Geneteki Juliusz Kulisch, syn Justyny, ożenił się w 1905 roku z Olgą Wittich, córką Edwarda i Karoliny z domu Neldner. Ślub zapisano w parafii ewangelicko-augsburskiej w Bełchatowie, akt nr 14."
+                }
+              ]
+            },
+            {
               "tytul": "Tymczasowy dowód osobisty Juliusza, syna Justyny (1920)",
               "elementy": [
                 {
@@ -1795,14 +1809,6 @@
                 },
                 {
                   "akt": "juliusz-kulisz-1920"
-                }
-              ]
-            },
-            {
-              "tytul": "Ślub Juliusza i Olgi (1905)",
-              "elementy": [
-                {
-                  "akapit": "Według indeksu Geneteki Juliusz Kulisch, syn Justyny, ożenił się w 1905 roku z Olgą Wittich, córką Edwarda i Karoliny z domu Neldner. Ślub zapisano w parafii ewangelicko-augsburskiej w Bełchatowie, akt nr 14."
                 }
               ]
             }
@@ -3135,6 +3141,45 @@
       ],
       "tresc": [
         {
+          "tytul": "Kim byli czescy koloniści",
+          "lata": "od 1620 do 1954",
+          "historie": [
+            {
+              "tytul": "",
+              "elementy": [
+                {
+                  "akapit": "Czescy koloniści to protestanci z Czech, związani głównie z Braćmi Czeskimi (Jednotą Braterską). Po klęsce pod Białą Górą w 1620 roku prześladowania zmusiły innowierców do emigracji, część z nich w 1628 roku trafiła do Polski."
+                },
+                {
+                  "akapit": "W latach 40. XVIII wieku nowa fala emigrantów osiadała na pruskim Śląsku, między innymi w Ziębicach i Strzelinie. W 1749 roku powstały Tabor Wielki (56 rodzin) i Tabor Mały (14 rodzin)."
+                },
+                {
+                  "akapit": "24 lutego 1749 roku król pruski Fryderyk II wydał w Berlinie przywilej dla 34 czeskich rodzin, które miały wykarczować i zagospodarować las przy wsi Czermin koło Sycowa. Ziemię dostały bez opłaty i na 10 lat zwolniono je z danin."
+                },
+                {
+                  "akapit": "W latach 60. XVIII wieku, gdy ludności przybywało, koloniści osiedlili się w samym Czerminie, około 3 km od Taboru Małego. Byli ewangelikami reformowanymi, mówili po czesku, żyli z rolnictwa i tkactwa."
+                },
+                {
+                  "akapit": "Pod koniec 1802 roku koloniści z Taboru, Czermina i Bachowic kupili majątek Zelów. W 1945–1946 roku większość ich potomków z Zelowa i Taboru wyjechała do Czechosłowacji."
+                },
+                {
+                  "akapit": "Autor, który zbierał materiały w 1954 roku, pisze, że w Czerminie spośród kolonistów czeskich została już tylko staruszka o nazwisku Matys."
+                },
+                {
+                  "akapit": "W dodatku do artykułu jest czeska piosenka „Louka zelená” z podpisem „śpiewał P. Pospíšil”."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "J. Śliziński, „Śladami Braci Czeskich na Śląsku i w Małopolsce”, „Przegląd Historyczny” 1957, t. 48, z. 2, s. 289–305.",
+                    "url": "https://bazhum.muzhp.pl/media/texts/przeglad-historyczny/1957-tom-48-numer-2/przeglad_historyczny-r1957-t48-n2-s289-318.pdf"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
           "tytul": "Pierwsze małżeństwo Jana",
           "lata": "1776–1792",
           "historie": [
@@ -3323,45 +3368,6 @@
                 },
                 {
                   "akt": "jiri-pelnomocnictwo-1810"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "tytul": "Kim byli czescy koloniści",
-          "lata": "od 1620 do 1954",
-          "historie": [
-            {
-              "tytul": "",
-              "elementy": [
-                {
-                  "akapit": "Czescy koloniści to protestanci z Czech, związani głównie z Braćmi Czeskimi (Jednotą Braterską). Po klęsce pod Białą Górą w 1620 roku prześladowania zmusiły innowierców do emigracji, część z nich w 1628 roku trafiła do Polski."
-                },
-                {
-                  "akapit": "W latach 40. XVIII wieku nowa fala emigrantów osiadała na pruskim Śląsku, między innymi w Ziębicach i Strzelinie. W 1749 roku powstały Tabor Wielki (56 rodzin) i Tabor Mały (14 rodzin)."
-                },
-                {
-                  "akapit": "24 lutego 1749 roku król pruski Fryderyk II wydał w Berlinie przywilej dla 34 czeskich rodzin, które miały wykarczować i zagospodarować las przy wsi Czermin koło Sycowa. Ziemię dostały bez opłaty i na 10 lat zwolniono je z danin."
-                },
-                {
-                  "akapit": "W latach 60. XVIII wieku, gdy ludności przybywało, koloniści osiedlili się w samym Czerminie, około 3 km od Taboru Małego. Byli ewangelikami reformowanymi, mówili po czesku, żyli z rolnictwa i tkactwa."
-                },
-                {
-                  "akapit": "Pod koniec 1802 roku koloniści z Taboru, Czermina i Bachowic kupili majątek Zelów. W 1945–1946 roku większość ich potomków z Zelowa i Taboru wyjechała do Czechosłowacji."
-                },
-                {
-                  "akapit": "Autor, który zbierał materiały w 1954 roku, pisze, że w Czerminie spośród kolonistów czeskich została już tylko staruszka o nazwisku Matys."
-                },
-                {
-                  "akapit": "W dodatku do artykułu jest czeska piosenka „Louka zelená” z podpisem „śpiewał P. Pospíšil”."
-                },
-                {
-                  "przypis": {
-                    "etykieta": "Źródło",
-                    "tekst": "J. Śliziński, „Śladami Braci Czeskich na Śląsku i w Małopolsce”, „Przegląd Historyczny” 1957, t. 48, z. 2, s. 289–305.",
-                    "url": "https://bazhum.muzhp.pl/media/texts/przeglad-historyczny/1957-tom-48-numer-2/przeglad_historyczny-r1957-t48-n2-s289-318.pdf"
-                  }
                 }
               ]
             }
@@ -3807,7 +3813,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "lata": "1910"
         },
         {
           "tytul": "Ślub",
@@ -3910,33 +3917,6 @@
       "dzieci": [],
       "tresc": [
         {
-          "tytul": "Dzieciństwo",
-          "historie": [
-            {
-              "tytul": "Akt urodzenia",
-              "elementy": [
-                {
-                  "zdjecie": {
-                    "plik": "skany/janina-akt-urodzenia-1912.jpg",
-                    "podpis": "Akt urodzenia Janiny Mieczysławy, w języku rosyjskim. Na dole podpis ojca: Mieczysław Kulisz",
-                    "zrodlo": "Parafia ewangelicka Piotrków Trybunalski, akt nr 53/1912",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "akapit": "Akt spisano 8 maja 1912 roku (25 kwietnia starego stylu) w Piotrkowie. Mieczysław Kulisch, sklepikarz z Wadlewa, lat 27, okazał dziewczynkę urodzoną w Wadlewie 25 grudnia 1911 roku (12 grudnia starego stylu) o czwartej rano z jego żony Władysławy z domu Fryzewicz, lat 25."
-                },
-                {
-                  "akapit": "Świadkami byli właściciele domów z Piotrkowa: Wilhelm Wojnowski, lat 52, i Jan Mąka, lat 44. Rodzicami chrzestnymi zostali Wilhelm Wojnowski i Albertyna Wojnowska. Pod aktem ojciec podpisał się po polsku: Mieczysław Kulisz."
-                },
-                {
-                  "akt": "janina-1912"
-                }
-              ]
-            }
-          ]
-        },
-        {
           "tytul": "Narodziny Ignacego",
           "lata": "1906",
           "historie": [
@@ -3964,6 +3944,34 @@
               ]
             }
           ]
+        },
+        {
+          "tytul": "Dzieciństwo",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/janina-akt-urodzenia-1912.jpg",
+                    "podpis": "Akt urodzenia Janiny Mieczysławy, w języku rosyjskim. Na dole podpis ojca: Mieczysław Kulisz",
+                    "zrodlo": "Parafia ewangelicka Piotrków Trybunalski, akt nr 53/1912",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Akt spisano 8 maja 1912 roku (25 kwietnia starego stylu) w Piotrkowie. Mieczysław Kulisch, sklepikarz z Wadlewa, lat 27, okazał dziewczynkę urodzoną w Wadlewie 25 grudnia 1911 roku (12 grudnia starego stylu) o czwartej rano z jego żony Władysławy z domu Fryzewicz, lat 25."
+                },
+                {
+                  "akapit": "Świadkami byli właściciele domów z Piotrkowa: Wilhelm Wojnowski, lat 52, i Jan Mąka, lat 44. Rodzicami chrzestnymi zostali Wilhelm Wojnowski i Albertyna Wojnowska. Pod aktem ojciec podpisał się po polsku: Mieczysław Kulisz."
+                },
+                {
+                  "akt": "janina-1912"
+                }
+              ]
+            }
+          ],
+          "lata": "1911"
         },
         {
           "tytul": "Szkoła w Wadlewie",
