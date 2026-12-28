@@ -475,51 +475,15 @@
       "lista_dzieci": [
         {
           "imie": "Waldemar",
-          "opis": "ur. 10 stycznia 1950, zm. 7 maja 1997",
-          "elementy": [
-            {
-              "akapit": "Pochowany w Łodzi na cmentarzu ewangelicko-augsburskim przy ul. Ogrodowej 43, we wspólnym grobie z bratem Emilem (sektor 36_G2, rząd 8, grób 12)."
-            },
-            {
-              "przypis": {
-                "etykieta": "Źródło:",
-                "tekst": "Grobonet i napis na nagrobku",
-                "url": "https://lodzogrodowa.grobonet.com/"
-              }
-            }
-          ]
+          "opis": "ur. 10 stycznia 1950, zm. 7 maja 1997"
         },
         {
           "imie": "Zenon",
-          "opis": "ur. 3 września 1952, zm. 20 maja 2020",
-          "elementy": [
-            {
-              "akapit": "Pochowany w Łodzi na cmentarzu ewangelicko-augsburskim przy ul. Ogrodowej 43, obok braci (sektor 36_G2, rząd 8, grób 13)."
-            },
-            {
-              "przypis": {
-                "etykieta": "Źródło:",
-                "tekst": "Grobonet",
-                "url": "https://lodzogrodowa.grobonet.com/"
-              }
-            }
-          ]
+          "opis": "ur. 3 września 1952, zm. 20 maja 2020"
         },
         {
           "imie": "Emil",
-          "opis": "ur. 6 marca 1959, zm. 30 kwietnia 2018",
-          "elementy": [
-            {
-              "akapit": "Pochowany w Łodzi na cmentarzu ewangelicko-augsburskim przy ul. Ogrodowej 43, we wspólnym grobie z bratem Waldemarem."
-            },
-            {
-              "przypis": {
-                "etykieta": "Źródło:",
-                "tekst": "Grobonet i napis na nagrobku",
-                "url": "https://lodzogrodowa.grobonet.com/"
-              }
-            }
-          ]
+          "opis": "ur. 6 marca 1959, zm. 30 kwietnia 2018"
         }
       ],
       "tresc": [
@@ -547,6 +511,57 @@
                       "1923–2004",
                       "Pokój ich duszom"
                     ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Groby synów",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Grób Waldemara",
+              "elementy": [
+                {
+                  "akapit": "Pochowany w Łodzi na cmentarzu ewangelicko-augsburskim przy ul. Ogrodowej 43, we wspólnym grobie z bratem Emilem (sektor 36_G2, rząd 8, grób 12)."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Grobonet i napis na nagrobku",
+                    "url": "https://lodzogrodowa.grobonet.com/"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Grób Zenona",
+              "elementy": [
+                {
+                  "akapit": "Pochowany w Łodzi na cmentarzu ewangelicko-augsburskim przy ul. Ogrodowej 43, obok braci (sektor 36_G2, rząd 8, grób 13)."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Grobonet",
+                    "url": "https://lodzogrodowa.grobonet.com/"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Grób Emila",
+              "elementy": [
+                {
+                  "akapit": "Pochowany w Łodzi na cmentarzu ewangelicko-augsburskim przy ul. Ogrodowej 43, we wspólnym grobie z bratem Waldemarem."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Grobonet i napis na nagrobku",
+                    "url": "https://lodzogrodowa.grobonet.com/"
                   }
                 }
               ]
@@ -648,18 +663,7 @@
         },
         {
           "imie": "Ilona",
-          "opis": "ur. 18 października 1927, Wadlew, zm. 8 stycznia 1993, Łódź; po mężu Matys",
-          "elementy": [
-            {
-              "akapit": "Mąż: Blahoslav Alois Matys (1922–1964)."
-            },
-            {
-              "przypis": {
-                "etykieta": "Źródło:",
-                "tekst": "MyHeritage, drzewa prowadzone przez użytkowników serwisu"
-              }
-            }
-          ]
+          "opis": "ur. 18 października 1927, Wadlew, zm. 8 stycznia 1993, Łódź; po mężu Matys (mąż: Blahoslav Alois Matys, 1922–1964, według MyHeritage)"
         }
       ],
       "tresc": [
@@ -992,43 +996,11 @@
       "lista_dzieci": [
         {
           "imie": "Józef",
-          "opis": "ur. ok. 1871, Wadlew, zm. 28 maja 1930, Wadlew, w wieku 59 lat; kupiec, kawaler",
-          "elementy": [
-            {
-              "zdjecie": {
-                "plik": "skany/jozef-akt-zgonu-1930.jpg",
-                "podpis": "Akt zgonu Józefa Kulisza, w języku polskim",
-                "zrodlo": "Parafia ewangelicko-augsburska Bełchatów, akt nr 31/1930",
-                "szeroko": true
-              }
-            },
-            {
-              "akapit": "Józef zmarł w Wadlewie 28 maja 1930 roku o wpół do jedenastej przed południem. Zgon zgłosili dzień później w Bełchatowie Reinhold Kulisz, biuralista z Łodzi, lat 51, i kościelny Edward Dziora."
-            },
-            {
-              "akt": "jozef-1930"
-            }
-          ]
+          "opis": "ur. ok. 1871, Wadlew, zm. 28 maja 1930, Wadlew"
         },
         {
           "imie": "Reinhold",
-          "opis": "ur. w Kaźmierzowie; rolnik w Wadlewie; ślub 3 lutego 1907 w Pożdżenicach z Johanną Eugenią Pelzer (ur. w Pożdżenicach, córką Ludwika Pelzera i Marii z d. Gering)",
-          "elementy": [
-            {
-              "zdjecie": {
-                "plik": "skany/reinhold-i-johanna-akt-slubu-1907.jpg",
-                "podpis": "Akt ślubu Reinholda i Johanny Eugenii, w języku rosyjskim, z podpisami nowożeńców i świadków",
-                "zrodlo": "Parafia ewangelicka Pożdżenice, akt nr 2/1907",
-                "szeroko": true
-              }
-            },
-            {
-              "akapit": "Reinhold i Johanna Eugenia pobrali się w Pożdżenicach 3 lutego 1907 roku (21 stycznia starego stylu) o ósmej wieczorem. Ojciec panny młodej, Ludwik Pelzer, był nauczycielem."
-            },
-            {
-              "akt": "reinhold-i-johanna-1907"
-            }
-          ]
+          "opis": "ślub 3 lutego 1907 w Pożdżenicach z Johanną Eugenią Pelzer"
         },
         {
           "imie": "Mieczysław",
@@ -1107,6 +1079,51 @@
                 },
                 {
                   "akt": "michal-1929"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Akta dzieci",
+          "lata": "1907–1930",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Akt ślubu Reinholda i Johanny Eugenii",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/reinhold-i-johanna-akt-slubu-1907.jpg",
+                    "podpis": "Akt ślubu Reinholda i Johanny Eugenii, w języku rosyjskim, z podpisami nowożeńców i świadków",
+                    "zrodlo": "Parafia ewangelicka Pożdżenice, akt nr 2/1907",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Reinhold i Johanna Eugenia pobrali się w Pożdżenicach 3 lutego 1907 roku (21 stycznia starego stylu) o ósmej wieczorem. Ojciec panny młodej, Ludwik Pelzer, był nauczycielem."
+                },
+                {
+                  "akt": "reinhold-i-johanna-1907"
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Józefa",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/jozef-akt-zgonu-1930.jpg",
+                    "podpis": "Akt zgonu Józefa Kulisza, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-augsburska Bełchatów, akt nr 31/1930",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Józef zmarł w Wadlewie 28 maja 1930 roku o wpół do jedenastej przed południem. Zgon zgłosili dzień później w Bełchatowie Reinhold Kulisz, biuralista z Łodzi, lat 51, i kościelny Edward Dziora."
+                },
+                {
+                  "akt": "jozef-1930"
                 }
               ]
             }
@@ -3161,7 +3178,7 @@
       "lista_dzieci": [
         {
           "imie": "Emma",
-          "opis": "ur. 1901, Anielin (akt nr 42/1901, parafia ewangelicka Łask), zm. 1922, Pożdżenice (akt nr 7/1922, Pożdżenice); Geneteka"
+          "opis": "ur. 1901, Anielin, zm. 1922, Pożdżenice"
         },
         {
           "imie": "Olga",
@@ -3170,23 +3187,23 @@
         },
         {
           "imie": "Rudolf",
-          "opis": "ur. 1905, Pożdżenice (akt nr 27/1905); ślub w 1929 z Teofilą Kirbs (akt nr 18/1929), córką Ferdynanda Kirbsa i Rozalii z d. Niewiadomskiej; parafia ewangelicka Pożdżenice (Geneteka)"
+          "opis": "ur. 1905, Pożdżenice; ślub w 1929 z Teofilą Kirbs"
         },
         {
           "imie": "Rozamunda",
-          "opis": "ur. 1910 (akt nr 25/1910), zm. 1918 (akt nr 2/1918), Pożdżenice; parafia ewangelicka Pożdżenice (Geneteka)"
+          "opis": "1910–1918, Pożdżenice"
         },
         {
           "imie": "Adolf",
-          "opis": "ur. 1912 (akt nr 61/1912), zm. 1932 (akt nr 16/1932), Pożdżenice; parafia ewangelicka Pożdżenice (Geneteka)"
+          "opis": "1912–1932, Pożdżenice"
         },
         {
           "imie": "Klara",
-          "opis": "ur. 1918, Pożdżenice (akt nr 24/1918); parafia ewangelicka Pożdżenice (Geneteka)"
+          "opis": "ur. 1918, Pożdżenice"
         },
         {
           "imie": "Wanda",
-          "opis": "zm. 1930, Wola Pożdżenicka (akt nr 15/1930); ślub w 1927 z Aleksandrem Kirbsem (akt nr 6/1927), synem Ferdynanda Kirbsa i Rozalii z d. Niewiadomskiej; parafia ewangelicka Pożdżenice (Geneteka)"
+          "opis": "zm. 1930, Wola Pożdżenicka; ślub w 1927 z Aleksandrem Kirbsem"
         }
       ],
       "tresc": [
@@ -3241,6 +3258,41 @@
                 },
                 {
                   "akt": "jan-i-emilia-1900"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Akty dzieci w indeksach",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Numery aktów",
+              "elementy": [
+                {
+                  "akapit": "Emma: akt urodzenia nr 42/1901, parafia ewangelicka Łask; akt zgonu nr 7/1922, parafia ewangelicka Pożdżenice."
+                },
+                {
+                  "akapit": "Rudolf: akt urodzenia nr 27/1905 i akt ślubu nr 18/1929, parafia ewangelicka Pożdżenice. Teofila była córką Ferdynanda Kirbsa i Rozalii z d. Niewiadomskiej."
+                },
+                {
+                  "akapit": "Rozamunda: akt urodzenia nr 25/1910 i akt zgonu nr 2/1918, parafia ewangelicka Pożdżenice."
+                },
+                {
+                  "akapit": "Adolf: akt urodzenia nr 61/1912 i akt zgonu nr 16/1932, parafia ewangelicka Pożdżenice."
+                },
+                {
+                  "akapit": "Klara: akt urodzenia nr 24/1918, parafia ewangelicka Pożdżenice."
+                },
+                {
+                  "akapit": "Wanda: akt ślubu nr 6/1927 i akt zgonu nr 15/1930, parafia ewangelicka Pożdżenice. Aleksander był synem Ferdynanda Kirbsa i Rozalii z d. Niewiadomskiej."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "indeksy Geneteki"
+                  }
                 }
               ]
             }
@@ -3312,72 +3364,15 @@
         },
         {
           "imie": "Rozalia",
-          "opis": "ur. 21 września 1861, Wola Łaska",
-          "elementy": [
-            {
-              "zdjecie": {
-                "plik": "skany/rozalia-dawid-akt-urodzenia-1861.jpg",
-                "podpis": "Akt urodzenia Rozalii, w języku polskim",
-                "zrodlo": "Parafia ewangelicka Łask, akt nr 77/1861",
-                "szeroko": true
-              }
-            },
-            {
-              "akapit": "Rozalia urodziła się w Woli Łaskiej 21 września 1861 roku o czwartej rano. Osiem dni później ochrzczono ją w Zduńskiej Woli. Jej ojciec był owczarzem."
-            },
-            {
-              "akapit": "Rodzicami chrzestnymi zostali owczarze Jakub Dawid z Wronowic i Andrzej Gwiazdowski ze Stryj Paskowych oraz Dorota Dawid z domu Szulc i Rozalia Lijun z domu Reiss."
-            },
-            {
-              "akt": "rozalia-dawid-1861"
-            }
-          ]
+          "opis": "ur. 21 września 1861, Wola Łaska"
         },
         {
           "imie": "Joanna",
-          "opis": "ur. 9 grudnia 1862, Wola Łaska",
-          "elementy": [
-            {
-              "zdjecie": {
-                "plik": "skany/joanna-dawid-akt-urodzenia-1863.jpg",
-                "podpis": "Akt urodzenia Joanny, w języku polskim",
-                "zrodlo": "Parafia ewangelicka Łask, akt nr 4/1863",
-                "szeroko": true
-              }
-            },
-            {
-              "akapit": "Joanna urodziła się w Woli Łaskiej 9 grudnia 1862 roku o piątej rano. Ochrzczono ją w Zduńskiej Woli 11 stycznia 1863 roku. Akt spisano z opóźnieniem, bo ojciec nie miał wcześniej czasu."
-            },
-            {
-              "akapit": "Rodzicami chrzestnymi zostali owczarze Bogumił Liebchen z Wiewiórczyna i Jakub Dawid z Wronowic oraz Rozalia Gwiazdowska z domu Dawid."
-            },
-            {
-              "akt": "joanna-dawid-1863"
-            }
-          ]
+          "opis": "ur. 9 grudnia 1862, Wola Łaska"
         },
         {
           "imie": "Józef",
-          "opis": "ur. 12 września 1864, Ostrów",
-          "elementy": [
-            {
-              "zdjecie": {
-                "plik": "skany/jozef-dawid-akt-urodzenia-1864.jpg",
-                "podpis": "Akt urodzenia Józefa, w języku polskim",
-                "zrodlo": "Parafia ewangelicka Łask, akt nr 99/1864",
-                "szeroko": true
-              }
-            },
-            {
-              "akapit": "Józef urodził się w Ostrowie 12 września 1864 roku o drugiej w nocy. Sześć dni później ochrzczono go w Zduńskiej Woli."
-            },
-            {
-              "akapit": "Rodzicami chrzestnymi zostali Piotr Dawid, gospodarz z Wiewiórczyna, Jakub Dawid, owczarz z Wronowic, i Anna Dorota Dawid z domu Szulc."
-            },
-            {
-              "akt": "jozef-dawid-1864"
-            }
-          ]
+          "opis": "ur. 12 września 1864, Ostrów"
         },
         {
           "imie": "Jan",
@@ -3386,33 +3381,110 @@
         },
         {
           "imie": "Amalia",
-          "opis": "ur. 2 września 1871, Ostrów",
-          "elementy": [
-            {
-              "zdjecie": {
-                "plik": "skany/amalia-dawid-akt-urodzenia-1871.jpg",
-                "podpis": "Akt urodzenia Amalii, w języku rosyjskim",
-                "zrodlo": "Parafia ewangelicka Łask, akt nr 84/1871",
-                "szeroko": true
-              }
-            },
-            {
-              "akapit": "Amalia urodziła się w Ostrowie 2 września 1871 roku (21 sierpnia starego stylu) o drugiej w nocy. Ochrzczono ją w Łasku 8 września."
-            },
-            {
-              "akapit": "Rodzicami chrzestnymi zostali owczarz Andrzej Gwiazdowski, rzeźnik Karol Szulc z Łasku i Dorota Dawid."
-            },
-            {
-              "akt": "amalia-dawid-1871"
-            }
-          ]
+          "opis": "ur. 2 września 1871, Ostrów"
         },
         {
           "imie": "Edward",
           "opis": "zm. 1896, Janowice; akt zgonu nr 39/1896, parafia ewangelicka Łask (Geneteka)"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Akta urodzenia dzieci",
+          "lata": "1861–1871",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Rozalii",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/rozalia-dawid-akt-urodzenia-1861.jpg",
+                    "podpis": "Akt urodzenia Rozalii, w języku polskim",
+                    "zrodlo": "Parafia ewangelicka Łask, akt nr 77/1861",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Rozalia urodziła się w Woli Łaskiej 21 września 1861 roku o czwartej rano. Osiem dni później ochrzczono ją w Zduńskiej Woli. Jej ojciec był owczarzem."
+                },
+                {
+                  "akapit": "Rodzicami chrzestnymi zostali owczarze Jakub Dawid z Wronowic i Andrzej Gwiazdowski ze Stryj Paskowych oraz Dorota Dawid z domu Szulc i Rozalia Lijun z domu Reiss."
+                },
+                {
+                  "akt": "rozalia-dawid-1861"
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Joanny",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/joanna-dawid-akt-urodzenia-1863.jpg",
+                    "podpis": "Akt urodzenia Joanny, w języku polskim",
+                    "zrodlo": "Parafia ewangelicka Łask, akt nr 4/1863",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Joanna urodziła się w Woli Łaskiej 9 grudnia 1862 roku o piątej rano. Ochrzczono ją w Zduńskiej Woli 11 stycznia 1863 roku. Akt spisano z opóźnieniem, bo ojciec nie miał wcześniej czasu."
+                },
+                {
+                  "akapit": "Rodzicami chrzestnymi zostali owczarze Bogumił Liebchen z Wiewiórczyna i Jakub Dawid z Wronowic oraz Rozalia Gwiazdowska z domu Dawid."
+                },
+                {
+                  "akt": "joanna-dawid-1863"
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Józefa",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/jozef-dawid-akt-urodzenia-1864.jpg",
+                    "podpis": "Akt urodzenia Józefa, w języku polskim",
+                    "zrodlo": "Parafia ewangelicka Łask, akt nr 99/1864",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Józef urodził się w Ostrowie 12 września 1864 roku o drugiej w nocy. Sześć dni później ochrzczono go w Zduńskiej Woli."
+                },
+                {
+                  "akapit": "Rodzicami chrzestnymi zostali Piotr Dawid, gospodarz z Wiewiórczyna, Jakub Dawid, owczarz z Wronowic, i Anna Dorota Dawid z domu Szulc."
+                },
+                {
+                  "akt": "jozef-dawid-1864"
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Amalii",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/amalia-dawid-akt-urodzenia-1871.jpg",
+                    "podpis": "Akt urodzenia Amalii, w języku rosyjskim",
+                    "zrodlo": "Parafia ewangelicka Łask, akt nr 84/1871",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Amalia urodziła się w Ostrowie 2 września 1871 roku (21 sierpnia starego stylu) o drugiej w nocy. Ochrzczono ją w Łasku 8 września."
+                },
+                {
+                  "akapit": "Rodzicami chrzestnymi zostali owczarz Andrzej Gwiazdowski, rzeźnik Karol Szulc z Łasku i Dorota Dawid."
+                },
+                {
+                  "akt": "amalia-dawid-1871"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "martin-i-karoline",
@@ -3487,19 +3559,19 @@
       "lista_dzieci": [
         {
           "imie": "Martha",
-          "opis": "ur. 1894, Pożdżenice (akt nr 42/1894, Geneteka), zm. 1985; po mężu Kautz (MyHeritage)"
+          "opis": "1894–1985, ur. w Pożdżenicach; po mężu Kautz"
         },
         {
           "imie": "Lydia",
-          "opis": "ur. 1896 (akt nr 37/1896), zm. 1896 (akt nr 25/1896), Pożdżenice; parafia ewangelicka Pożdżenice (Geneteka)"
+          "opis": "1896–1896, Pożdżenice"
         },
         {
           "imie": "Olga",
-          "opis": "ur. 1898, Wola Pożdżenicka (akt nr 27/1898), zm. 1901, Pożdżenice (akt nr 3/1901); parafia ewangelicka Pożdżenice (Geneteka)"
+          "opis": "1898–1901, ur. w Woli Pożdżenickiej"
         },
         {
           "imie": "Maria",
-          "opis": "ur. 1900, Wola Pożdżenicka (rok według MyHeritage; akt nr 4/1901), zm. 1902, Nowa Wola (akt nr 6/1902); parafia ewangelicka Pożdżenice (Geneteka)"
+          "opis": "1900–1902, ur. w Woli Pożdżenickiej, zm. w Nowej Woli"
         },
         {
           "imie": "Reinhold",
@@ -3508,7 +3580,7 @@
         },
         {
           "imie": "Alexander",
-          "opis": "ur. 1905, Trząs (akt nr 46/1905, Geneteka), zm. 1970 (MyHeritage)"
+          "opis": "1905–1970, ur. w Trząsie"
         }
       ],
       "tresc": [
@@ -3564,6 +3636,38 @@
                 },
                 {
                   "akt": "martin-i-karoline-1893"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Akty dzieci w indeksach",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Numery aktów",
+              "elementy": [
+                {
+                  "akapit": "Martha: akt urodzenia nr 42/1894, parafia ewangelicka Pożdżenice. Rok śmierci i nazwisko po mężu według MyHeritage."
+                },
+                {
+                  "akapit": "Lydia: akt urodzenia nr 37/1896 i akt zgonu nr 25/1896, parafia ewangelicka Pożdżenice."
+                },
+                {
+                  "akapit": "Olga: akt urodzenia nr 27/1898 i akt zgonu nr 3/1901, parafia ewangelicka Pożdżenice."
+                },
+                {
+                  "akapit": "Maria: akt urodzenia nr 4/1901 i akt zgonu nr 6/1902, parafia ewangelicka Pożdżenice. Rok urodzenia według MyHeritage."
+                },
+                {
+                  "akapit": "Alexander: akt urodzenia nr 46/1905, parafia ewangelicka Pożdżenice. Rok śmierci według MyHeritage."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "indeksy Geneteki"
+                  }
                 }
               ]
             }
@@ -3698,29 +3802,40 @@
         },
         {
           "imie": "Adam August",
-          "opis": "ur. ok. 1869; ślub 14 sierpnia 1894 w Bełchatowie z Wilhelminą Berndt",
-          "elementy": [
+          "opis": "ur. ok. 1869; ślub 14 sierpnia 1894 w Bełchatowie z Wilhelminą Berndt"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Ślub syna",
+          "lata": "1894",
+          "po_dzieciach": true,
+          "historie": [
             {
-              "zdjecie": {
-                "plik": "skany/adam-august-i-wilhelmina-akt-slubu-1894.jpg",
-                "podpis": "Akt ślubu Adama Augusta i Wilhelminy, w języku rosyjskim",
-                "zrodlo": "Parafia ewangelicko-augsburska Bełchatów, akt nr 3/1894. Archiwum Państwowe w Piotrkowie Trybunalskim",
-                "szeroko": true
-              }
-            },
-            {
-              "akapit": "Adam August Schulz pobrał się z Wilhelminą Berndt w Bełchatowie 14 sierpnia 1894 roku (2 sierpnia starego stylu). Miał 25 lat i mieszkał z rodzicami w Pożdżenicach. Wilhelmina miała 17 lat i mieszkała w Pawłowej, była córką Samuela Berndta i Julianny z domu Wistnagel."
-            },
-            {
-              "akapit": "Świadkami byli Edward Petrich, rolnik z Pożdżenic, lat 27, i August Berndt, wyrobnik z Pawłowej, lat 23. Pan młody podpisał się pod aktem."
-            },
-            {
-              "akt": "adam-august-1894"
+              "tytul": "Akt ślubu Adama Augusta i Wilhelminy",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/adam-august-i-wilhelmina-akt-slubu-1894.jpg",
+                    "podpis": "Akt ślubu Adama Augusta i Wilhelminy, w języku rosyjskim",
+                    "zrodlo": "Parafia ewangelicko-augsburska Bełchatów, akt nr 3/1894. Archiwum Państwowe w Piotrkowie Trybunalskim",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Adam August Schulz pobrał się z Wilhelminą Berndt w Bełchatowie 14 sierpnia 1894 roku (2 sierpnia starego stylu). Miał 25 lat i mieszkał z rodzicami w Pożdżenicach. Wilhelmina miała 17 lat i mieszkała w Pawłowej, była córką Samuela Berndta i Julianny z domu Wistnagel."
+                },
+                {
+                  "akapit": "Świadkami byli Edward Petrich, rolnik z Pożdżenic, lat 27, i August Berndt, wyrobnik z Pawłowej, lat 23. Pan młody podpisał się pod aktem."
+                },
+                {
+                  "akt": "adam-august-1894"
+                }
+              ]
             }
           ]
         }
-      ],
-      "tresc": []
+      ]
     }
   ]
 }
