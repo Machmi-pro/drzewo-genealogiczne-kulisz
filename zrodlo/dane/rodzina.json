@@ -599,6 +599,13 @@
         "dnia 10 maja 1930 roku.",
         "5433. Józef Kulisz, sklep spożywczo-tytoniowy, Wadlew, powiatu piotrkowskiego. Istnieje od 1905 roku. Właśc. jest Józef Kulisz, zamieszkały w gminie Wadlew, pow. piotrkowskiego. Prokury nie udzielono. Intercyzy nie zawierano."
       ]
+    },
+    "wykaz-kulisz-emil-1946": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Zarządzenie Przewodniczącego Wojewódzkiej Komisji do Spraw Upaństwowienia Przedsiębiorstw na Województwo Łódzkie z dnia 11 października 1946 r. Wykaz nr 4, powiat Łaski.",
+        "47. Zakład Rzeźnicki „Kulisz Emil”, Zelów, ul. Kolińskiego 26. Przedmiot: wyrób wędlin. Właściciel: Kulisz Emil, obyw. i narodowość niemiecka, adres nieznany."
+      ]
     }
   },
   "pary": [
@@ -966,6 +973,32 @@
                     "etykieta": "Źródło:",
                     "tekst": "BillionGraves, wyniki wyszukiwania: Mieczysław Kulisz, Władysława Kulisz (Frezewitte)"
                   }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Zakład rzeźniczy w Zelowie",
+          "lata": "1946",
+          "historie": [
+            {
+              "tytul": "Kulisz Emil w wykazie upaństwowionych firm",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/kulisz-emil-wykaz-1946.jpg",
+                    "podpis": "Wykaz nr 4, pozycja 47",
+                    "zrodlo": "„Łódzki Dziennik Wojewódzki” nr 18 z 15 października 1946, poz. 135, s. 6",
+                    "url": "https://bc.wbp.lodz.pl/Content/69322/Lodzki_Dz_Wojewodzki1946nr18a.pdf#page=6",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Prawdopodobnie chodzi o Mieczysława: w akcie ślubu córki Emilii z 1934 roku zapisano go jako Emil Mieczysław, a rodzina prowadziła handel wyrobami masarskimi. Wykaz ukazał się półtora roku po jego śmierci i obejmuje firmy przejmowane na własność państwa. Nie podaje daty urodzenia ani imion rodziców właściciela, więc nie jest to pewne."
+                },
+                {
+                  "akt": "wykaz-kulisz-emil-1946"
                 }
               ]
             }
