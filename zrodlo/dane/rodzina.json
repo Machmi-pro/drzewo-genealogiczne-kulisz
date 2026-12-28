@@ -3149,7 +3149,7 @@
         },
         {
           "tytul": "Kupno Zelowa",
-          "lata": "21 grudnia 1802",
+          "lata": "listopad–grudzień 1802",
           "historie": [
             {
               "tytul": "Umowa o kupno wsi Zelów",
@@ -3158,10 +3158,13 @@
                   "zdjecie": {
                     "plik": "skany/umowa-kupna-zelowa-1802.jpg",
                     "podpis": "Umowa z 21 grudnia 1802 roku w druku",
-                    "zrodlo": "„Przegląd Historyczny” 1957, t. 48, z. 2, s. 289–318",
+                    "zrodlo": "J. Śliziński, „Śladami Braci Czeskich na Śląsku i w Małopolsce”, „Przegląd Historyczny” 1957, t. 48, z. 2",
                     "url": "https://bazhum.muzhp.pl/media/texts/przeglad-historyczny/1957-tom-48-numer-2/przeglad_historyczny-r1957-t48-n2-s289-318.pdf",
                     "szeroko": true
                   }
+                },
+                {
+                  "akapit": "Czescy koloniści z Tabora, którzy w latach 60. XVIII wieku osiedlili się też w Czerminie, chcieli kupić własne dobra w Polsce. 15 listopada 1802 roku Aleksander Petrozelin został w Czerminie zaproszony do sołtysa, gdzie zastał Czerminian i Taborian, którzy poprosili go o pomoc w tym zakupie."
                 },
                 {
                   "akapit": "21 grudnia 1802 roku w Zelowie zawarto umowę o kupno wsi od dziedzica Józefa Świdzińskiego. Kupującymi byli Alexander de Korvin Petrozelin z kompanią oraz pełnomocnicy kolonistów czermińskich, taborskich i bachowskich. Pierwszy na liście jest Jan Pospiszył, sołtys kolonii czermińskiej."
