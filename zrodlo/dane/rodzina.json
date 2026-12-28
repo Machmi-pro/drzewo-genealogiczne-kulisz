@@ -2689,63 +2689,57 @@
       },
       "lista_dzieci": [
         {
+          "imie": "Elżbieta",
+          "opis": "ur. 1847; z pierwszego małżeństwa Marianny, z Pawłem Pospiechem (Geneteka)"
+        },
+        {
+          "imie": "Józef",
+          "opis": "ur. 1849, zm. 1856; z pierwszego małżeństwa Marianny, z Pawłem Pospiechem (Geneteka)"
+        },
+        {
+          "imie": "Karolina",
+          "opis": "ur. 1851, zm. 1896; po mężu Smetana; z pierwszego małżeństwa Marianny, z Pawłem Pospiechem (Geneteka)"
+        },
+        {
+          "imie": "Wilhelm",
+          "opis": "ur. 1854, zm. 1855; z pierwszego małżeństwa Marianny, z Pawłem Pospiechem (Geneteka)"
+        },
+        {
+          "imie": "Karol",
+          "opis": "ur. 1858 (Geneteka), zm. 1933 (MyHeritage)"
+        },
+        {
+          "imie": "Maria",
+          "opis": "ur. 1860, zm. 1876 (Geneteka)"
+        },
+        {
+          "imie": "Anna",
+          "opis": "ur. 1861 (Geneteka)"
+        },
+        {
           "imie": "Amalia",
           "strona": "julian-i-amalia",
           "opis": "ur. 23 maja 1863, Zelów; po mężu Frezewitte"
         },
         {
-          "grupa": "Rodzeństwo Amalii według indeksu Geneteka"
-        },
-        {
-          "imie": "Karol",
-          "opis": "ur. 1858, zm. 1933 (MyHeritage)"
-        },
-        {
-          "imie": "Maria",
-          "opis": "ur. 1860, zm. 1876"
-        },
-        {
-          "imie": "Anna",
-          "opis": "ur. 1861"
-        },
-        {
           "imie": "Józef",
-          "opis": "ur. 1865, zm. 1866"
+          "opis": "ur. 1865, zm. 1866 (Geneteka)"
         },
         {
           "imie": "Bronisława",
-          "opis": "ur. 1867, zm. 1946 (MyHeritage)"
+          "opis": "ur. 1867 (Geneteka), zm. 1946 (MyHeritage)"
         },
         {
           "imie": "Józef",
-          "opis": "ur. 1868, zm. 1869"
+          "opis": "ur. 1868, zm. 1869 (Geneteka)"
         },
         {
           "imie": "Julia",
-          "opis": "ur. 1871, zm. 1871"
+          "opis": "ur. 1871, zm. 1871 (Geneteka)"
         },
         {
           "imie": "Julia",
-          "opis": "zm. 1873"
-        },
-        {
-          "grupa": "Dzieci Marianny z pierwszego małżeństwa, z Pawłem Pospiechem (Geneteka)"
-        },
-        {
-          "imie": "Elżbieta",
-          "opis": "ur. 1847"
-        },
-        {
-          "imie": "Józef",
-          "opis": "ur. 1849, zm. 1856"
-        },
-        {
-          "imie": "Karolina",
-          "opis": "ur. 1851, zm. 1896; po mężu Smetana"
-        },
-        {
-          "imie": "Wilhelm",
-          "opis": "ur. 1854, zm. 1855"
+          "opis": "zm. 1873 (Geneteka)"
         }
       ],
       "tresc": [
@@ -2983,13 +2977,33 @@
       },
       "lista_dzieci": [
         {
-          "imie": "Józef",
-          "opis": "1796–1856",
-          "strona": "jozef-i-anna"
+          "imie": "Jan",
+          "opis": "1778–1778; z pierwszego małżeństwa, z Anną Jirsákovą"
+        },
+        {
+          "imie": "Jan",
+          "opis": "1780–1830; z pierwszego małżeństwa, z Anną Jirsákovą"
+        },
+        {
+          "imie": "Jiří",
+          "opis": "1783–1873; z pierwszego małżeństwa, z Anną Jirsákovą"
+        },
+        {
+          "imie": "Marianna",
+          "opis": "1784–1832; z pierwszego małżeństwa, z Anną Jirsákovą"
+        },
+        {
+          "imie": "Alžběta",
+          "opis": "z pierwszego małżeństwa, z Anną Jirsákovą"
         },
         {
           "imie": "Pavel",
           "opis": "1794–1804"
+        },
+        {
+          "imie": "Józef",
+          "opis": "1796–1856",
+          "strona": "jozef-i-anna"
         },
         {
           "imie": "Tomáš",
@@ -3014,29 +3028,6 @@
         {
           "imie": "Pavel",
           "opis": "ur. 1816"
-        },
-        {
-          "grupa": "Dzieci Jana z pierwszego małżeństwa, z Anną Jirsákovą"
-        },
-        {
-          "imie": "Jan",
-          "opis": "1778–1778"
-        },
-        {
-          "imie": "Jan",
-          "opis": "1780–1830"
-        },
-        {
-          "imie": "Jiří",
-          "opis": "1783–1873"
-        },
-        {
-          "imie": "Marianna",
-          "opis": "1784–1832"
-        },
-        {
-          "imie": "Alžběta",
-          "opis": ""
         }
       ],
       "tresc": [
