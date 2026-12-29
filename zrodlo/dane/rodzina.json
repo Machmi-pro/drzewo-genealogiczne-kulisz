@@ -715,6 +715,19 @@
         "Działo się we wsi i Gminie Zelowie Obwodzie Sieradzkim Gubernii Kaliskiej dnia trzydziestego Sierpnia/jedenastego Września tysiąc ośmset czterdziestego drugiego roku o godzinie dwunastej w południe. Stawił się Józef Gąsiorowski, gospodarz w Zelowie zamieszkały, lat czterdzieści liczący, w obecności Bogumiła Fibicha Wójta Gminy Zelowa, lat czterdzieści ieden, tudzież Gabryela Swobody, gospodarza, lat czterdzieści ośm liczących, w Zelowie zamieszkałych, i okazał nam dziecię płci męzkiej urodzone w Zelowie dnia dwudziestego pierwszego Sierpnia/drugiego Września roku bieżącego o godzinie iedenastej w nocy z iego małżonki Elżbiety z Jersaków, lat trzydzieści liczącej. Dziecięciu temu na chrzcie świętym odbytym w dniu dzisiejszym nadane zostały imiona Wilhelm Frydryk, a rodzicami chrzestnemi byli Bogumił Fibich, Gabryel Swoboda, Marya z Jersaków Pospiechowa i Elżbieta z Sterlików Anderszowa. Akt ten stawaiącemu i świadkom przeczytany przez ojca wraz z świadkami podpisany został. Spisanie niniejszego aktu spóźnione zostało z powodu nieobecności ojca w domu.",
         "Józef Gąsiorowski, Bogumił Fibich, Gabryel Swoboda, X. Jan Mozes, Pasterz Parafii Ewangelickiej Zelowskiej."
       ]
+    },
+    "karoline-zgon-1910": {
+      "jezyk": "rosyjski",
+      "oryginal": [
+        "№ 22. Загродники.",
+        "Состоялось въ Пендзеницахъ двадцать девятаго Іюня /:двѣнадцатаго Іюля:/ тысяча девятьсотъ десятаго года, въ девять часовъ утра. Явились: Мартинъ Шлифке, работникъ, въ Загродникахъ проживающій, тридцати семи лѣтъ, и Адольфъ Кухарскій, земледѣлецъ, въ Кораблевѣ проживающій, тридцати шести лѣтъ отъ роду, и объявили Намъ, что въ Загродникахъ вчера въ двѣнадцать часовъ дня умерла Каролина Шлифке /:Schlifke:/ урожденная Шульцъ /:Schulz:/, сорока двухъ лѣтъ отъ роду, родившаяся въ Трущанкѣ, проживавшая при мужѣ своемъ въ Загродникахъ, дочь Карла и неизвѣстной по имени матери покойныхъ супруговъ Шульцъ, оставивъ овдовѣвшаго мужа своего упомянутаго Мартина Шлифке. По наочномъ удостовѣреніи о смерти Каролины Шлифке урожденной Шульцъ, актъ сей неграмотнымъ объявляющимъ прочитанъ и Нами подписанъ.",
+        "Пасторъ (podpis)."
+      ],
+      "przeklad": [
+        "Nr 22. Zagrodniki.",
+        "Działo się w Pożdżenicach dwudziestego dziewiątego czerwca (dwunastego lipca) tysiąc dziewięćset dziesiątego roku o godzinie dziewiątej rano. Stawili się: Marcin Schliefke, robotnik zamieszkały w Zagrodnikach, lat trzydzieści siedem, i Adolf Kucharski, rolnik zamieszkały w Korablewie, lat trzydzieści sześć, i oświadczyli Nam, że w Zagrodnikach wczoraj o godzinie dwunastej w dzień umarła Karolina Schliefke z domu Schulz, lat czterdzieści dwa, urodzona w Truszczanku, mieszkająca przy mężu w Zagrodnikach, córka Karola i nieznanej z imienia matki, zmarłych małżonków Schulz, pozostawiwszy owdowiałego męża, wspomnianego Marcina Schliefke. Po naocznym przekonaniu się o śmierci Karoliny Schliefke z domu Schulz akt ten niepiśmiennym stawającym przeczytany i przez Nas podpisany został.",
+        "Pastor (podpis)."
+      ]
     }
   },
   "pary": [
@@ -5539,7 +5552,7 @@
           ],
           [
             "Mieszkał",
-            "Trząs (1893), Zelów (1924)"
+            "Trząs (1893), Zagrodniki (1910), Zelów (1924)"
           ],
           [
             "Wyznanie",
@@ -5584,11 +5597,13 @@
             "Karolina"
           ]
         ],
-        "uwaga": "Lata urodzenia i śmierci według MyHeritage, pozostałe dane według aktu ślubu (26 lat). Akt ślubu Reinholda z 1924 roku podaje, że już nie żyła.",
+        "uwaga": "Rok urodzenia według MyHeritage, data i miejsce śmierci według aktu zgonu z 1910 roku, pozostałe dane według aktu ślubu (26 lat).",
         "ur_miejsce": "Truszczanek",
         "ojciec": "Karol Schulz",
         "matka": "Karolina z d. Rau",
-        "rodzice": "karol-i-karolina"
+        "rodzice": "karol-i-karolina",
+        "zm_data": "11 lipca 1910",
+        "zm_miejsce": "Zagrodniki"
       },
       "lista_dzieci": [
         {
@@ -5701,6 +5716,32 @@
                     "etykieta": "Źródło:",
                     "tekst": "indeksy Geneteki"
                   }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Śmierć Karoline",
+          "lata": "11 lipca 1910",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Karoline",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/karoline-schliefke-akt-zgonu-1910.jpg",
+                    "podpis": "Akt zgonu Karoline Schliefke z d. Schulz, w języku rosyjskim",
+                    "zrodlo": "Księga zgonów 1910, akt nr 22. Metryki GenBaza",
+                    "url": "https://metbox3.genealodzy.pl/26/metryka_get.php?op=download&dir=P1SzN22Zp2yw-R8TyMmvwQhCfUtNzFcmTfsmjFFzDAMYgzloMTjR_FJcFyW8UC5KdzUj4UL619C79NS5AzW0xQ,,&znak=QetVSxxqFsEFAs_WV9Y71A,,&plik=022-027.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Karoline zmarła 11 lipca (28 czerwca starego stylu) 1910 roku o dwunastej w południe w Zagrodnikach, w wieku 42 lat. Urodziła się w Truszczanku i mieszkała z mężem. Śmierć zgłosili następnego dnia w Pożdżenicach Martin, wówczas 37-letni robotnik, i Adolf Kucharski, rolnik z Korablewa."
+                },
+                {
+                  "akt": "karoline-zgon-1910"
                 }
               ]
             }
