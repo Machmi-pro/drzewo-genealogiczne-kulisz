@@ -1,9 +1,9 @@
 // Mapa miejsc. Dane (MAPA) i podkład (BM) dokleja zbuduj.py na początku pliku.
 (function(){
 const MIEJSCA=MAPA.miejsca, REGIONY=MAPA.regiony;
-const CN=[["Polska",18.4,52.75],["Niemcy",10.6,51.1],["Czechy",15.3,49.8]];
+const CN=[["Polska",18.4,52.75],["Niemcy",10.6,51.1],["Czechy",15.3,49.8],["Francja",5.6,48.6]];
 const ORIENTACJA=[["Warszawa",52.230,21.011],["Łódź",51.759,19.456],["Wrocław",51.108,17.039],["Poznań",52.406,16.925],["Kraków",50.062,19.937],["Berlin",52.520,13.405],["Lipsk",51.340,12.375]];
-const GORD=["1","2","3","4","5","6","7","r"];
+const GORD=["1","2","3","4","5","6","7","8","9","10","11","12","r"];
 const nazwa=r=>r==="all"?{n:"Łódzkie",k:"Łódzkie"}:REGIONY[r];
 const gen_=g=>g==="r"?"Rodzeństwo":"Pokolenie "+g;
 const NS="http://www.w3.org/2000/svg";
@@ -17,7 +17,7 @@ function box(ms,min){
   const w=Math.max((Math.max(...xs)-Math.min(...xs))*1.3,(Math.max(...ys)-Math.min(...ys))*1.4/ASP,min);
   return [cx-w/2,cy-w*ASP/2,w,w*ASP]}
 // HOME: okolice w Łódzkiem (miejsca z regionem); CALOSC: wszystkie pinezki, także dalekie
-const BLISKIE=MIEJSCA.filter(m=>m.reg);
+const BLISKIE=MIEJSCA.filter(m=>m.reg&&!REGIONY[m.reg].daleko);
 const HOME=box(BLISKIE,100), CALOSC=box(MIEJSCA,200);
 let view=HOME.slice(), linia="all", gen="all", sel="belchatow";
 
@@ -59,7 +59,7 @@ function draw(){
   const items=[];
   if(clus){
     const byReg={};
-    for(const m of shown){ const k=m.reg&&(far?"all":m.reg); if(k){(byReg[k]=byReg[k]||[]).push(m)} else if(inView(m.lon,m.lat)) items.push({m,es:visible(m)}) }
+    for(const m of shown){ const k=m.reg&&(far&&!REGIONY[m.reg].daleko?"all":m.reg); if(k){(byReg[k]=byReg[k]||[]).push(m)} else if(inView(m.lon,m.lat)) items.push({m,es:visible(m)}) }
     for(const r in byReg){const ms=byReg[r];
       if(ms.length===1){items.push({m:ms[0],es:visible(ms[0])});continue}
       let lo=0,la=0;ms.forEach(m=>{lo+=m.lon;la+=m.lat});
@@ -167,7 +167,7 @@ function bindFilter(id,set){for(const b of document.querySelectorAll(`#${id} .ch
 bindFilter("f-linia",v=>linia=v);bindFilter("f-gen",v=>gen=v);
 const z=document.getElementById("zooms");
 z.innerHTML=`<div class="zrow" role="group" aria-label="Przybliż"><button class="chip" data-z="near">Łódzkie</button>`+
-  Object.keys(REGIONY).map(r=>`<button class="chip" data-z="${r}">${REGIONY[r].n}</button>`).join("")+`<button class="chip" data-z="all">Cała mapa (z Niemcami)</button></div>`;
+  Object.keys(REGIONY).map(r=>`<button class="chip" data-z="${r}">${REGIONY[r].n}</button>`).join("")+`<button class="chip" data-z="all">Cała mapa</button></div>`;
 for(const b of z.querySelectorAll("[data-z]")) b.addEventListener("click",()=>{const r=b.dataset.z;animateTo(r==="all"?CALOSC:r==="near"?HOME:box(MIEJSCA.filter(m=>m.reg===r),20),r)});
 addEventListener("resize",draw);
 renderPanel();draw();

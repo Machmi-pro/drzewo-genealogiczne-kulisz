@@ -11,6 +11,11 @@
     "podd": {
       "n": "Kałów i Wilków",
       "k": "Kałów"
+    },
+    "alz": {
+      "n": "Alzacja",
+      "k": "Alzacja",
+      "daleko": true
     }
   },
   "miejsca": [
@@ -520,6 +525,442 @@
           "Józef Pospiech",
           "jozef-i-anna",
           "urodzony w 1796"
+        ]
+      ]
+    },
+    {
+      "id": "betschdorf",
+      "n": "Betschdorf i Oberbetschdorf",
+      "kod": "8FW9VWX2+FR",
+      "reg": "alz",
+      "s": "Alzacja, Francja",
+      "e": [
+        [
+          "Johann Philipp Bastian i Marie Magdalena Hermann",
+          "johann-philipp-i-marie-magdalena",
+          "ślub w 1789"
+        ],
+        [
+          "Maria Elisabeth Bruckner",
+          "philipp-i-maria-elisabeth",
+          "urodzona tutaj"
+        ],
+        [
+          "Johann Theobald Bastian",
+          "johann-theobald-i-anna-maria",
+          "zmarł w 1754"
+        ],
+        [
+          "Anna Maria Gerwig",
+          "johann-theobald-i-anna-maria",
+          "urodzona w 1698"
+        ],
+        [
+          "Anna Maria Gerwig",
+          "johann-theobald-i-anna-maria",
+          "zmarła w 1771"
+        ],
+        [
+          "Martin Bastian",
+          "martin-i-anna",
+          "zmarł w 1709 (1717?)"
+        ],
+        [
+          "Anna Herzog",
+          "martin-i-anna",
+          "zmarła w 1706"
+        ],
+        [
+          "Peter Bastian",
+          "peter-bastian",
+          "zmarł w 1617"
+        ],
+        [
+          "Peter Bastian",
+          "peter-bastian-starszy",
+          "zmarł w 1564"
+        ],
+        [
+          "Johann Hans Jakob Gerwig",
+          "hans-jakob-i-anna",
+          "urodzony w 1668"
+        ],
+        [
+          "Johann Hans Jakob Gerwig",
+          "hans-jakob-i-anna",
+          "zmarł w 1735"
+        ],
+        [
+          "Anna Mittelhäuser",
+          "hans-jakob-i-anna",
+          "urodzona w 1670"
+        ],
+        [
+          "Anna Mittelhäuser",
+          "hans-jakob-i-anna",
+          "zmarła w 1714"
+        ],
+        [
+          "Johann Jakob Gerwig",
+          "johann-jakob-i-maria-salomea",
+          "zmarł w 1726"
+        ],
+        [
+          "Maria Salomea Jery",
+          "johann-jakob-i-maria-salomea",
+          "urodzona w 1645"
+        ],
+        [
+          "Maria Salomea Jery",
+          "johann-jakob-i-maria-salomea",
+          "zmarła w 1704"
+        ],
+        [
+          "Johann Jakob Gerwig i Maria Salomea Jery",
+          "johann-jakob-i-maria-salomea",
+          "ślub w 1668"
+        ],
+        [
+          "Jakob (Georg Jacob) Jery",
+          "jakob-jery",
+          "urodzony około 1625"
+        ],
+        [
+          "Jakob (Georg Jacob) Jery",
+          "jakob-jery",
+          "zmarł w 1668"
+        ],
+        [
+          "Georg Mittelhäuser",
+          "georg-mittelhauser",
+          "zmarł tutaj"
+        ],
+        [
+          "Andreas Hermann i Maria Elisabeth Fuchs",
+          "andreas-i-maria-elisabeth",
+          "ślub w 1745"
+        ],
+        [
+          "Maria Elisabeth Fatzinger",
+          "lorentz-i-maria-elisabeth",
+          "urodzona w 1702"
+        ],
+        [
+          "Maria Elisabeth Fatzinger",
+          "lorentz-i-maria-elisabeth",
+          "zmarła w 1776"
+        ],
+        [
+          "Lorentz Hermann i Maria Elisabeth Fatzinger",
+          "lorentz-i-maria-elisabeth",
+          "ślub w 1723"
+        ],
+        [
+          "Johann Hans Jakob Hermann i Veronika (Frona) Saam",
+          "hans-jakob-i-veronika",
+          "ślub w 1671"
+        ],
+        [
+          "Andreas Fatzinger",
+          "andreas-i-eva",
+          "urodzony w 1660"
+        ],
+        [
+          "Andreas Fatzinger",
+          "andreas-i-eva",
+          "zmarł w 1736"
+        ],
+        [
+          "Eva Frey",
+          "andreas-i-eva",
+          "zmarła w 1736"
+        ],
+        [
+          "Andreas Fatzinger i Eva Frey",
+          "andreas-i-eva",
+          "ślub w 1692"
+        ],
+        [
+          "Georg Jordi",
+          "georg-i-anna-katherina",
+          "zmarł w 1723"
+        ],
+        [
+          "Georg Jordi i Anna Katherina Hermann",
+          "georg-i-anna-katherina",
+          "ślub w 1680"
+        ]
+      ]
+    },
+    {
+      "id": "reimersweiler",
+      "n": "Reimersweiler",
+      "kod": "8FW9WV7M+H5",
+      "reg": "alz",
+      "s": "Alzacja, Francja",
+      "e": [
+        [
+          "Dorota Bastian",
+          "daniel-i-dorota",
+          "urodzona w 1802"
+        ],
+        [
+          "Johann Philipp Bastian",
+          "johann-philipp-i-marie-magdalena",
+          "urodzony w 1765"
+        ],
+        [
+          "Philipp Bastian",
+          "philipp-i-maria-elisabeth",
+          "urodzony w 1727"
+        ],
+        [
+          "Johann Theobald Bastian",
+          "johann-theobald-i-anna-maria",
+          "urodzony w 1693"
+        ],
+        [
+          "Martin Bastian",
+          "martin-i-anna",
+          "urodzony około 1656"
+        ],
+        [
+          "Lorentz Hermann",
+          "lorentz-i-maria-elisabeth",
+          "urodzony w 1693"
+        ],
+        [
+          "Diephold Fatzinger",
+          "diephold-fatzinger",
+          "urodzony około 1618"
+        ],
+        [
+          "Diephold Fatzinger",
+          "diephold-fatzinger",
+          "zmarł w 1692"
+        ]
+      ]
+    },
+    {
+      "id": "kuhlendorf",
+      "n": "Kühlendorf",
+      "kod": "8FW9WW7F+F3",
+      "reg": "alz",
+      "s": "Alzacja, Francja",
+      "e": [
+        [
+          "Marie Magdalena Hermann",
+          "johann-philipp-i-marie-magdalena",
+          "urodzona w 1761"
+        ],
+        [
+          "Andreas Hermann",
+          "andreas-i-maria-elisabeth",
+          "urodzony w 1723"
+        ],
+        [
+          "Andreas Hermann",
+          "andreas-i-maria-elisabeth",
+          "zmarł w 1788"
+        ],
+        [
+          "Maria Elisabeth Fuchs",
+          "andreas-i-maria-elisabeth",
+          "urodzona w 1725"
+        ],
+        [
+          "Lorentz Hermann",
+          "lorentz-i-maria-elisabeth",
+          "zmarł w 1761"
+        ],
+        [
+          "Lorentz Hermann",
+          "lorentz-i-maria-elisabeth",
+          "obywatel i rolnik w Kühlendorf"
+        ],
+        [
+          "Johann Hans Jakob Hermann",
+          "hans-jakob-i-veronika",
+          "urodzony w 1658 (?)"
+        ],
+        [
+          "Johann Hans Jakob Hermann",
+          "hans-jakob-i-veronika",
+          "zmarł w 1722"
+        ],
+        [
+          "Veronika (Frona) Saam",
+          "hans-jakob-i-veronika",
+          "urodzona w 1652"
+        ],
+        [
+          "Veronika (Frona) Saam",
+          "hans-jakob-i-veronika",
+          "zmarła w 1718"
+        ],
+        [
+          "Hans Hermann",
+          "hans-hermann-1640",
+          "urodzony około 1640"
+        ],
+        [
+          "Christian Fuchs",
+          "christian-i-anna-katharina",
+          "zmarł w 1738"
+        ],
+        [
+          "Christian Fuchs",
+          "christian-i-anna-katharina",
+          "obywatel i dworski mleczarz w Kühlendorf"
+        ],
+        [
+          "Anna Katharina Jordi",
+          "christian-i-anna-katharina",
+          "urodzona w 1681"
+        ],
+        [
+          "Anna Katharina Jordi",
+          "christian-i-anna-katharina",
+          "zmarła w 1748"
+        ],
+        [
+          "Georg Jordi",
+          "georg-i-anna-katherina",
+          "urodzony około 1657"
+        ],
+        [
+          "Anna Katherina Hermann",
+          "georg-i-anna-katherina",
+          "zmarła w 1689"
+        ],
+        [
+          "Georg Jordi",
+          "georg-i-magdalena",
+          "zmarł w 1685"
+        ]
+      ]
+    },
+    {
+      "id": "schwabweiler",
+      "n": "Schwabweiler",
+      "kod": "8FW9WV2G+MF",
+      "reg": "alz",
+      "s": "Alzacja, Francja",
+      "e": [
+        [
+          "Anna Herzog",
+          "martin-i-anna",
+          "urodzona około 1661"
+        ],
+        [
+          "Johann Jakob Gerwig",
+          "johann-jakob-i-maria-salomea",
+          "urodzony w 1642"
+        ]
+      ]
+    },
+    {
+      "id": "drachenbronn",
+      "n": "Drachenbronn",
+      "kod": "8FW9XVGH+W8",
+      "reg": "alz",
+      "s": "Alzacja, Francja",
+      "e": [
+        [
+          "Johann Martin Schaub",
+          "johann-martin-i-eva",
+          "urodzony w 1764"
+        ],
+        [
+          "Eva Chatharina Eckhardt",
+          "johann-martin-i-eva",
+          "urodzona w 1763"
+        ],
+        [
+          "Johann Jakob Schaub",
+          "johann-jakob-i-maria-elisabetha",
+          "urodzony w 1734"
+        ],
+        [
+          "Johann Jakob Schaub",
+          "johann-jakob-i-maria-elisabetha",
+          "zmarł w 1814"
+        ],
+        [
+          "Maria Elisabetha Arnoldt",
+          "johann-jakob-i-maria-elisabetha",
+          "zmarła w 1772"
+        ],
+        [
+          "Michael Eckhardt",
+          "michael-i-christina-elisabetha",
+          "urodzony tutaj"
+        ]
+      ]
+    },
+    {
+      "id": "memmelshofen",
+      "n": "Memmelshofen",
+      "kod": "8FW9XV6C+36",
+      "reg": "alz",
+      "s": "Alzacja, Francja",
+      "e": [
+        [
+          "Daniel Szaub",
+          "daniel-i-dorota",
+          "urodzony w 1794"
+        ]
+      ]
+    },
+    {
+      "id": "croettwiller",
+      "n": "Croettwiller",
+      "kod": "8FWCW2JJ+WG",
+      "reg": "alz",
+      "s": "Alzacja, Francja",
+      "e": [
+        [
+          "Maria Elisabetha Arnoldt",
+          "johann-jakob-i-maria-elisabetha",
+          "urodzona w 1729"
+        ]
+      ]
+    },
+    {
+      "id": "lobsann",
+      "n": "Lobsann",
+      "kod": "8FW9XR7W+8W",
+      "reg": "alz",
+      "s": "Alzacja, Francja",
+      "e": [
+        [
+          "Christina Elisabetha Kreutzer",
+          "michael-i-christina-elisabetha",
+          "urodzona w 1730"
+        ]
+      ]
+    },
+    {
+      "id": "leiterweiler",
+      "n": "Leiterweiler",
+      "kod": "8FW9WWFX+G6",
+      "reg": "alz",
+      "s": "Alzacja, Francja",
+      "e": [
+        [
+          "Christian Fuchs",
+          "christian-i-anna-katharina",
+          "urodzony około 1680"
+        ],
+        [
+          "Hans Fuchs",
+          "hans-i-anna-fuchs",
+          "zmarł tutaj"
+        ],
+        [
+          "Hans Fuchs",
+          "hans-i-anna-fuchs",
+          "komornik (Hintersasse) w Leiterweiler"
         ]
       ]
     }
