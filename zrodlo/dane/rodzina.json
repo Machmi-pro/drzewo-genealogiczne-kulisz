@@ -4129,7 +4129,7 @@
         },
         {
           "imie": "Wilhelm Fryderyk",
-          "opis": "ur. 1842 (Geneteka)"
+          "opis": "ur. 2 września 1842, zm. 9 marca 1910; prezes Konsystorza Kościoła Ewangelicko-Reformowanego, żona Władysława z Thiemów"
         },
         {
           "imie": "Anna Maria",
@@ -4169,6 +4169,65 @@
                 },
                 {
                   "akt": "jozef-i-elzbieta-1828"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Syn Wilhelm",
+          "lata": "1842–1910",
+          "historie": [
+            {
+              "tytul": "Wilhelm Gąsiorowski",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/wilhelm-gasiorowski-portret.jpg",
+                    "podpis": "Portret Wilhelma Gąsiorowskiego",
+                    "zrodlo": "Muzeum Warszawy",
+                    "url": "https://kolekcje.muzeumwarszawy.pl/en/pdf/exhibit/7934/"
+                  }
+                },
+                {
+                  "akapit": "Wilhelm Gąsiorowski (ur. 2 września 1842, zm. 9 marca 1910), syn Józefa i Elżbiety, był polskim działaczem protestanckim, prezesem Konsystorza Kościoła Ewangelicko-Reformowanego w Królestwie Polskim i radcą stanu. Uczestniczył w powstaniu styczniowym."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Wikipedia, „Wilhelm Gąsiorowski”",
+                    "url": "https://pl.wikipedia.org/wiki/Wilhelm_G%C4%85siorowski"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Grobowiec w Warszawie",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/wilhelm-gasiorowski-grob-warszawa.jpg",
+                    "podpis": "Grobowiec rodzinny Gąsiorowskich i Praussów, cmentarz ewangelicko-reformowany w Warszawie",
+                    "zrodlo": "Fot. Mateusz Opasiński, CC BY-SA 3.0, Wikimedia Commons",
+                    "url": "https://commons.wikimedia.org/wiki/File:Grobowiec_rodzinny_G%C4%85siorowskich_i_Prauss%C3%B3w_(Cmentarz_ewangelicko-reformowany_w_Warszawie)_1.jpg"
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Napis na nagrobku",
+                    "linie": [
+                      "Ś.P. Wilhelm Gąsiorowski",
+                      "prezes Konsystorza Ew. Reformowanego",
+                      "obywatel m. Warszawy",
+                      "ur. d. 2 września 1842 r.",
+                      "zm. d. 9 marca 1910 r.",
+                      "Ś.P. z Thiemów",
+                      "Władysława Gąsiorowska",
+                      "ur. 7 VIII 1848 r. – zm. 31 X 1929 r.",
+                      "Bronisława Gąsiorowska",
+                      "1885–1970"
+                    ]
+                  }
                 }
               ]
             }
