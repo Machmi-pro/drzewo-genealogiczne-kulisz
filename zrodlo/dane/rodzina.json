@@ -698,6 +698,14 @@
         "Xiądz Michał Radkiewicz, Komendarz Rawski sprawujący obowiązki Urzędnika Stanu Cywilnego"
       ],
       "uwaga": "(?) oznacza niepewny odczyt nazwiska."
+    },
+    "elzbieta-i-maciej-1864": {
+      "jezyk": "polski",
+      "oryginal": [
+        "N° 22. Pospiech Maciej i Gąsiorowska Elżbieta.",
+        "Działo się we wsi i Gminie Zelowie Powiecie Sieradzkim Gubernii Warszawskiej dnia dziesiątego/dwudziestego drugiego Listopada tysiąc ośmset sześćdziesiątego czwartego roku o godzinie trzeciej z południa.",
+        "Wiadomo czyniemy że w przytomności świadków Józefa Jersaka gospodarza brata niżej wymienionej Elżbiety z Jersaków Gąsiorowskiej, lat pięćdziesiąt, tudzież Bogumiła Fibicha gospodarza lat sześćdziesiąt trzy liczących w Zelowie zamieszkałych na dniu dzisiejszym zawarte zostało religijnie małżeństwo między Maciejem Pospiechem, wdowcem po zmarłej iego małżonce Maryi z Jersaków od dnia siedemnastego/dwudziestego dziewiątego Marca roku bieżącego, gospodarzem w Zelowie zamieszkałym urodzonym w Zelowie z zmarłych już Pawła i Anny z Wewerków małżonków Pospiechów gospodarzy w Zelowie niegdyś zamieszkałych lat sześćdziesiąt liczącym, a Elżbietą z Jersaków Gąsiorowską, wdową po zmarłym iej małżonku Józefie Gąsiorowskim od dnia dziesiątego/dwudziestego drugiego Stycznia tysiąc ośmset pięćdziesiąte[go piątego] […]"
+      ]
     }
   },
   "pary": [
@@ -4068,6 +4076,10 @@
             "25 listopada 1828, Zelów"
           ],
           [
+            "Drugi ślub",
+            "22 listopada 1864, Zelów (Maciej Pospiech)"
+          ],
+          [
             "Mieszkała",
             "Zelów (1845, 1858)"
           ],
@@ -4076,12 +4088,13 @@
             "Gąsiorowska"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu z 1828 roku, aktu urodzenia córki Marianny z 1829 roku i aktów ślubu córek z 1845, 1853 i 1858 roku. Rok urodzenia obliczony z wieku w akcie ślubu (16 lat).",
+        "uwaga": "Dane według aktu ślubu z 1828 roku, aktu urodzenia córki Marianny z 1829 roku i aktów ślubu córek z 1845, 1853 i 1858 roku. Rok urodzenia obliczony z wieku w akcie ślubu (16 lat). Rok śmierci według indeksu Geneteka (akt nr 15/1882, jako Elżbieta Pospiszył).",
         "ur": "ok. 1812",
         "ur_miejsce": "Zelów",
         "ojciec": "Jan Jersak",
-        "matka": "Anna",
-        "rodzice": "jan-i-anna-jersak"
+        "matka": "Anna z d. Niemeczek",
+        "rodzice": "jan-i-anna-jersak",
+        "zm": "1882"
       },
       "lista_dzieci": [
         {
@@ -4152,6 +4165,32 @@
                 },
                 {
                   "akt": "jozef-i-elzbieta-1828"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Drugi ślub Elżbiety",
+          "lata": "22 listopada 1864",
+          "historie": [
+            {
+              "tytul": "Akt ślubu Macieja i Elżbiety",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/elzbieta-i-maciej-akt-slubu-1864.jpg",
+                    "podpis": "Akt ślubu Macieja Pospiecha i Elżbiety z Jersaków Gąsiorowskiej, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-reformowana Zelów, akt nr 22/1864. Metryki GenBaza",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=tUNjv3Mhs77U5F-wpSD6X98R3X7QA4GxToHeI3nDd_7dDE7NIiNDXffaeO9gWjQf&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=018-022.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Prawie dziesięć lat po śmierci Józefa (22 stycznia 1855) Elżbieta wyszła drugi raz za mąż. 22 listopada 1864 roku w Zelowie poślubiła Macieja Pospiecha, gospodarza, lat 60, syna Pawła i Anny z Wewerków. Maciej był wdowcem po Maryi z Jersaków, zmarłej 29 marca 1864 roku. Świadkami byli Józef Jersak, brat Elżbiety, lat 50, i Bogumił Fibich, lat 63. Skan obejmuje początek aktu."
+                },
+                {
+                  "akt": "elzbieta-i-maciej-1864"
                 }
               ]
             }
@@ -4243,26 +4282,115 @@
           [
             "Mieszkał",
             "Zelów (1828)"
+          ],
+          [
+            "W drzewie MyHeritage",
+            "Jan Jersák"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu córki Elżbiety z 1828 roku."
+        "uwaga": "Daty, miejsca i rodzice według drzewa na MyHeritage; zamieszkanie według aktu ślubu córki Elżbiety z 1828 roku.",
+        "ur": "1770",
+        "ur_data": "14 listopada 1770",
+        "ur_miejsce": "Čermín (Czermin)",
+        "zm": "1846",
+        "zm_data": "22 grudnia 1846",
+        "zm_miejsce": "Zelów",
+        "ojciec": "Johann (Jan) Jirsak",
+        "matka": "Anna z d. Nevečeřalová",
+        "rodzice": "johann-i-anna-jirsak"
       },
       "ona": {
         "imie": "Anna",
-        "nazwisko": "Jersak",
+        "nazwisko": "Niemeczek",
         "fakty": [
           [
             "Mieszkała",
             "Zelów (1828)"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Jersak"
+          ],
+          [
+            "W drzewie MyHeritage",
+            "Anna Němečková"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu córki Elżbiety z 1828 roku. Nazwisko panieńskie nieznane."
+        "uwaga": "Lata życia według drzewa na MyHeritage; nazwisko panieńskie według indeksu Geneteka.",
+        "ur": "1774",
+        "zm": "1841"
       },
       "lista_dzieci": [
         {
+          "imie": "Jerzy",
+          "opis": "ślub 1828 z Marią Stehlik; w indeksie jest zgon Jerzego Jersaka w 1831 (Geneteka)"
+        },
+        {
           "imie": "Elżbieta",
-          "opis": "ur. ok. 1812, Zelów",
+          "opis": "ur. ok. 1812, Zelów, zm. 1882 (Geneteka); po mężu Gąsiorowska, potem Pospiech",
           "strona": "jozef-i-elzbieta"
+        },
+        {
+          "imie": "Józef",
+          "opis": "ur. ok. 1814; ślub 1836 z Marią Elżbietą Andersz, zm. 1884 (Geneteka)"
+        },
+        {
+          "imie": "Jan",
+          "opis": "ślub 1840 z Elżbietą Latysław, zm. 1867 (Geneteka)"
+        },
+        {
+          "imie": "Anna",
+          "opis": "ślub 1848 (jako Anna Jelonek) ze Szczepanem Sztanderą, ślub 1853 (jako Anna Sztandera) z Janem Wesołowskim (Geneteka)"
+        },
+        {
+          "imie": "Paweł",
+          "opis": "ślub 1856 z Marią Twardy (Geneteka)"
+        },
+        {
+          "imie": "Karol",
+          "opis": "ślub 1861 z Anną Winter, zm. 1882 (Geneteka)"
+        },
+        {
+          "imie": "Maria",
+          "opis": "żona Macieja Pospiecha, zm. 29 marca 1864"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "johann-i-anna-jirsak",
+      "pokolenie": 7,
+      "podtytul": "rodzice Jana Jersaka",
+      "on": {
+        "imie": "Johann (Jan)",
+        "nazwisko": "Jirsak",
+        "ur": "1747",
+        "zm": "1826",
+        "fakty": [],
+        "uwaga": "Dane według drzewa na MyHeritage."
+      },
+      "ona": {
+        "imie": "Anna",
+        "nazwisko": "Nevečeřalová",
+        "ur": "1745",
+        "zm": "1773",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Jirsáková"
+          ]
+        ],
+        "uwaga": "Dane według drzewa na MyHeritage."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Jan",
+          "opis": "ur. 14 listopada 1770, Čermín, zm. 1846 (MyHeritage)",
+          "strona": "jan-i-anna-jersak"
+        },
+        {
+          "imie": "Jiří",
+          "opis": "1770–1848 (MyHeritage)"
         }
       ],
       "tresc": []
