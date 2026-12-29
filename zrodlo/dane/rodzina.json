@@ -672,6 +672,23 @@
         "Xiądz Dyonizy Warchałowski Proboszcz Rawski sprawuiący obowiązki Urzędnika Stanu Cywilnego"
       ],
       "uwaga": "(?) oznacza niepewny odczyt nazwiska."
+    },
+    "zapowiedzi-kwast-1808": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Nr 3ci. Kolonia Konopnicka Kaleń.",
+        "Roku tysiąc ośmsetnego osmego Dnia osmnastego Miesiąca Września w Niedzielę.",
+        "My Proboszcz Parafii Rawskiey Sprawuiący obowiązki Urzędnika Stanu Cywilnego Gminy Wieyskiey Rawskiey, Powiatu Rawskiego, w Departamencie Warszawskim, udawszy się przed Drzwi główne wniścia do Domu Gminnego o godzinie iedenastey przed Południem, donieśliśmy i ogłosiliśmy po pierwszy raz, drugi zaś Dnia dwudziestego piątego Miesiąca i roku bieżącego także w Niedzielę, iż zaszło przyrzeczenie Małżeństwa, między Janem Jerzem Kwast dwadzieścia dwa lat liczącym, w Kolonij Kaleń w Dobrach Konopnica na Gospodarstwie osiadłym, Gottlieba Kwast z Krystyną z Baurów (?) spłodzonym Synem z iedney, a Dorothą Elżbietą Klemowną lat siedmnaście maiącą, spłodzoną z Gottfrida Klem i Anny Doroty z Baurów (?), z drugiey strony, która to zapowiedź po przeczytaniu oney głośno i wyraźnie przybitą została na Drzwiach Domu Gminnego. Czego Akt spisaliśmy."
+      ],
+      "uwaga": "(?) oznacza niepewny odczyt nazwiska."
+    },
+    "slub-kwast-1808": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Roku tysiąc ośmsetnego osmego Dnia siódmego Miesiąca Października; Przed nami Proboszczem Rawskim, sprawuiącym obowiązki Urzędnika Stanu Cywilnego, Gminy Wieyskiey Rawskiey, Powiatu Rawskiego, w Departamencie Warszawskim, stawili się Jan Jerzy Kwast maiący podług złożoney przed Nami Metryki wyiętey z Xiąg Kościoła Ostrowskiego w Departamencie Poznańskim leżącego, lat dwadzieścia dwa, własne Gospodarstwo w Kolonij Kaleń utrzymuiący, w Assystencyi Oyca swego Gottlieba Kwast i Matki Krystyny z Pahlów (?) także na Gospodarstwie w wspomnioney Kolonij osiadłych, tudzież Panna Dorota Elżbieta Klemke dowodząca złożoną Metryką wyiętą z Xiąg Kościoła Polski-Grätz zwanego, iż zaczęła rok siedmnasty wieku swego, która w Domu Rodzicielskim zostaie, w Assystencyi Oyczyma swego i Matki Anny Doroty z Pohlów (?) (Oyczym zowie się Krystyan Richter) Gospodarz także w Kolonij Kaleń.",
+        "Strony stawaiące żądaią abyśmy do ułożonego między niemi obchodu Małżeństwa przystąpili, którego zapowiedzi uczynione były przede Drzwiami naszego Domu Gminnego, to iest pierwsza Dnia osmnastego Miesiąca Września, a druga Dnia dwudziestego piątego tegoż Miesiąca, roku bieżącego o godzinie iedenastey przed Południem. Gdy o żadnym tamowaniu rzeczonego Małżeństwa uwiadomieni nie zostaliśmy, a Rodzice ninieyszym na obchód Małżeństwa zezwalaią; przychylaiąc się zatem do żądania Stron, po przeczytaniu wszystkich wyżey wspomnionych papierów i Działu szóstego w Tytule Kodexu Napoleona o Małżeństwie, zapytaliśmy się przyszłego Małżonka i przyszłey małżonki, czyli chcą połączyć się z sobą związkiem Małżeńskim? na co gdy[…]"
+      ],
+      "uwaga": "(?) oznacza niepewny odczyt nazwiska. Dalszy ciąg aktu jest na następnej stronie księgi, której nie ma na skanie."
     }
   },
   "pary": [
@@ -2583,7 +2600,7 @@
         "ur_data": "15 sierpnia 1809",
         "ur_miejsce": "Kaleń (kolonia Konopnicka), powiat rawski",
         "ojciec": "Jan Jerzy Kwast",
-        "matka": "Dorota Elżbieta z d. Klem (?)",
+        "matka": "Dorota Elżbieta z d. Klemke",
         "rodzice": "jan-jerzy-i-dorota-elzbieta"
       },
       "ona": {
@@ -2839,7 +2856,7 @@
       "on": {
         "imie": "Jan Jerzy",
         "nazwisko": "Kwast",
-        "ur": "ok. 1785",
+        "ur": "ok. 1786",
         "fakty": [
           [
             "Zawód",
@@ -2848,13 +2865,24 @@
           [
             "Mieszkał",
             "Kaleń (kolonia Konopnicka), 1809"
+          ],
+          [
+            "Ślub",
+            "7 października 1808, Rawa"
+          ],
+          [
+            "Metryka",
+            "z ksiąg kościoła ostrowskiego (departament poznański)"
           ]
         ],
-        "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia syna (24 lata)."
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (22 lata) i w akcie urodzenia syna (24 lata).",
+        "ojciec": "Gottlieb Kwast",
+        "matka": "Krystyna z d. Pahl (?)",
+        "rodzice": "gottlieb-i-krystyna"
       },
       "ona": {
         "imie": "Dorota Elżbieta",
-        "nazwisko": "Klem",
+        "nazwisko": "Klemke",
         "ur": "ok. 1791",
         "fakty": [
           [
@@ -2862,17 +2890,143 @@
             "Kwast"
           ],
           [
-            "W akcie z 1809",
-            "Klemowney (?)"
+            "Ślub",
+            "7 października 1808, Rawa"
+          ],
+          [
+            "Metryka",
+            "z ksiąg kościoła Polski-Grätz"
+          ],
+          [
+            "W aktach",
+            "Klem, Klemowna, Klemke (1808), Klemowney (1809)"
           ]
         ],
-        "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia syna (18 lat). Odczyt nazwiska panieńskiego jest niepewny."
+        "uwaga": "Rok urodzenia obliczony z wieku w aktach z 1808 i 1809 roku. Nazwisko według aktu ślubu.",
+        "ojciec": "Gottfried Klem",
+        "matka": "Anna Dorota z d. Pohl (?)",
+        "rodzice": "gottfried-i-anna-dorota"
       },
       "lista_dzieci": [
         {
           "imie": "Krystian",
           "opis": "ur. 15 sierpnia 1809, Kaleń",
           "strona": "krystian-i-luiza"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Ślub",
+          "lata": "1808",
+          "historie": [
+            {
+              "tytul": "Zapowiedzi i akt ślubu",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/jan-jerzy-i-dorota-zapowiedzi-i-slub-1808.jpg",
+                    "podpis": "Zapowiedzi (dół lewej strony) i akt ślubu (prawa strona)",
+                    "zrodlo": "Urząd stanu cywilnego przy parafii w Rawie, rok 1808",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=XIeCGK4zxEj7f06iO_Eao6MCUWLaOtBwbPkSzxwABfAREDbVsHea6KAr6ScdUWdT8lMHmp4bzARcwqoo7yW33A,,&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=044.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Zapowiedzi ogłoszono przed domem gminnym 18 i 25 września 1808 roku. Ślub odbył się 7 października 1808 roku w Rawie. Jan Jerzy, lat 22, prowadził własne gospodarstwo w kolonii Kaleń, a jego metryka pochodziła z ksiąg kościoła ostrowskiego w departamencie poznańskim."
+                },
+                {
+                  "akapit": "Dorota Elżbieta zaczęła siedemnasty rok życia i mieszkała w domu rodzinnym. Jej metrykę wyjęto z ksiąg kościoła zwanego Polski-Grätz. Przy ślubie byli jej matka i ojczym, Krystyan Richter, gospodarz w Kaleni."
+                },
+                {
+                  "akt": "zapowiedzi-kwast-1808"
+                },
+                {
+                  "akt": "slub-kwast-1808"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gottlieb-i-krystyna",
+      "pokolenie": 6,
+      "podtytul": "rodzice Jana Jerzego Kwasta",
+      "on": {
+        "imie": "Gottlieb",
+        "nazwisko": "Kwast",
+        "fakty": [
+          [
+            "Zawód",
+            "gospodarz"
+          ],
+          [
+            "Mieszkał",
+            "Kaleń (kolonia Konopnicka), 1808"
+          ]
+        ],
+        "uwaga": "Dane według zapowiedzi i aktu ślubu syna z 1808 roku."
+      },
+      "ona": {
+        "imie": "Krystyna",
+        "nazwisko": "Pahl",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Kwast"
+          ],
+          [
+            "W aktach",
+            "z Pahlów (akt ślubu), z Baurów (zapowiedzi)"
+          ]
+        ],
+        "uwaga": "Odczyt nazwiska panieńskiego jest niepewny."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Jan Jerzy",
+          "opis": "ur. ok. 1786",
+          "strona": "jan-jerzy-i-dorota-elzbieta"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "gottfried-i-anna-dorota",
+      "pokolenie": 6,
+      "podtytul": "rodzice Doroty Elżbiety Klemke",
+      "on": {
+        "imie": "Gottfried",
+        "nazwisko": "Klem",
+        "fakty": [
+          [
+            "W aktach",
+            "Gottfrid Klem"
+          ]
+        ],
+        "uwaga": "Dane według zapowiedzi córki z 1808 roku. Córka jest w akcie ślubu zapisana jako Klemke."
+      },
+      "ona": {
+        "imie": "Anna Dorota",
+        "nazwisko": "Pohl",
+        "fakty": [
+          [
+            "Drugi mąż",
+            "Krystyan Richter, gospodarz w Kaleni (1808)"
+          ],
+          [
+            "W aktach",
+            "z Pohlów (akt ślubu), z Baurów (zapowiedzi)"
+          ]
+        ],
+        "uwaga": "Odczyt nazwiska panieńskiego jest niepewny."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Dorota Elżbieta",
+          "opis": "ur. ok. 1791",
+          "strona": "jan-jerzy-i-dorota-elzbieta"
         }
       ],
       "tresc": []
