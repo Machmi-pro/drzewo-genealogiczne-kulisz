@@ -54,7 +54,7 @@ def expand(level):
             parent = p[who].get("rodzice")
             if parent in PARY and parent not in side:
                 walk(parent, s if level == 1 else side[pid])
-for lvl in range(1, 10): expand(lvl)
+for lvl in range(1, 13): expand(lvl)
 # rodzeństwo spoza drzewa (klucz „po”: wstaw kafel zaraz po wskazanej parze)
 for p in data["pary"]:
     if p.get("po") and p["id"] not in side:
