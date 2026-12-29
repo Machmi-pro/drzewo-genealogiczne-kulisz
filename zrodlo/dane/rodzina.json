@@ -707,6 +707,14 @@
         "Działo się we wsi i Gminie Zelowie Powiecie Sieradzkim Gubernii Warszawskiej dnia dziesiątego/dwudziestego drugiego Listopada tysiąc ośmset sześćdziesiątego czwartego roku o godzinie trzeciej z południa.",
         "Wiadomo czyniemy że w przytomności świadków Józefa Jersaka gospodarza brata niżej wymienionej Elżbiety z Jersaków Gąsiorowskiej, lat pięćdziesiąt, tudzież Bogumiła Fibicha gospodarza lat sześćdziesiąt trzy liczących w Zelowie zamieszkałych na dniu dzisiejszym zawarte zostało religijnie małżeństwo między Maciejem Pospiechem, wdowcem po zmarłej iego małżonce Maryi z Jersaków od dnia siedemnastego/dwudziestego dziewiątego Marca roku bieżącego, gospodarzem w Zelowie zamieszkałym urodzonym w Zelowie z zmarłych już Pawła i Anny z Wewerków małżonków Pospiechów gospodarzy w Zelowie niegdyś zamieszkałych lat sześćdziesiąt liczącym, a Elżbietą z Jersaków Gąsiorowską, wdową po zmarłym iej małżonku Józefie Gąsiorowskim od dnia dziesiątego/dwudziestego drugiego Stycznia tysiąc ośmset pięćdziesiąte[go piątego] […]"
       ]
+    },
+    "wilhelm-gasiorowski-1842": {
+      "jezyk": "polski",
+      "oryginal": [
+        "N° 84. Gąsiorowski Wilhelm Frydryk.",
+        "Działo się we wsi i Gminie Zelowie Obwodzie Sieradzkim Gubernii Kaliskiej dnia trzydziestego Sierpnia/jedenastego Września tysiąc ośmset czterdziestego drugiego roku o godzinie dwunastej w południe. Stawił się Józef Gąsiorowski, gospodarz w Zelowie zamieszkały, lat czterdzieści liczący, w obecności Bogumiła Fibicha Wójta Gminy Zelowa, lat czterdzieści ieden, tudzież Gabryela Swobody, gospodarza, lat czterdzieści ośm liczących, w Zelowie zamieszkałych, i okazał nam dziecię płci męzkiej urodzone w Zelowie dnia dwudziestego pierwszego Sierpnia/drugiego Września roku bieżącego o godzinie iedenastej w nocy z iego małżonki Elżbiety z Jersaków, lat trzydzieści liczącej. Dziecięciu temu na chrzcie świętym odbytym w dniu dzisiejszym nadane zostały imiona Wilhelm Frydryk, a rodzicami chrzestnemi byli Bogumił Fibich, Gabryel Swoboda, Marya z Jersaków Pospiechowa i Elżbieta z Sterlików Anderszowa. Akt ten stawaiącemu i świadkom przeczytany przez ojca wraz z świadkami podpisany został. Spisanie niniejszego aktu spóźnione zostało z powodu nieobecności ojca w domu.",
+        "Józef Gąsiorowski, Bogumił Fibich, Gabryel Swoboda, X. Jan Mozes, Pasterz Parafii Ewangelickiej Zelowskiej."
+      ]
     }
   },
   "pary": [
@@ -4178,6 +4186,26 @@
           "tytul": "Syn Wilhelm",
           "lata": "1842–1910",
           "historie": [
+            {
+              "tytul": "Akt urodzenia Wilhelma",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/wilhelm-gasiorowski-akt-urodzenia-1842.jpg",
+                    "podpis": "Akt urodzenia Wilhelma Fryderyka, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-reformowana Zelów, akt nr 84/1842. Metryki GenBaza",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=tUNjv3Mhs77U5F-wpSD6XzWpmJSEnsLZyCI2sdFeV4EoTYagxMQdYCs6QRjWBwGz&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=082-086.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Wilhelm Fryderyk urodził się w Zelowie 2 września (21 sierpnia starego stylu) 1842 roku o jedenastej w nocy. Ojciec, Józef, miał 40 lat, matka Elżbieta 30. Chrzest odbył się 11 września, a akt spisano z opóźnieniem, bo ojca nie było w domu. Chrzestnymi byli wójt Bogumił Fibich, Gabriel Swoboda, Marya z Jersaków Pospiechowa i Elżbieta ze Sterlików Anderszowa."
+                },
+                {
+                  "akt": "wilhelm-gasiorowski-1842"
+                }
+              ]
+            },
             {
               "tytul": "Wilhelm Gąsiorowski",
               "elementy": [
