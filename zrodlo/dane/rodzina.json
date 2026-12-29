@@ -18,7 +18,8 @@
     "4": "Pokolenie 4",
     "5": "Pokolenie 5",
     "6": "Pokolenie 6",
-    "7": "Pokolenie 7"
+    "7": "Pokolenie 7",
+    "8": "Pokolenie 8"
   },
   "akty": {
     "reinhold-i-johanna-1907": {
@@ -3656,7 +3657,7 @@
         },
         {
           "imie": "Marianna",
-          "opis": "1784–1832; z pierwszego małżeństwa, z Anną Jirsákovą"
+          "opis": "1784–1832; z pierwszego małżeństwa, z Anną Jirsákovą; żona Józefa Jelinka (MyHeritage)"
         },
         {
           "imie": "Alžběta",
@@ -3754,6 +3755,9 @@
                 },
                 {
                   "akapit": "Jan, najstarszy syn Jana Pospiszila, gospodarza i starszego wsi w Małym Taborze, ożenił się 23 czerwca 1776 roku z Anną, najmłodszą córką Wacława Jirsáka, także gospodarza i starszego. On miał 25 lat, ona 16."
+                },
+                {
+                  "akapit": "Według drzewa na MyHeritage Anna była siostrą Johanna Jirsaka, dziadka Elżbiety Gąsiorowskiej z domu Jersak."
                 },
                 {
                   "akt": "jan-i-anna-jirsakova-1776"
@@ -4366,8 +4370,31 @@
         "nazwisko": "Jirsak",
         "ur": "1747",
         "zm": "1826",
-        "fakty": [],
-        "uwaga": "Dane według drzewa na MyHeritage."
+        "fakty": [
+          [
+            "Zawód",
+            "kolonista, tkacz"
+          ],
+          [
+            "Ślub",
+            "26 września 1769, Tabor Wielki"
+          ],
+          [
+            "Urząd",
+            "ławnik kolonii bachowskiej (1802)"
+          ],
+          [
+            "Własność",
+            "posesja nr 32 w Zelowie (spis z 1813)"
+          ]
+        ],
+        "uwaga": "Dane według drzewa na MyHeritage. Ławnik Jan Jersak z Bachowic występuje w umowie kupna Zelowa z 1802 roku.",
+        "ur_miejsce": "Grodziec (Fridrichův Hradec)",
+        "zm_data": "22 grudnia 1826",
+        "zm_miejsce": "Zelów",
+        "ojciec": "Václav Jirsák",
+        "matka": "Kateřina",
+        "rodzice": "vaclav-i-katerina"
       },
       "ona": {
         "imie": "Anna",
@@ -4391,6 +4418,53 @@
         {
           "imie": "Jiří",
           "opis": "1770–1848 (MyHeritage)"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "vaclav-i-katerina",
+      "pokolenie": 8,
+      "podtytul": "rodzice Johanna Jirsaka i Anny Pospíšil",
+      "on": {
+        "imie": "Václav",
+        "nazwisko": "Jirsák",
+        "ur": "1715",
+        "zm": "1793",
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik, starszy wsi przy Małym Taborze (1776)"
+          ],
+          [
+            "W aktach",
+            "Wentzel Jirsak"
+          ]
+        ],
+        "uwaga": "Daty i miejsca według drzewa na MyHeritage; pozostałe dane według aktu ślubu córki Anny z 1776 roku.",
+        "ur_data": "4 września 1715",
+        "ur_miejsce": "Králova Lhota (Czechy)",
+        "zm_data": "3 maja 1793",
+        "zm_miejsce": "Čermín (Czermin)"
+      },
+      "ona": {
+        "imie": "Kateřina",
+        "nazwisko": "Jirsáková",
+        "ur": "1723",
+        "zm": "1785",
+        "fakty": [],
+        "uwaga": "Dane według drzewa na MyHeritage. Nazwisko panieńskie nieznane."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Johann (Jan)",
+          "opis": "1747–1826 (MyHeritage)",
+          "strona": "johann-i-anna-jirsak"
+        },
+        {
+          "imie": "Anna",
+          "opis": "1760–1792 (MyHeritage); pierwsza żona Jana Pospíšila, ślub 1776",
+          "strona": "jan-i-anna-marie"
         }
       ],
       "tresc": []
