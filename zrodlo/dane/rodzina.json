@@ -19,7 +19,11 @@
     "5": "Pokolenie 5",
     "6": "Pokolenie 6",
     "7": "Pokolenie 7",
-    "8": "Pokolenie 8"
+    "8": "Pokolenie 8",
+    "9": "Pokolenie 9",
+    "10": "Pokolenie 10",
+    "11": "Pokolenie 11",
+    "12": "Pokolenie 12"
   },
   "akty": {
     "reinhold-i-johanna-1907": {
@@ -1228,6 +1232,10 @@
           "imie": "Gustav",
           "strona": "gustav-i-lydia",
           "opis": "ur. 23 kwietnia 1931, Nowa Wola, zm. 4 lipca 2015, Bottrop; ślub w 1955 z Lydią Krüger"
+        },
+        {
+          "imie": "Adolf",
+          "opis": "ur. 18 kwietnia 1941, Nowa Wola"
         }
       ],
       "tresc": [
@@ -5020,7 +5028,8 @@
             "ewangelickie"
           ]
         ],
-        "ur_data": "18 maja 1866"
+        "ur_data": "18 maja 1866",
+        "zm_data": "listopad 1920"
       },
       "ona": {
         "imie": "Emilia",
@@ -5043,12 +5052,16 @@
             "Dawid"
           ]
         ],
-        "uwaga": "Rok urodzenia obliczony z wieku w akcie ślubu (21 lat). W październiku 1924 roku Emilia żyła, co podaje akt ślubu córki Olgi.",
-        "ur": "ok. 1879",
+        "uwaga": "W październiku 1924 roku Emilia żyła, co podaje akt ślubu córki Olgi. Dokładną datę urodzenia oraz datę i miejsce śmierci podaje wywód przodków Adolfa Schliefke.",
+        "ur": "1878",
         "ur_miejsce": "Anielin",
         "ojciec": "Karol Eichelt",
         "matka": "Dorota z d. Szaub",
-        "rodzice": "karol-i-dorota"
+        "rodzice": "karol-i-dorota",
+        "ur_data": "26 września 1878",
+        "zm": "1959",
+        "zm_data": "9 listopada 1959",
+        "zm_miejsce": "Springe"
       },
       "lista_dzieci": [
         {
@@ -5817,18 +5830,20 @@
             "ewangelickie"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu z 1874 roku i aktu ślubu córki Emilii z 1900 roku. Rok urodzenia obliczony z wieku w akcie z 1874 roku.",
-        "ur": "ok. 1837",
+        "uwaga": "Dane według aktu ślubu z 1874 roku i aktu ślubu córki Emilii z 1900 roku. Datę urodzenia i przybliżony rok śmierci podaje wywód przodków Adolfa Schliefke.",
+        "ur": "1837",
         "ur_miejsce": "Markówka",
         "ojciec": "Daniel Szaub",
         "matka": "Dorota z d. Bastian",
-        "rodzice": "daniel-i-dorota"
+        "rodzice": "daniel-i-dorota",
+        "ur_data": "2 lutego 1837",
+        "zm": "ok. 1907"
       },
       "lista_dzieci": [
         {
           "imie": "Emilia",
           "strona": "jan-i-emilia",
-          "opis": "ur. ok. 1879, Anielin; po mężu Dawid"
+          "opis": "ur. 26 września 1878, Anielin, zm. 9 listopada 1959, Springe; po mężu Dawid"
         }
       ],
       "tresc": [
@@ -5913,7 +5928,16 @@
             "rolnik"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu córki Doroty z 1874 roku. W 1874 roku już nie żył."
+        "uwaga": "Dane według aktu ślubu córki Doroty z 1874 roku. W 1874 roku już nie żył. Daty i miejsca urodzenia i śmierci oraz rodzice według wywodu przodków Adolfa Schliefke.",
+        "ur": "1794",
+        "ur_data": "7 sierpnia 1794",
+        "ur_miejsce": "Memmelshofen (Alzacja)",
+        "zm": "1857",
+        "zm_data": "28 lutego 1857",
+        "zm_miejsce": "Markówka",
+        "rodzice": "johann-martin-i-eva",
+        "ojciec": "Johann Martin Schaub",
+        "matka": "Eva Chatharina z d. Eckhardt"
       },
       "ona": {
         "imie": "Dorota",
@@ -5926,9 +5950,22 @@
           [
             "Nazwisko po mężu",
             "Szaub"
+          ],
+          [
+            "W wywodzie",
+            "Dorothea Luise Bastian"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu córki Doroty z 1874 roku."
+        "uwaga": "Dane według aktu ślubu córki Doroty z 1874 roku. Daty i miejsca urodzenia i śmierci oraz rodzice według wywodu przodków Adolfa Schliefke.",
+        "ur": "1802",
+        "ur_data": "20 listopada 1802",
+        "ur_miejsce": "Reimersweiler (Alzacja)",
+        "zm": "1888",
+        "zm_data": "6 października 1888",
+        "zm_miejsce": "Wymysław koło Pabianic",
+        "rodzice": "johann-philipp-i-marie-magdalena",
+        "ojciec": "Johann Philipp Bastian",
+        "matka": "Marie Magdalena z d. Hermann"
       },
       "lista_dzieci": [
         {
@@ -5938,10 +5975,1173 @@
         {
           "imie": "Dorota",
           "strona": "karol-i-dorota",
-          "opis": "ur. ok. 1837, Markówka; po mężu Weichert, potem Eichelt"
+          "opis": "ur. 2 lutego 1837, Markówka; po mężu Weichert, potem Eichelt"
         }
       ],
       "tresc": []
+    },
+    {
+      "id": "johann-martin-i-eva",
+      "pokolenie": 6,
+      "podtytul": "rodzice: Daniel Szaub",
+      "on": {
+        "imie": "Johann Martin",
+        "nazwisko": "Schaub",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1764",
+        "ur_data": "10 stycznia 1764",
+        "ur_miejsce": "Drachenbronn (Alzacja)",
+        "zm": "1850",
+        "zm_data": "30 września 1850",
+        "zm_miejsce": "Markówka",
+        "rodzice": "johann-jakob-i-maria-elisabetha",
+        "ojciec": "Johann Jakob Schaub",
+        "matka": "Maria Elisabetha z d. Arnoldt"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Daniel",
+          "opis": "1794–1857 (wywód przodków)",
+          "strona": "daniel-i-dorota"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Eva Chatharina",
+        "nazwisko": "Eckhardt",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Schaub"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1763",
+        "ur_data": "2 czerwca 1763",
+        "ur_miejsce": "Drachenbronn (Alzacja)",
+        "zm": "1829",
+        "zm_data": "27 września 1829",
+        "zm_miejsce": "Markówka",
+        "rodzice": "michael-i-christina-elisabetha",
+        "ojciec": "Michael Eckhardt",
+        "matka": "Christina Elisabetha z d. Kreutzer"
+      }
+    },
+    {
+      "id": "johann-jakob-i-maria-elisabetha",
+      "pokolenie": 7,
+      "podtytul": "rodzice: Johann Martin Schaub",
+      "on": {
+        "imie": "Johann Jakob",
+        "nazwisko": "Schaub",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1734",
+        "ur_data": "9 grudnia 1734",
+        "ur_miejsce": "Drachenbronn (Alzacja)",
+        "zm": "1814",
+        "zm_data": "29 czerwca 1814",
+        "zm_miejsce": "Drachenbronn (Alzacja)"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Johann Martin",
+          "opis": "1764–1850 (wywód przodków)",
+          "strona": "johann-martin-i-eva"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Maria Elisabetha",
+        "nazwisko": "Arnoldt",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Schaub"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1729",
+        "ur_data": "sierpień 1729",
+        "ur_miejsce": "Croettwiller (Alzacja)",
+        "zm": "1772",
+        "zm_data": "29 stycznia 1772",
+        "zm_miejsce": "Drachenbronn (Alzacja)"
+      }
+    },
+    {
+      "id": "michael-i-christina-elisabetha",
+      "pokolenie": 7,
+      "podtytul": "rodzice: Eva Chatharina Eckhardt",
+      "on": {
+        "imie": "Michael",
+        "nazwisko": "Eckhardt",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur_miejsce": "Drachenbronn (Alzacja)"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Eva Chatharina",
+          "opis": "1763–1829 (wywód przodków)",
+          "strona": "johann-martin-i-eva"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Christina Elisabetha",
+        "nazwisko": "Kreutzer",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Eckhardt"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1730",
+        "ur_data": "23 sierpnia 1730",
+        "ur_miejsce": "Lobsann (Alzacja)"
+      }
+    },
+    {
+      "id": "johann-philipp-i-marie-magdalena",
+      "pokolenie": 6,
+      "podtytul": "rodzice: Dorota Bastian",
+      "on": {
+        "imie": "Johann Philipp",
+        "nazwisko": "Bastian",
+        "fakty": [
+          [
+            "Ślub",
+            "23 lutego 1789, Oberbetschdorf (Alzacja)"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1765",
+        "ur_data": "23 listopada 1765",
+        "ur_miejsce": "Reimersweiler (Alzacja)",
+        "zm": "1826",
+        "zm_data": "8 marca 1826",
+        "zm_miejsce": "Markówka",
+        "rodzice": "philipp-i-maria-elisabeth",
+        "ojciec": "Philipp Bastian",
+        "matka": "Maria Elisabeth z d. Bruckner"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Dorota",
+          "opis": "1802–1888 (wywód przodków)",
+          "strona": "daniel-i-dorota"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Marie Magdalena",
+        "nazwisko": "Hermann",
+        "fakty": [
+          [
+            "Ślub",
+            "23 lutego 1789, Oberbetschdorf (Alzacja)"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Bastian"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1761",
+        "ur_data": "27 lipca 1761",
+        "ur_miejsce": "Kühlendorf (Alzacja)",
+        "zm": "1845",
+        "zm_data": "4 listopada 1845",
+        "zm_miejsce": "Markówka",
+        "rodzice": "andreas-i-maria-elisabeth",
+        "ojciec": "Andreas Hermann",
+        "matka": "Maria Elisabeth z d. Fuchs"
+      }
+    },
+    {
+      "id": "philipp-i-maria-elisabeth",
+      "pokolenie": 7,
+      "podtytul": "rodzice: Johann Philipp Bastian",
+      "on": {
+        "imie": "Philipp",
+        "nazwisko": "Bastian",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1727",
+        "ur_data": "16 stycznia 1727",
+        "ur_miejsce": "Reimersweiler (Alzacja)",
+        "zm": "1826 (?)",
+        "zm_data": "8 marca 1826 (?)",
+        "zm_miejsce": "Markówka",
+        "rodzice": "johann-theobald-i-anna-maria",
+        "ojciec": "Johann Theobald Bastian",
+        "matka": "Anna Maria z d. Gerwig"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Johann Philipp",
+          "opis": "1765–1826 (wywód przodków)",
+          "strona": "johann-philipp-i-marie-magdalena"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Maria Elisabeth",
+        "nazwisko": "Bruckner",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Bastian"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur_miejsce": "Betschdorf (Alzacja)",
+        "zm": "1833"
+      }
+    },
+    {
+      "id": "johann-theobald-i-anna-maria",
+      "pokolenie": 8,
+      "podtytul": "rodzice: Philipp Bastian",
+      "on": {
+        "imie": "Johann Theobald",
+        "nazwisko": "Bastian",
+        "fakty": [
+          [
+            "Ślub",
+            "10 maja 1718"
+          ],
+          [
+            "W wywodzie także",
+            "Hans Diebhold"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1693",
+        "ur_data": "10 sierpnia 1693",
+        "ur_miejsce": "Reimersweiler (Alzacja)",
+        "zm": "1754",
+        "zm_data": "8 września 1754",
+        "zm_miejsce": "Oberbetschdorf (Alzacja)",
+        "rodzice": "martin-i-anna",
+        "ojciec": "Martin Bastian",
+        "matka": "Anna z d. Herzog"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Philipp",
+          "opis": "1727–1826 (?) (wywód przodków)",
+          "strona": "philipp-i-maria-elisabeth"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Anna Maria",
+        "nazwisko": "Gerwig",
+        "fakty": [
+          [
+            "Ślub",
+            "10 maja 1718"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Bastian"
+          ],
+          [
+            "Później także",
+            "Cuntz"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1698",
+        "ur_data": "6 września 1698",
+        "ur_miejsce": "Oberbetschdorf (Alzacja)",
+        "zm": "1771",
+        "zm_data": "18 września 1771",
+        "zm_miejsce": "Betschdorf (Alzacja)",
+        "rodzice": "hans-jakob-i-anna",
+        "ojciec": "Johann Hans Jakob Gerwig",
+        "matka": "Anna z d. Mittelhäuser"
+      }
+    },
+    {
+      "id": "martin-i-anna",
+      "pokolenie": 9,
+      "podtytul": "rodzice: Johann Theobald Bastian",
+      "on": {
+        "imie": "Martin",
+        "nazwisko": "Bastian",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "ok. 1656",
+        "ur_miejsce": "Reimersweiler (Alzacja)",
+        "zm": "1709 (1717?)",
+        "zm_data": "12 września 1709 (lub 1717)",
+        "zm_miejsce": "Oberbetschdorf (Alzacja)",
+        "rodzice": "diephold-bastian",
+        "ojciec": "Diephold Bastian"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Johann Theobald",
+          "opis": "1693–1754 (wywód przodków)",
+          "strona": "johann-theobald-i-anna-maria"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Anna",
+        "nazwisko": "Herzog",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Bastian"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "ok. 1661",
+        "ur_miejsce": "Schwabweiler (Alzacja)",
+        "zm": "1706",
+        "zm_data": "16 marca 1706",
+        "zm_miejsce": "Oberbetschdorf (Alzacja)"
+      }
+    },
+    {
+      "id": "diephold-bastian",
+      "pokolenie": 10,
+      "podtytul": "ojciec: Martin Bastian",
+      "on": {
+        "imie": "Diephold",
+        "nazwisko": "Bastian",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "rodzice": "peter-bastian",
+        "ojciec": "Peter Bastian"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Martin",
+          "opis": "ok. 1656–1709 (1717?) (wywód przodków)",
+          "strona": "martin-i-anna"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      }
+    },
+    {
+      "id": "peter-bastian",
+      "pokolenie": 11,
+      "podtytul": "ojciec: Diephold Bastian",
+      "on": {
+        "imie": "Peter",
+        "nazwisko": "Bastian",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "zm": "1617",
+        "zm_data": "27 października 1617",
+        "zm_miejsce": "Betschdorf (Alzacja)",
+        "rodzice": "peter-bastian-starszy",
+        "ojciec": "Peter Bastian"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Diephold",
+          "opis": "(wywód przodków)",
+          "strona": "diephold-bastian"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      }
+    },
+    {
+      "id": "peter-bastian-starszy",
+      "pokolenie": 12,
+      "podtytul": "ojciec: Peter Bastian",
+      "on": {
+        "imie": "Peter",
+        "nazwisko": "Bastian",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "zm": "1564",
+        "zm_miejsce": "Betschdorf (Alzacja)"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Peter",
+          "opis": "zm. 1617 (wywód przodków)",
+          "strona": "peter-bastian"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      }
+    },
+    {
+      "id": "hans-jakob-i-anna",
+      "pokolenie": 9,
+      "podtytul": "rodzice: Anna Maria Gerwig",
+      "on": {
+        "imie": "Johann Hans Jakob",
+        "nazwisko": "Gerwig",
+        "fakty": [
+          [
+            "Zawód",
+            "krawiec"
+          ],
+          [
+            "Także zapis",
+            "Gerwich"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1668",
+        "ur_data": "6 grudnia 1668",
+        "ur_miejsce": "Betschdorf (Alzacja)",
+        "zm": "1735",
+        "zm_data": "22 marca 1735",
+        "zm_miejsce": "Betschdorf (Alzacja)",
+        "rodzice": "johann-jakob-i-maria-salomea",
+        "ojciec": "Johann Jakob Gerwig",
+        "matka": "Maria Salomea z d. Jery"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Anna Maria",
+          "opis": "1698–1771 (wywód przodków)",
+          "strona": "johann-theobald-i-anna-maria"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Anna",
+        "nazwisko": "Mittelhäuser",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Gerwig"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1670",
+        "ur_data": "6 lipca 1670",
+        "ur_miejsce": "Betschdorf (Alzacja)",
+        "zm": "1714",
+        "zm_data": "6 kwietnia 1714",
+        "zm_miejsce": "Oberbetschdorf (Alzacja)",
+        "rodzice": "georg-mittelhauser",
+        "ojciec": "Georg Mittelhäuser"
+      }
+    },
+    {
+      "id": "johann-jakob-i-maria-salomea",
+      "pokolenie": 10,
+      "podtytul": "rodzice: Johann Hans Jakob Gerwig",
+      "on": {
+        "imie": "Johann Jakob",
+        "nazwisko": "Gerwig",
+        "fakty": [
+          [
+            "Ślub",
+            "10 lutego 1668, Betschdorf (Alzacja)"
+          ],
+          [
+            "Zawód",
+            "krawiec"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1642",
+        "ur_data": "30 października 1642",
+        "ur_miejsce": "Schwabwiller (Alzacja)",
+        "zm": "1726",
+        "zm_data": "10 listopada 1726",
+        "zm_miejsce": "Betschdorf (Alzacja)"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Johann Hans Jakob",
+          "opis": "1668–1735 (wywód przodków)",
+          "strona": "hans-jakob-i-anna"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Maria Salomea",
+        "nazwisko": "Jery",
+        "fakty": [
+          [
+            "Ślub",
+            "10 lutego 1668, Betschdorf (Alzacja)"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Gerwig"
+          ],
+          [
+            "Także zapis",
+            "Jerg"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1645",
+        "ur_data": "19 czerwca 1645",
+        "ur_miejsce": "Oberbetschdorf (Alzacja)",
+        "zm": "1704",
+        "zm_data": "18 czerwca 1704",
+        "zm_miejsce": "Betschdorf (Alzacja)",
+        "rodzice": "jakob-jery",
+        "ojciec": "Jakob (Georg Jacob) Jery"
+      }
+    },
+    {
+      "id": "jakob-jery",
+      "pokolenie": 11,
+      "podtytul": "ojciec: Maria Salomea Jery",
+      "on": {
+        "imie": "Jakob (Georg Jacob)",
+        "nazwisko": "Jery",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "ok. 1625",
+        "ur_miejsce": "Oberbetschdorf (Alzacja)",
+        "zm": "1668",
+        "zm_data": "9 lutego 1668",
+        "zm_miejsce": "Oberbetschdorf (Alzacja)"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Maria Salomea",
+          "opis": "1645–1704 (wywód przodków)",
+          "strona": "johann-jakob-i-maria-salomea"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      }
+    },
+    {
+      "id": "georg-mittelhauser",
+      "pokolenie": 10,
+      "podtytul": "ojciec: Anna Mittelhäuser",
+      "on": {
+        "imie": "Georg",
+        "nazwisko": "Mittelhäuser",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "zm_miejsce": "Oberbetschdorf (Alzacja)"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Anna",
+          "opis": "1670–1714 (wywód przodków)",
+          "strona": "hans-jakob-i-anna"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      }
+    },
+    {
+      "id": "andreas-i-maria-elisabeth",
+      "pokolenie": 7,
+      "podtytul": "rodzice: Marie Magdalena Hermann",
+      "on": {
+        "imie": "Andreas",
+        "nazwisko": "Hermann",
+        "fakty": [
+          [
+            "Ślub",
+            "19 października 1745, Oberbetschdorf (Alzacja)"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1723",
+        "ur_data": "17 października 1723",
+        "ur_miejsce": "Kühlendorf (Alzacja)",
+        "zm": "1788",
+        "zm_data": "27 lipca 1788",
+        "zm_miejsce": "Kühlendorf (Alzacja)",
+        "rodzice": "lorentz-i-maria-elisabeth",
+        "ojciec": "Lorentz Hermann",
+        "matka": "Maria Elisabeth z d. Fatzinger"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Marie Magdalena",
+          "opis": "1761–1845 (wywód przodków)",
+          "strona": "johann-philipp-i-marie-magdalena"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Maria Elisabeth",
+        "nazwisko": "Fuchs",
+        "fakty": [
+          [
+            "Ślub",
+            "19 października 1745, Oberbetschdorf (Alzacja)"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Hermann"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1725",
+        "ur_data": "24 września 1725",
+        "ur_miejsce": "Kühlendorf (Alzacja)",
+        "rodzice": "christian-i-anna-katharina",
+        "ojciec": "Christian Fuchs",
+        "matka": "Anna Katharina z d. Jordi"
+      }
+    },
+    {
+      "id": "lorentz-i-maria-elisabeth",
+      "pokolenie": 8,
+      "podtytul": "rodzice: Andreas Hermann",
+      "on": {
+        "imie": "Lorentz",
+        "nazwisko": "Hermann",
+        "fakty": [
+          [
+            "Ślub",
+            "25 stycznia 1723, Betschdorf (Alzacja)"
+          ],
+          [
+            "Zawód",
+            "obywatel i rolnik w Kühlendorf"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1693",
+        "ur_data": "19 kwietnia 1693",
+        "ur_miejsce": "Reimersweiler (Alzacja)",
+        "zm": "1761",
+        "zm_data": "2 grudnia 1761",
+        "zm_miejsce": "Kühlendorf (Alzacja)",
+        "rodzice": "hans-jakob-i-veronika",
+        "ojciec": "Johann Hans Jakob Hermann",
+        "matka": "Veronika (Frona) z d. Saam"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Andreas",
+          "opis": "1723–1788 (wywód przodków)",
+          "strona": "andreas-i-maria-elisabeth"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Maria Elisabeth",
+        "nazwisko": "Fatzinger",
+        "fakty": [
+          [
+            "Ślub",
+            "25 stycznia 1723, Betschdorf (Alzacja)"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Hermann"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1702",
+        "ur_data": "8 stycznia 1702",
+        "ur_miejsce": "Betschdorf (Alzacja)",
+        "zm": "1776",
+        "zm_data": "1 maja 1776",
+        "zm_miejsce": "Betschdorf (Alzacja)",
+        "rodzice": "andreas-i-eva",
+        "ojciec": "Andreas Fatzinger",
+        "matka": "Eva z d. Frey"
+      }
+    },
+    {
+      "id": "hans-jakob-i-veronika",
+      "pokolenie": 9,
+      "podtytul": "rodzice: Lorentz Hermann",
+      "on": {
+        "imie": "Johann Hans Jakob",
+        "nazwisko": "Hermann",
+        "fakty": [
+          [
+            "Ślub",
+            "6 lutego 1671, Betschdorf (Alzacja)"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1658 (?)",
+        "ur_data": "22 października 1658 (?)",
+        "ur_miejsce": "Kühlendorf (Alzacja)",
+        "zm": "1722",
+        "zm_data": "23 października 1722",
+        "zm_miejsce": "Kühlendorf (Alzacja)",
+        "rodzice": "hans-hermann-1640",
+        "ojciec": "Hans Hermann"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Lorentz",
+          "opis": "1693–1761 (wywód przodków)",
+          "strona": "lorentz-i-maria-elisabeth"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Veronika (Frona)",
+        "nazwisko": "Saam",
+        "fakty": [
+          [
+            "Ślub",
+            "6 lutego 1671, Betschdorf (Alzacja)"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Hermann"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1652",
+        "ur_data": "29 marca 1652",
+        "ur_miejsce": "Kühlendorf (Alzacja)",
+        "zm": "1718",
+        "zm_data": "24 września 1718",
+        "zm_miejsce": "Kühlendorf (Alzacja)",
+        "rodzice": "ulrich-i-frona",
+        "ojciec": "Ulrich Saam",
+        "matka": "Frona"
+      }
+    },
+    {
+      "id": "hans-hermann-1640",
+      "pokolenie": 10,
+      "podtytul": "ojciec: Johann Hans Jakob Hermann",
+      "on": {
+        "imie": "Hans",
+        "nazwisko": "Hermann",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "ok. 1640",
+        "ur_miejsce": "Kühlendorf (Alzacja)"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Johann Hans Jakob",
+          "opis": "1658 (?)–1722 (wywód przodków)",
+          "strona": "hans-jakob-i-veronika"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      }
+    },
+    {
+      "id": "ulrich-i-frona",
+      "pokolenie": 10,
+      "podtytul": "rodzice: Veronika (Frona) Saam",
+      "on": {
+        "imie": "Ulrich",
+        "nazwisko": "Saam",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur_miejsce": "Derseebach (Szwajcaria)"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Veronika (Frona)",
+          "opis": "1652–1718 (wywód przodków)",
+          "strona": "hans-jakob-i-veronika"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Frona",
+        "nazwisko": "Saam",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Saam"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke. Nazwisko panieńskie niepewne (Saan?)."
+      }
+    },
+    {
+      "id": "andreas-i-eva",
+      "pokolenie": 9,
+      "podtytul": "rodzice: Maria Elisabeth Fatzinger",
+      "on": {
+        "imie": "Andreas",
+        "nazwisko": "Fatzinger",
+        "fakty": [
+          [
+            "Ślub",
+            "31 stycznia 1692, Betschdorf (Alzacja)"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1660",
+        "ur_data": "21 marca 1660",
+        "ur_miejsce": "Betschdorf (Alzacja)",
+        "zm": "1736",
+        "zm_data": "23 kwietnia 1736",
+        "zm_miejsce": "Betschdorf (Alzacja)",
+        "rodzice": "diephold-fatzinger",
+        "ojciec": "Diephold Fatzinger"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Maria Elisabeth",
+          "opis": "1702–1776 (wywód przodków)",
+          "strona": "lorentz-i-maria-elisabeth"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Eva",
+        "nazwisko": "Frey",
+        "fakty": [
+          [
+            "Ślub",
+            "31 stycznia 1692, Betschdorf (Alzacja)"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Fatzinger"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1669",
+        "ur_data": "21 marca 1669",
+        "zm": "1736",
+        "zm_data": "23 kwietnia 1736",
+        "zm_miejsce": "Betschdorf (Alzacja)",
+        "rodzice": "jorg-frey",
+        "ojciec": "Jörg Frey"
+      }
+    },
+    {
+      "id": "diephold-fatzinger",
+      "pokolenie": 10,
+      "podtytul": "ojciec: Andreas Fatzinger",
+      "on": {
+        "imie": "Diephold",
+        "nazwisko": "Fatzinger",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "ok. 1618",
+        "ur_miejsce": "Reimersweiler (Alzacja)",
+        "zm": "1692",
+        "zm_miejsce": "Reimersweiler (Alzacja)",
+        "rodzice": "klaus-fatzinger",
+        "ojciec": "Klaus Fatzinger"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Andreas",
+          "opis": "1660–1736 (wywód przodków)",
+          "strona": "andreas-i-eva"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      }
+    },
+    {
+      "id": "klaus-fatzinger",
+      "pokolenie": 11,
+      "podtytul": "ojciec: Diephold Fatzinger",
+      "on": {
+        "imie": "Klaus",
+        "nazwisko": "Fatzinger",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "ok. 1585"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Diephold",
+          "opis": "ok. 1618–1692 (wywód przodków)",
+          "strona": "diephold-fatzinger"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      }
+    },
+    {
+      "id": "jorg-frey",
+      "pokolenie": 10,
+      "podtytul": "ojciec: Eva Frey",
+      "on": {
+        "imie": "Jörg",
+        "nazwisko": "Frey",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "zm_data": "przed 31 stycznia 1692"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Eva",
+          "opis": "1669–1736 (wywód przodków)",
+          "strona": "andreas-i-eva"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      }
+    },
+    {
+      "id": "christian-i-anna-katharina",
+      "pokolenie": 8,
+      "podtytul": "rodzice: Maria Elisabeth Fuchs",
+      "on": {
+        "imie": "Christian",
+        "nazwisko": "Fuchs",
+        "fakty": [
+          [
+            "Zawód",
+            "obywatel i dworski mleczarz w Kühlendorf"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "ok. 1680",
+        "ur_miejsce": "Leiterweiler (Alzacja)",
+        "zm": "1738",
+        "zm_data": "26 marca 1738",
+        "zm_miejsce": "Kühlendorf (Alzacja)",
+        "rodzice": "hans-i-anna-fuchs",
+        "ojciec": "Hans Fuchs",
+        "matka": "Anna"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Maria Elisabeth",
+          "opis": "ur. 1725 (wywód przodków)",
+          "strona": "andreas-i-maria-elisabeth"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Anna Katharina",
+        "nazwisko": "Jordi",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Fuchs"
+          ],
+          [
+            "Także zapis",
+            "Jordy"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "1681",
+        "ur_data": "18 maja 1681",
+        "ur_miejsce": "Kühlendorf (Alzacja)",
+        "zm": "1748",
+        "zm_data": "3 czerwca 1748",
+        "zm_miejsce": "Kühlendorf (Alzacja)",
+        "rodzice": "georg-i-anna-katherina",
+        "ojciec": "Georg Jordi",
+        "matka": "Anna Katherina z d. Hermann"
+      }
+    },
+    {
+      "id": "hans-i-anna-fuchs",
+      "pokolenie": 9,
+      "podtytul": "rodzice: Christian Fuchs",
+      "on": {
+        "imie": "Hans",
+        "nazwisko": "Fuchs",
+        "fakty": [
+          [
+            "Zawód",
+            "komornik (Hintersasse) w Leiterweiler"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "ok. 1645",
+        "zm_miejsce": "Leiterweiler (Alzacja)"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Christian",
+          "opis": "ok. 1680–1738 (wywód przodków)",
+          "strona": "christian-i-anna-katharina"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Anna",
+        "nazwisko": "Fuchs",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke. Nazwisko panieńskie nieznane."
+      }
+    },
+    {
+      "id": "georg-i-anna-katherina",
+      "pokolenie": 9,
+      "podtytul": "rodzice: Anna Katharina Jordi",
+      "on": {
+        "imie": "Georg",
+        "nazwisko": "Jordi",
+        "fakty": [
+          [
+            "Ślub",
+            "18 października 1680, Betschdorf (Alzacja)"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "ok. 1657",
+        "ur_miejsce": "Kühlendorf (Alzacja)",
+        "zm": "1723",
+        "zm_data": "16 lipca 1723",
+        "zm_miejsce": "Betschdorf (Alzacja)",
+        "rodzice": "georg-i-magdalena",
+        "ojciec": "Georg Jordi",
+        "matka": "Magdalena z d. Moor"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Anna Katharina",
+          "opis": "1681–1748 (wywód przodków)",
+          "strona": "christian-i-anna-katharina"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Anna Katherina",
+        "nazwisko": "Hermann",
+        "fakty": [
+          [
+            "Ślub",
+            "18 października 1680, Betschdorf (Alzacja)"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Jordi"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "ok. 1660",
+        "zm": "1689",
+        "zm_data": "6 października 1689",
+        "zm_miejsce": "Kühlendorf (Alzacja)",
+        "rodzice": "hans-hermann",
+        "ojciec": "Hans Hermann"
+      }
+    },
+    {
+      "id": "georg-i-magdalena",
+      "pokolenie": 10,
+      "podtytul": "rodzice: Georg Jordi",
+      "on": {
+        "imie": "Georg",
+        "nazwisko": "Jordi",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "ok. 1635",
+        "zm": "1685",
+        "zm_miejsce": "Kühlendorf (Alzacja) (?)"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Georg",
+          "opis": "ok. 1657–1723 (wywód przodków)",
+          "strona": "georg-i-anna-katherina"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "Magdalena",
+        "nazwisko": "Moor",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Jordi"
+          ]
+        ],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "ur": "ok. 1638",
+        "zm": "1681"
+      }
+    },
+    {
+      "id": "hans-hermann",
+      "pokolenie": 10,
+      "podtytul": "ojciec: Anna Katherina Hermann",
+      "on": {
+        "imie": "Hans",
+        "nazwisko": "Hermann",
+        "fakty": [],
+        "uwaga": "Dane według wywodu przodków Adolfa Schliefke."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Anna Katherina",
+          "opis": "ok. 1660–1689 (wywód przodków)",
+          "strona": "georg-i-anna-katherina"
+        }
+      ],
+      "tresc": [],
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      }
     },
     {
       "id": "jan-i-rozalia",
