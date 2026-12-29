@@ -663,6 +663,15 @@
         "Działo się w mieście Bełchatowie dnia dwudziestego ósmego Października, tysiąc ośmset sześćdziesiątego czwartego roku o godzinie dziesiątej rano. Stawili się Krystyan Kwast ojciec zmarłego lat pięćdziesiąt dwa i Krzysztof Schummelpfennig lat sześćdziesiąt pięć mający Gospodarze ze Stoków i oświadczyli, iż dnia wczorajszego o godzinie trzeciej po południu umarł w Stokach Wilhelm Kwast kawaler lat dwadzieścia siedm mający syn Krystyana i Luizy Tumm małżonków Kwast przy rodzicach zostający. Po przekonaniu się o zejściu Wilhelma Kwast akt ten stawającym przeczytany przez Nas podpisany został. Stawający nie piszą.",
         "X. Gustaw Ludwik Schwarz, Pastor Urzęd. Stan. Cywil."
       ]
+    },
+    "krystian-kwast-1809": {
+      "jezyk": "polski",
+      "oryginal": [
+        "68. Kolonia Konopnicka Kaleń.",
+        "Roku tysiąc ośmsetnego dziewiątego, dnia siedmnastego Miesiąca Sierpnia o godzinie dziesiątey przed Południem. Przed Nami Proboszczem Rawskim sprawuiącym obowiązki Urzędnika Stanu Cywilnego Gminy Wieyskiey Rawskiey Powiatu Rawskiego w Departamencie Warszawskim stawił się Jan Jerzy Kwast liczący lat dwadzieścia cztery, gospodarz w kolonii Kaleń zamieszkały, i okazał Nam dziecię płci męzkiey które urodziło się w Domu iego pod Numerem siedmnastym na dniu piętnastym Miesiąca Sierpnia roku bieżącego o godzinie czwartey zrana, oświadczaiąc iż iest spłodzone z niego i Doroty Elżbiety Klemowney (?) ośmnaście lat maiącey iego małżonki, i że życzeniem iego iest nadać mu Imie Krystyan. Po uczynieniu powyższego oświadczenia i okazaniu dziecięcia w przytomności Krysztofa Reich, liczącego lat dwadzieścia cztery, i Gottlob Titche (?) liczącego lat dwadzieścia dwa obydwoch gospodarzy w kolonii Kaleń zamieszkałych. Ninieyszy akt urodzenia po przeczytaniu onego stawaiącym przez Nas podpisany, Oyciec i obydway Świadkowie pisać nieumieią.",
+        "Xiądz Dyonizy Warchałowski Proboszcz Rawski sprawuiący obowiązki Urzędnika Stanu Cywilnego"
+      ],
+      "uwaga": "(?) oznacza niepewny odczyt nazwiska."
     }
   },
   "pary": [
@@ -2555,7 +2564,7 @@
       "on": {
         "imie": "Krystian",
         "nazwisko": "Kwast",
-        "ur": "ok. 1809",
+        "ur": "1809",
         "fakty": [
           [
             "Zawód",
@@ -2570,7 +2579,12 @@
             "Krystyan, Krystian"
           ]
         ],
-        "uwaga": "Rok urodzenia obliczony z wieku w aktach urodzenia dzieci (wychodzi od 1807 do 1812)."
+        "uwaga": "Data i miejsce urodzenia według aktu urodzenia.",
+        "ur_data": "15 sierpnia 1809",
+        "ur_miejsce": "Kaleń (kolonia Konopnicka), powiat rawski",
+        "ojciec": "Jan Jerzy Kwast",
+        "matka": "Dorota Elżbieta z d. Klem (?)",
+        "rodzice": "jan-jerzy-i-dorota-elzbieta"
       },
       "ona": {
         "imie": "Luiza",
@@ -2616,6 +2630,32 @@
         }
       ],
       "tresc": [
+        {
+          "tytul": "Dzieciństwo",
+          "lata": "1809",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Krystiana",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/krystian-kwast-akt-urodzenia-1809.jpg",
+                    "podpis": "Akt urodzenia Krystiana, nr 68: dół lewej strony i góra prawej",
+                    "zrodlo": "Urząd stanu cywilnego przy parafii w Rawie, akt nr 68/1809",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=XIeCGK4zxEj7f06iO_Eao6MCUWLaOtBwbPkSzxwABfAaJ5TJXyDBZ6Ub_zhEKd6y49Mc7jWSxlGbnRpLwhuv9A,,&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=068-069.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Krystian urodził się 15 sierpnia 1809 roku o czwartej rano w domu pod numerem 17 w kolonii Kaleń koło Rawy. Dwa dni później ojciec, Jan Jerzy Kwast, gospodarz, lat 24, zgłosił go u proboszcza rawskiego. Matka, Dorota Elżbieta, miała 18 lat."
+                },
+                {
+                  "akt": "krystian-kwast-1809"
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Akta dzieci",
           "lata": "1832–1864",
@@ -2791,6 +2831,51 @@
           ]
         }
       ]
+    },
+    {
+      "id": "jan-jerzy-i-dorota-elzbieta",
+      "pokolenie": 5,
+      "podtytul": "rodzice Krystiana Kwasta",
+      "on": {
+        "imie": "Jan Jerzy",
+        "nazwisko": "Kwast",
+        "ur": "ok. 1785",
+        "fakty": [
+          [
+            "Zawód",
+            "gospodarz"
+          ],
+          [
+            "Mieszkał",
+            "Kaleń (kolonia Konopnicka), 1809"
+          ]
+        ],
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia syna (24 lata)."
+      },
+      "ona": {
+        "imie": "Dorota Elżbieta",
+        "nazwisko": "Klem",
+        "ur": "ok. 1791",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Kwast"
+          ],
+          [
+            "W akcie z 1809",
+            "Klemowney (?)"
+          ]
+        ],
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie urodzenia syna (18 lat). Odczyt nazwiska panieńskiego jest niepewny."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Krystian",
+          "opis": "ur. 15 sierpnia 1809, Kaleń",
+          "strona": "krystian-i-luiza"
+        }
+      ],
+      "tresc": []
     },
     {
       "id": "leopold-henryk-i-elzbieta",
