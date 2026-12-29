@@ -168,7 +168,7 @@ bindFilter("f-linia",v=>linia=v);bindFilter("f-gen",v=>gen=v);
 const z=document.getElementById("zooms");
 z.innerHTML=`<div class="zrow" role="group" aria-label="Przybliż"><button class="chip" data-z="near">Łódzkie</button>`+
   Object.keys(REGIONY).map(r=>`<button class="chip" data-z="${r}">${REGIONY[r].n}</button>`).join("")+`<button class="chip" data-z="all">Cała mapa</button></div>`;
-for(const b of z.querySelectorAll("[data-z]")) b.addEventListener("click",()=>{const r=b.dataset.z;animateTo(r==="all"?CALOSC:r==="near"?HOME:box(MIEJSCA.filter(m=>m.reg===r),20),r)});
+for(const b of z.querySelectorAll("[data-z]")) b.addEventListener("click",()=>{const r=b.dataset.z;animateTo(r==="all"?CALOSC:r==="near"?HOME:box(MIEJSCA.filter(m=>m.reg===r),REGIONY[r].min||20),r)});
 addEventListener("resize",draw);
 renderPanel();draw();
 })();

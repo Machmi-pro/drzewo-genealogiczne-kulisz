@@ -16,6 +16,12 @@
       "n": "Alzacja",
       "k": "Alzacja",
       "daleko": true
+    },
+    "cz": {
+      "n": "Czechy",
+      "k": "Czechy",
+      "daleko": true,
+      "min": 170
     }
   },
   "miejsca": [
@@ -321,8 +327,18 @@
       "n": "Trząs",
       "kod": "9F3X76QM+HP",
       "reg": "belch",
-      "s": "",
+      "s": "dawniej Deutschland (Dejtszland), w aktach Daichland",
       "e": [
+        [
+          "Jan Schliefke",
+          "jan-i-rozalia",
+          "mieszkał tu w 1872"
+        ],
+        [
+          "Martin Schliefke",
+          "martin-i-karoline",
+          "urodzony w 1872"
+        ],
         [
           "Martin Schliefke",
           "martin-i-karoline",
@@ -968,7 +984,7 @@
       "id": "kralova-lhota",
       "n": "Králova Lhota",
       "kod": "9F2Q7XVX+RG",
-      "reg": null,
+      "reg": "cz",
       "s": "Czechy",
       "e": [
         [
@@ -982,7 +998,7 @@
       "id": "sovolusky",
       "n": "Sovolusky",
       "kod": "8FXQXG9P+MV",
-      "reg": null,
+      "reg": "cz",
       "s": "okręg Pardubice, Czechy",
       "e": [
         [
@@ -1117,7 +1133,7 @@
       "n": "Łódź",
       "kod": "9F3XQF54+P9",
       "reg": null,
-      "s": "",
+      "s": "z dzielnicą Grabieniec",
       "e": [
         [
           "Irma Kulisz",
@@ -1138,6 +1154,11 @@
           "Reinhold Kulisz",
           "michal-i-wilhelmina",
           "mieszkał tu w 1930"
+        ],
+        [
+          "Krystian Kwast i Luiza",
+          "krystian-i-luiza",
+          "mieszkali w Grabieńcu w latach 1832–1837"
         ]
       ]
     },
@@ -1318,6 +1339,44 @@
           "Wojciech Dawid i Marianna Goślik",
           "wojciech-i-marianna",
           "ślub w 1861"
+        ]
+      ]
+    },
+    {
+      "id": "kalen",
+      "n": "Kaleń",
+      "kod": "9G32PG2J+X6",
+      "reg": null,
+      "s": "kolonia Konopnicka, powiat rawski",
+      "e": [
+        [
+          "Gottlieb Kwast i Krystyna",
+          "gottlieb-i-krystyna",
+          "mieszkali tu; Gottlieb zmarł w 1810"
+        ],
+        [
+          "Jan Jerzy Kwast i Dorota Elżbieta Klemke",
+          "jan-jerzy-i-dorota-elzbieta",
+          "mieszkali tu w 1809"
+        ],
+        [
+          "Krystian Kwast",
+          "krystian-i-luiza",
+          "urodzony w 1809"
+        ]
+      ]
+    },
+    {
+      "id": "grabica",
+      "n": "Grabica",
+      "kod": "9F3XFGHJ+X9",
+      "reg": null,
+      "s": "",
+      "e": [
+        [
+          "Ignacy Zaborowski",
+          "janina-mieczyslawa-kulisz",
+          "urodzony w 1906"
         ]
       ]
     }
