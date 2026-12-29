@@ -963,6 +963,78 @@
           "komornik (Hintersasse) w Leiterweiler"
         ]
       ]
+    },
+    {
+      "id": "kralova-lhota",
+      "n": "Králova Lhota",
+      "kod": "9F2Q7XVX+RG",
+      "reg": null,
+      "s": "Czechy",
+      "e": [
+        [
+          "Václav Jirsák",
+          "vaclav-i-katerina",
+          "urodzony w 1715"
+        ]
+      ]
+    },
+    {
+      "id": "sovolusky",
+      "n": "Sovolusky",
+      "kod": "8FXQXG9P+MV",
+      "reg": null,
+      "s": "okręg Pardubice, Czechy",
+      "e": [
+        [
+          "Jan Pospíšil",
+          "jan-i-anna",
+          "urodzony w 1711"
+        ]
+      ]
+    },
+    {
+      "id": "czermin",
+      "n": "Czermin",
+      "kod": "9F3V8VJ5+W2",
+      "reg": null,
+      "s": "Čermín, kolonia czeskich braci",
+      "e": [
+        [
+          "Václav Jirsák",
+          "vaclav-i-katerina",
+          "zmarł w 1793"
+        ],
+        [
+          "Jan Jersak",
+          "jan-i-anna-jersak",
+          "urodzony w 1770"
+        ],
+        [
+          "Jan Pospíšil",
+          "jan-i-anna-marie",
+          "sołtys kolonii w 1802"
+        ],
+        [
+          "Katarzyna Pospíšil",
+          "jan-i-anna-marie",
+          "urodzona w 1802",
+          "r"
+        ]
+      ]
+    },
+    {
+      "id": "grodziec",
+      "n": "Grodziec",
+      "kod": "9F2WP73J+X2",
+      "reg": null,
+      "s": "Fridrichův Hradec",
+      "e": [
+        [
+          "Johann (Jan) Jirsak",
+          "johann-i-anna-jirsak",
+          "urodzony w 1747"
+        ]
+      ]
     }
   ]
 }
