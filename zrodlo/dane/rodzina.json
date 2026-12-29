@@ -639,6 +639,30 @@
         "X. Lembke, Pastor Bełchatowski"
       ],
       "uwaga": "(?) oznacza niepewny odczyt nazwiska."
+    },
+    "zgon-anna-karolina-1836": {
+      "jezyk": "polski",
+      "oryginal": [
+        "72. Grabieniec.",
+        "Działo się w Zgierzu, dnia czwartego Sierpnia, tysiąc ośmset trzydziestego szóstego roku, o godzinie drugiej po południu. Stawili się Krystyan Kwast, lat dwadzieścia ośm i Jan Rentz, lat trzydzieści pięć mający, obadwaj rolnicy z Grabieńca i oświadczyli: że w dniu wczorajszym, o godzinie siódmej wieczorem umarła w Grabieńcu Anna Karolina, córka stawającego Krystyana Kwast i Luizy z Tomów jego małżonki, cztery lata mająca, w Grabieńcu urodzona. Po przekonaniu się naocznie o zejściu Anny Karoliny Kwast, Akt ten stawającym przeczytany został, którzy pisać nie umieją.",
+        "A. H. Bando, Pastor"
+      ]
+    },
+    "zgon-anna-justyna-1840": {
+      "jezyk": "polski",
+      "oryginal": [
+        "No 57. Kwast Anna Justina.",
+        "Działo się we wsi i Gminie Zelowie Obwodzie Sieradzkim Gubernii Kaliskiej dnia ósmego / dwudziestego Sierpnia tysiąc ośmset czterdziestego roku o godzinie siódmej zrana. Stawili się Krystian Kwast, okupnik, lat trzydzieści ieden, i Jerzy Szefler, okupnik, lat trzydzieści ieden liczący, w kolonii Erywangrodzie Gminie Dłutowskiej zamieszkali i oświadczyli, że w dniu wczorajszym o godzinie trzeciej z południa umarła w kolonii Erywangrodzie Anna Justina Kwast tamże zamieszkała, dziecię dni pięć liczące, córka wyżej wymienionego Krystiana Kwasta, okupnika i iego małżonki Luizy z Tumow tamże zamieszkałych. Po przekonaniu się naocznie o zejściu Anny Justiny Kwast akt ten stawaiącym przeczytany został. Obadwaj stawaiący pisać nie umieią.",
+        "X. Jan Mozes, Pasterz Parafii Ewangelickiej Zelowskiej."
+      ]
+    },
+    "zgon-wilhelm-1864": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Nro 103. Stoki.",
+        "Działo się w mieście Bełchatowie dnia dwudziestego ósmego Października, tysiąc ośmset sześćdziesiątego czwartego roku o godzinie dziesiątej rano. Stawili się Krystyan Kwast ojciec zmarłego lat pięćdziesiąt dwa i Krzysztof Schummelpfennig lat sześćdziesiąt pięć mający Gospodarze ze Stoków i oświadczyli, iż dnia wczorajszego o godzinie trzeciej po południu umarł w Stokach Wilhelm Kwast kawaler lat dwadzieścia siedm mający syn Krystyana i Luizy Tumm małżonków Kwast przy rodzicach zostający. Po przekonaniu się o zejściu Wilhelma Kwast akt ten stawającym przeczytany przez Nas podpisany został. Stawający nie piszą.",
+        "X. Gustaw Ludwik Schwarz, Pastor Urzęd. Stan. Cywil."
+      ]
     }
   },
   "pary": [
@@ -2571,15 +2595,15 @@
       "lista_dzieci": [
         {
           "imie": "Anna Karolina",
-          "opis": "ur. 29 czerwca 1832, Grabieniec, zm. 1836 (Geneteka)"
+          "opis": "ur. 29 czerwca 1832, Grabieniec, zm. 3 sierpnia 1836, Grabieniec"
         },
         {
           "imie": "Wilhelm",
-          "opis": "ur. 16 lutego 1837, Grabieniec, zm. 1864 (Geneteka)"
+          "opis": "ur. 16 lutego 1837, Grabieniec, zm. 27 października 1864, Stoki"
         },
         {
           "imie": "Anna Justyna",
-          "opis": "ur. 14 sierpnia 1840, Erywangród, zm. 1840 (Geneteka)"
+          "opis": "ur. 14 sierpnia 1840, Erywangród, zm. 19 sierpnia 1840, Erywangród"
         },
         {
           "imie": "Ludwik",
@@ -2593,8 +2617,8 @@
       ],
       "tresc": [
         {
-          "tytul": "Akta urodzenia dzieci",
-          "lata": "1832–1847",
+          "tytul": "Akta dzieci",
+          "lata": "1832–1864",
           "historie": [
             {
               "tytul": "Akt urodzenia Anny Karoliny",
@@ -2613,6 +2637,26 @@
                 },
                 {
                   "akt": "anna-karolina-1832"
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Anny Karoliny",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/anna-karolina-kwast-akt-zgonu-1836.jpg",
+                    "podpis": "Akt zgonu Anny Karoliny, w języku polskim",
+                    "zrodlo": "Parafia ewangelicka Zgierz, akt nr 72/1836",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=TCprJyGZpRAGtT6VnEAmnpUZI4t7dk_BF6BjsnpIvPlomrIMcLYPa77zqxgOMkTJ&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=069-072.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Anna Karolina zmarła w Grabieńcu 3 sierpnia 1836 roku o siódmej wieczorem, mając cztery lata. Zgon zgłosili jej ojciec i Jan Rentz, obaj rolnicy z Grabieńca."
+                },
+                {
+                  "akt": "zgon-anna-karolina-1836"
                 }
               ]
             },
@@ -2666,6 +2710,26 @@
               ]
             },
             {
+              "tytul": "Akt zgonu Anny Justyny",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/anna-justyna-kwast-akt-zgonu-1840.jpg",
+                    "podpis": "Akt zgonu Anny Justyny, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-reformowana Zelów, akt nr 57/1840",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=tUNjv3Mhs77U5F-wpSD6X84zWMJ-kJ8LuAEjWbU9PeBVFCZ8VJFhKF6mFwwiH-xi&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=057-063.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Anna Justyna zmarła w kolonii Erywangród 19 sierpnia 1840 roku (7 sierpnia starego stylu) o trzeciej po południu, pięć dni po urodzeniu."
+                },
+                {
+                  "akt": "zgon-anna-justyna-1840"
+                }
+              ]
+            },
+            {
               "tytul": "Akt urodzenia Ludwika",
               "elementy": [
                 {
@@ -2701,6 +2765,26 @@
                 },
                 {
                   "akt": "wilhelmina-1847"
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Wilhelma",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/wilhelm-kwast-akt-zgonu-1864.jpg",
+                    "podpis": "Akt zgonu Wilhelma, w języku polskim",
+                    "zrodlo": "Parafia ewangelicko-augsburska Bełchatów, akt nr 103/1864",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=VXM3KANfG439tu-bPCGFTc9tmp6rpsIA9fAMp3BtrjHSu6A8l8t99BG_IvJ4RGQ0ozq8FMZWXew7lBycZMK5fQ,,&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=101-104.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Wilhelm zmarł w Stokach 27 października 1864 roku o trzeciej po południu jako kawaler, w wieku 27 lat. Mieszkał przy rodzicach."
+                },
+                {
+                  "akt": "zgon-wilhelm-1864"
                 }
               ]
             }
