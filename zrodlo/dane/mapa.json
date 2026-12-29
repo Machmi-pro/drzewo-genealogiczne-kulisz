@@ -1082,6 +1082,244 @@
           "metryka z tutejszego kościoła (prawdopodobnie)"
         ]
       ]
+    },
+    {
+      "id": "fulki",
+      "n": "Fułki",
+      "kod": "9F3XR2VR+65",
+      "reg": "podd",
+      "s": "Olędry (Holendry) Fułkowskie",
+      "e": [
+        [
+          "Georg Kulisz i Marianna Szulc",
+          "georg-i-marianna",
+          "mieszkali tu w 1809 i 1810"
+        ],
+        [
+          "Krystian Kulisz",
+          "krystian-i-anna-elzbieta",
+          "urodzony w 1810"
+        ],
+        [
+          "Anna Elżbieta Kruschel",
+          "krystian-i-anna-elzbieta",
+          "urodzona w 1817"
+        ],
+        [
+          "Wojciech Szulc i Regina Klaus",
+          "wojciech-i-regina",
+          "mieszkali tu w 1809"
+        ]
+      ]
+    },
+    {
+      "id": "lodz",
+      "n": "Łódź",
+      "kod": "9F3XQF54+P9",
+      "reg": null,
+      "s": "",
+      "e": [
+        [
+          "Irma Kulisz",
+          "zenon-i-irma",
+          "zmarła w 2004"
+        ],
+        [
+          "Janina Mieczysława Zaborowska",
+          "janina-mieczyslawa-kulisz",
+          "pochowana przy ul. Ogrodowej"
+        ],
+        [
+          "Karol Eichelt",
+          "karol-i-dorota",
+          "mieszkał tu w 1874"
+        ],
+        [
+          "Reinhold Kulisz",
+          "michal-i-wilhelmina",
+          "mieszkał tu w 1930"
+        ]
+      ]
+    },
+    {
+      "id": "rawa",
+      "n": "Rawa Mazowiecka",
+      "kod": "9G32Q784+FF",
+      "reg": null,
+      "s": "parafia i urząd stanu cywilnego",
+      "e": [
+        [
+          "Jan Jerzy Kwast i Dorota Elżbieta Klemke",
+          "jan-jerzy-i-dorota-elzbieta",
+          "ślub w 1808"
+        ],
+        [
+          "Krystian Kwast",
+          "krystian-i-luiza",
+          "akt urodzenia z 1809"
+        ]
+      ]
+    },
+    {
+      "id": "warszawa",
+      "n": "Warszawa",
+      "kod": "9G4362H6+VV",
+      "reg": null,
+      "s": "cmentarz ewangelicko-reformowany",
+      "e": [
+        [
+          "Wilhelm Gąsiorowski",
+          "jozef-i-elzbieta",
+          "grób rodzinny"
+        ]
+      ]
+    },
+    {
+      "id": "markowka",
+      "n": "Markówka",
+      "kod": "9F3XM64P+G2",
+      "reg": "lask",
+      "s": "kolonia",
+      "e": [
+        [
+          "Johann Martin Schaub i Eva Chatharina Eckhardt",
+          "johann-martin-i-eva",
+          "tu zmarli"
+        ],
+        [
+          "Johann Philipp Bastian i Marie Magdalena Hermann",
+          "johann-philipp-i-marie-magdalena",
+          "tu zmarli"
+        ],
+        [
+          "Daniel Szaub",
+          "daniel-i-dorota",
+          "zmarł w 1857"
+        ],
+        [
+          "Dorota Szaub",
+          "karol-i-dorota",
+          "tu urodzona"
+        ]
+      ]
+    },
+    {
+      "id": "maly-tabor",
+      "n": "Mały Tabor",
+      "kod": "9F3V8V78+4H",
+      "reg": null,
+      "s": "Klein Friedrichs Tabor",
+      "e": [
+        [
+          "Jan Pospíšil (ur. 1711)",
+          "jan-i-anna",
+          "zmarł w 1777"
+        ],
+        [
+          "Jan Pospíšil i Anna Jirsáková",
+          "jan-i-anna-marie",
+          "ślub w 1776"
+        ],
+        [
+          "Václav Jirsák",
+          "vaclav-i-katerina",
+          "starszy wsi w 1776"
+        ]
+      ]
+    },
+    {
+      "id": "lubowo",
+      "n": "Lubowo",
+      "kod": "9F4RP755+RF",
+      "reg": null,
+      "s": "koło Wronek",
+      "e": [
+        [
+          "Krystian Kulisz i Anna Dorota Sidow",
+          "krystian-i-anna-dorota",
+          "mieszkali tu; Krystian zmarł w 1803"
+        ],
+        [
+          "Georg Kulisz",
+          "georg-i-marianna",
+          "pochodził stąd"
+        ]
+      ]
+    },
+    {
+      "id": "drzewociny",
+      "n": "Drzewociny",
+      "kod": "9F3XH73Q+7V",
+      "reg": "lask",
+      "s": "prawdopodobnie dawna kolonia Erywangród",
+      "e": [
+        [
+          "Krystian Kwast",
+          "krystian-i-luiza",
+          "mieszkał w Erywangrodzie w 1840"
+        ]
+      ]
+    },
+    {
+      "id": "wola-laska",
+      "n": "Wola Łaska",
+      "kod": "9F3XH5M4+3H",
+      "reg": "lask",
+      "s": "",
+      "e": [
+        [
+          "Wojciech Dawid i Marianna Goślik",
+          "wojciech-i-marianna",
+          "mieszkali tu; córki urodzone w 1861 i 1862"
+        ]
+      ]
+    },
+    {
+      "id": "buczkowska-wola",
+      "n": "Buczkowska Wola",
+      "kod": "9F3XG49W+Q2",
+      "reg": "belch",
+      "s": "",
+      "e": [
+        [
+          "Julian Frezewitte",
+          "julian-i-amalia",
+          "mieszkał tu w 1879"
+        ],
+        [
+          "Leopold Henryk Frezewitte",
+          "leopold-henryk-i-elzbieta",
+          "mieszkał tu"
+        ]
+      ]
+    },
+    {
+      "id": "sternalice",
+      "n": "Sternalice",
+      "kod": "9F2WXH99+W2",
+      "reg": null,
+      "s": "powiat oleski",
+      "e": [
+        [
+          "Wojciech Dawid",
+          "wojciech-i-marianna",
+          "urodzony w 1828"
+        ]
+      ]
+    },
+    {
+      "id": "wielun",
+      "n": "Wieluń",
+      "kod": "9F3W6H99+CH",
+      "reg": null,
+      "s": "parafia ewangelicka",
+      "e": [
+        [
+          "Wojciech Dawid i Marianna Goślik",
+          "wojciech-i-marianna",
+          "ślub w 1861"
+        ]
+      ]
     }
   ]
 }
