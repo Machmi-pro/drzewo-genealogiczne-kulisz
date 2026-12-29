@@ -686,9 +686,10 @@
       "jezyk": "polski",
       "oryginal": [
         "Roku tysiąc ośmsetnego osmego Dnia siódmego Miesiąca Października; Przed nami Proboszczem Rawskim, sprawuiącym obowiązki Urzędnika Stanu Cywilnego, Gminy Wieyskiey Rawskiey, Powiatu Rawskiego, w Departamencie Warszawskim, stawili się Jan Jerzy Kwast maiący podług złożoney przed Nami Metryki wyiętey z Xiąg Kościoła Ostrowskiego w Departamencie Poznańskim leżącego, lat dwadzieścia dwa, własne Gospodarstwo w Kolonij Kaleń utrzymuiący, w Assystencyi Oyca swego Gottlieba Kwast i Matki Krystyny z Pahlów (?) także na Gospodarstwie w wspomnioney Kolonij osiadłych, tudzież Panna Dorota Elżbieta Klemke dowodząca złożoną Metryką wyiętą z Xiąg Kościoła Polski-Grätz zwanego, iż zaczęła rok siedmnasty wieku swego, która w Domu Rodzicielskim zostaie, w Assystencyi Oyczyma swego i Matki Anny Doroty z Pohlów (?) (Oyczym zowie się Krystyan Richter) Gospodarz także w Kolonij Kaleń.",
-        "Strony stawaiące żądaią abyśmy do ułożonego między niemi obchodu Małżeństwa przystąpili, którego zapowiedzi uczynione były przede Drzwiami naszego Domu Gminnego, to iest pierwsza Dnia osmnastego Miesiąca Września, a druga Dnia dwudziestego piątego tegoż Miesiąca, roku bieżącego o godzinie iedenastey przed Południem. Gdy o żadnym tamowaniu rzeczonego Małżeństwa uwiadomieni nie zostaliśmy, a Rodzice ninieyszym na obchód Małżeństwa zezwalaią; przychylaiąc się zatem do żądania Stron, po przeczytaniu wszystkich wyżey wspomnionych papierów i Działu szóstego w Tytule Kodexu Napoleona o Małżeństwie, zapytaliśmy się przyszłego Małżonka i przyszłey małżonki, czyli chcą połączyć się z sobą związkiem Małżeńskim? na co gdy[…]"
+        "Strony stawaiące żądaią abyśmy do ułożonego między niemi obchodu Małżeństwa przystąpili, którego zapowiedzi uczynione były przede Drzwiami naszego Domu Gminnego, to iest pierwsza Dnia osmnastego Miesiąca Września, a druga Dnia dwudziestego piątego tegoż Miesiąca, roku bieżącego o godzinie iedenastey przed Południem. Gdy o żadnym tamowaniu rzeczonego Małżeństwa uwiadomieni nie zostaliśmy, a Rodzice ninieyszym na obchód Małżeństwa zezwalaią; przychylaiąc się zatem do żądania Stron, po przeczytaniu wszystkich wyżey wspomnionych papierów i Działu szóstego w Tytule Kodexu Napoleona o Małżeństwie, zapytaliśmy się przyszłego Małżonka i przyszłey małżonki, czyli chcą połączyć się z sobą związkiem Małżeńskim? na co gdy każde z nich oddzielnie odpowiedziało, iż taka iest ich wola; ogłaszamy w Imieniu prawa, iż Jan Jerzy Kwast i Panna Dorota Elżbieta Klemke są połączeni z sobą węzłem Małżeństwa. Czego spisaliśmy Akt w przytomności Gottfrida Bouer (?) liczącego lat trzydzieści dziewięć i Krysztofa Degen (?) lat pięćdziesiąt dwa maiącego, Szwagrów Gottlieba Kwast a wujów wstępuiącego w stan Małżeński Jana Jerzego Kwast, wszystkich w Kolonij Kalen na Gospodarstwie osiadłych; niemniey Krystyana Titzke (?) liczącego lat dwadzieścia sześć, wuja zaślubioney Doroty Elżbiety Klemke, lat trzydzieści liczącego, Gospodarza, i Jana Richter stryia zaślubioney wyrobnika, obydwoy w Kolonij Kalen osiadłych. Akt ninieyszy został stawaiącym przeczytany, i przez nas podpisany ile że wszystkie osoby w Akcie wyrażone pisać nie umieią.",
+        "Xiądz Dyonizy Warchałowski Proboszcz Rawski sprawuiący obowiązki Urzędnika Stanu Cywilnego"
       ],
-      "uwaga": "(?) oznacza niepewny odczyt nazwiska. Dalszy ciąg aktu jest na następnej stronie księgi, której nie ma na skanie."
+      "uwaga": "(?) oznacza niepewny odczyt nazwiska."
     }
   },
   "pary": [
@@ -2932,10 +2933,21 @@
                   }
                 },
                 {
+                  "zdjecie": {
+                    "plik": "skany/jan-jerzy-i-dorota-slub-1808-cd.jpg",
+                    "podpis": "Akt ślubu, dokończenie",
+                    "zrodlo": "Urząd stanu cywilnego przy parafii w Rawie, rok 1808",
+                    "szeroko": true
+                  }
+                },
+                {
                   "akapit": "Zapowiedzi ogłoszono przed domem gminnym 18 i 25 września 1808 roku. Ślub odbył się 7 października 1808 roku w Rawie. Jan Jerzy, lat 22, prowadził własne gospodarstwo w kolonii Kaleń, a jego metryka pochodziła z ksiąg kościoła ostrowskiego w departamencie poznańskim."
                 },
                 {
                   "akapit": "Dorota Elżbieta zaczęła siedemnasty rok życia i mieszkała w domu rodzinnym. Jej metrykę wyjęto z ksiąg kościoła zwanego Polski-Grätz. Przy ślubie byli jej matka i ojczym, Krystyan Richter, gospodarz w Kaleni."
+                },
+                {
+                  "akapit": "Świadkami byli Gottfried Bouer (?), lat 39, i Krysztof Degen (?), lat 52, wujowie Jana Jerzego, oraz Krystyan Titzke (?), wuj Doroty Elżbiety, i Jan Richter, jej stryj. Wszyscy mieszkali w kolonii Kaleń."
                 },
                 {
                   "akt": "zapowiedzi-kwast-1808"
