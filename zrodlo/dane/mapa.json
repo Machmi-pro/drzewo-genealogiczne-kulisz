@@ -1035,6 +1035,39 @@
           "urodzony w 1747"
         ]
       ]
+    },
+    {
+      "id": "masow",
+      "n": "Masów",
+      "kod": "9F2VQX4G+XC",
+      "reg": null,
+      "s": "Massow, gmina Łubniany",
+      "e": [
+        [
+          "Maria Andersz",
+          "jozef-i-maria",
+          "urodzona w 1776"
+        ]
+      ]
+    },
+    {
+      "id": "swierkle",
+      "n": "Świerkle",
+      "kod": "9F2VQW7J+HC",
+      "reg": null,
+      "s": "Horst, dziś dzielnica Opola",
+      "e": [
+        [
+          "Józef Gąsiorowski",
+          "jozef-i-elzbieta",
+          "urodzony w 1802"
+        ],
+        [
+          "Józef Gąsiorowski i Maria Andersz",
+          "jozef-i-maria",
+          "mieszkali tu"
+        ]
+      ]
     }
   ]
 }
