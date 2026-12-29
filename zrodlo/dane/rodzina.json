@@ -690,6 +690,14 @@
         "Xiądz Dyonizy Warchałowski Proboszcz Rawski sprawuiący obowiązki Urzędnika Stanu Cywilnego"
       ],
       "uwaga": "(?) oznacza niepewny odczyt nazwiska."
+    },
+    "zgon-gottlieb-1810": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Roku tysiącznego ośmsetnego dziesiątego, dnia dwudziestego trzeciego Miesiąca Lutego o godzinie jedenastey przed południem. Przed Nami Komendarzem Rawskim, sprawującym obowiązki Urzędnika Stanu Cywilnego Gminy Wieyskiey Rawskiey, Powiatu Rawskiego, w Departamencie Warszawskim, w Powiecie i Municypalności Rawskiey, stawili się Gottfrid Pohl i Krystyan Titzke (?) Kolonistcy w Kolonii Konopnickiey Kaleń na gospodarstwie osiedli; i oświadczyli Nam iż dnia dwudziestego drugiego Miesiąca Lutego roku bieżącego o godzinie drugiey po północy, Gottlieb Kwast kolonista sześćdziesiąt dwa lat liczący wieku swego, umarł w domu swym własnym pod Numerem dziewiętnastym. Po czem akt ninieyszy po przeczytaniu onego stawaiącym podpisaliśmy ponieważ oświadczaiący pisać nieumieją.",
+        "Xiądz Michał Radkiewicz, Komendarz Rawski sprawujący obowiązki Urzędnika Stanu Cywilnego"
+      ],
+      "uwaga": "(?) oznacza niepewny odczyt nazwiska."
     }
   },
   "pary": [
@@ -2971,14 +2979,18 @@
         "fakty": [
           [
             "Zawód",
-            "gospodarz"
+            "gospodarz, kolonista"
           ],
           [
             "Mieszkał",
-            "Kaleń (kolonia Konopnicka), 1808"
+            "Kaleń (kolonia Konopnicka), dom nr 19"
           ]
         ],
-        "uwaga": "Dane według zapowiedzi i aktu ślubu syna z 1808 roku."
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie zgonu (62 lata).",
+        "ur": "ok. 1748",
+        "zm": "1810",
+        "zm_data": "22 lutego 1810",
+        "zm_miejsce": "Kaleń (kolonia Konopnicka)"
       },
       "ona": {
         "imie": "Krystyna",
@@ -3002,7 +3014,34 @@
           "strona": "jan-jerzy-i-dorota-elzbieta"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Śmierć",
+          "lata": "1810",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Gottlieba",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/gottlieb-kwast-akt-zgonu-1810.jpg",
+                    "podpis": "Akt zgonu Gottlieba Kwasta, w języku polskim",
+                    "zrodlo": "Urząd stanu cywilnego przy parafii w Rawie, rok 1810",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=Z0quHTtxTFLUFbo-L-qG6dzbMRueDMPsTqbRl72MOhaDPC3wPh6hxTGCScXg18qb&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=010-012.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Gottlieb zmarł 22 lutego 1810 roku o drugiej w nocy we własnym domu pod numerem 19 w kolonii Kaleń, mając 62 lata. Następnego dnia zgłosili to sąsiedzi, Gottfried Pohl i Krystyan Titzke (?)."
+                },
+                {
+                  "akt": "zgon-gottlieb-1810"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "gottfried-i-anna-dorota",
