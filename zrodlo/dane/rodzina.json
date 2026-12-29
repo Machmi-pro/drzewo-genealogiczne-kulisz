@@ -4074,7 +4074,7 @@
         "ur": "1802",
         "ur_miejsce": "Horst (Świerkle), dziś dzielnica Opola",
         "ojciec": "Józef Gąsiorowski",
-        "matka": "Maria z d. Anders",
+        "matka": "Maria z d. Andersz",
         "rodzice": "jozef-i-maria",
         "ur_data": "5 grudnia 1802",
         "zm_data": "22 stycznia 1855"
@@ -4170,7 +4170,7 @@
                   }
                 },
                 {
-                  "akapit": "Józef i Elżbieta pobrali się w Zelowie 25 listopada 1828 roku o czwartej po południu. Józef miał 26 lat i był mistrzem płócienniczym. Urodził się we wsi Horst na Śląsku Pruskim (po polsku Świerkle, dziś dzielnica Opola) jako syn Józefa Gąsiorowskiego i Marii z domu Anders, którzy potem zamieszkali w Zelowie."
+                  "akapit": "Józef i Elżbieta pobrali się w Zelowie 25 listopada 1828 roku o czwartej po południu. Józef miał 26 lat i był mistrzem płócienniczym. Urodził się we wsi Horst na Śląsku Pruskim (po polsku Świerkle, dziś dzielnica Opola) jako syn Józefa Gąsiorowskiego i Marii z domu Andersz, którzy potem zamieszkali w Zelowie."
                 },
                 {
                   "akapit": "Elżbieta, córka Jana i Anny Jersaków, miała 16 lat, urodziła się w Zelowie i mieszkała z rodzicami, którzy byli obecni na ślubie. Świadkami byli Karol Weber, płóciennik, i Bogumił Fiebich, obrusiarz."
@@ -4338,20 +4338,30 @@
           [
             "Mieszkał",
             "Horst (Świerkle) na Śląsku, potem Zelów"
+          ],
+          [
+            "W drzewie MyHeritage",
+            "Michael (Józef) Gänschrich (Gąsiorowski)"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu syna Józefa z 1828 roku."
+        "uwaga": "Rok urodzenia według drzewa na MyHeritage; pozostałe dane według aktu ślubu syna Józefa z 1828 roku.",
+        "ur": "1771"
       },
       "ona": {
         "imie": "Maria",
-        "nazwisko": "Anders",
+        "nazwisko": "Andersz",
         "fakty": [
           [
             "Nazwisko po mężu",
             "Gąsiorowska"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu syna Józefa z 1828 roku."
+        "uwaga": "Daty i miejsca według drzewa na MyHeritage; nazwisko po akcie ślubu syna Józefa z 1828 roku.",
+        "ur": "1776",
+        "ur_miejsce": "Masów (Massow), Łubniany",
+        "zm": "1834",
+        "zm_data": "3 sierpnia 1834",
+        "zm_miejsce": "Zelów"
       },
       "lista_dzieci": [
         {
