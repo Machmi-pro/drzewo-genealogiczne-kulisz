@@ -4974,7 +4974,81 @@
           "opis": "żona Macieja Pospiecha, zm. 29 marca 1864"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Kupno Zelowa",
+          "lata": "listopad–grudzień 1802",
+          "historie": [
+            {
+              "tytul": "Odpis umowy z Czermina",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/andrs-umowa-zelow-1802-a.jpg",
+                    "podpis": "Odpis umowy o kupno Zelowa, Czermin, 20 listopada 1802, w pierwszej księdze zelowskiej (po czesku)",
+                    "zrodlo": "Tomáš Stodola, „Exulantský rod Andršů”, 2010",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/andrs-umowa-zelow-1802-b.jpg",
+                    "podpis": "Dalsze strony odpisu z nazwiskami kolonistów",
+                    "zrodlo": "Tomáš Stodola, „Exulantský rod Andršů”, 2010",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "20 listopada 1802 roku w Czerminie koloniści umówili się z Alexandrem de Korvin Petrozelinem w sprawie kupna Zelowa. Umowę po czesku przepisano do pierwszej księgi zelowskiej. Wśród nazwisk w odpisie są sołtys Jan Pospiszył (rychtář) i Jan Jrsak."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Tomáš Stodola, „Exulantský rod Andršů”, 2010 (prezentacja po czesku)",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Umowa o kupno wsi Zelów",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/umowa-kupna-zelowa-1802.jpg",
+                    "podpis": "Umowa z 21 grudnia 1802 roku w druku",
+                    "zrodlo": "J. Śliziński, „Śladami Braci Czeskich na Śląsku i w Małopolsce”, „Przegląd Historyczny” 1957, t. 48, z. 2",
+                    "url": "https://bazhum.muzhp.pl/media/texts/przeglad-historyczny/1957-tom-48-numer-2/przeglad_historyczny-r1957-t48-n2-s289-318.pdf",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "21 grudnia 1802 roku w Zelowie zawarto umowę o kupno wsi od dziedzica Józefa Świdzińskiego. Kupującymi byli Alexander de Korvin Petrozelin z kompanią oraz pełnomocnicy kolonistów czermińskich, taborskich i bachowskich."
+                },
+                {
+                  "akapit": "W umowie występuje Jan Jersak, ławnik kolonii bachowskiej. Obok niego są Jan Pospiszył, sołtys kolonii czermińskiej, Jan Polaczek i Jan Macieyka. Cenę ustalono na 154 000 złotych polskich, czyli 25 666⅔ talara pruskiego."
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Fragment umowy",
+                    "linie": [
+                      "Dat w Zelowie dnia 21-go grudnia 1802. […] umocowanemi od kollonistów Czerminskich Taborskich y Bachowskich jakoto",
+                      "1. Janem Pospiszyłem Sołtysem Kollonij Czermińskiej",
+                      "2. Janem Polaczkiem obywatelem teyże kollonij",
+                      "3. Janem Jersakiem Ławnikiem Kollonij Bachowski y Janem Macieyką z drugi strony Imieniem wszystkich współmieszkańców czyniący. O kupno Dóbr wsi Zelowa w Powiecie Szadkowskim Woiewodztwie Sieradzkim Sytowany zawierają punkta […]"
+                    ]
+                  }
+                },
+                {
+                  "akapit": "Dokumenty wymieniają Jana Jersaka (w odpisie: Jan Jrsak). Nie rozstrzygają, czy chodzi o tego Jana, który miał wtedy 32 lata, czy o jego ojca Johanna (Jana) Jirsaka."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "johann-i-anna-jirsak",
