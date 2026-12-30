@@ -5694,15 +5694,26 @@
       "on": {
         "imie": "Václav",
         "nazwisko": "Jirsák",
-        "ur": "",
-        "zm": "przed 1707",
+        "ur": "1639",
+        "zm": "1706",
         "fakty": [
           [
             "Pochodził",
             "Králova Lhota"
+          ],
+          [
+            "Mieszkał",
+            "Roztoky (1694, 1706)"
+          ],
+          [
+            "W 1651",
+            "12 lat (spis poddanych według wyznania)"
           ]
         ],
-        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net).",
+        "ojciec": "Jakub Jirsák",
+        "matka": "Alžběta Škopová",
+        "rodzice": "jakub-i-alzbeta-jirsak"
       },
       "ona": {
         "imie": "Anna",
@@ -5773,6 +5784,104 @@
       "tresc": []
     },
     {
+      "id": "jakub-i-alzbeta-jirsak",
+      "pokolenie": 11,
+      "podtytul": "rodzice Václava Jirsáka",
+      "on": {
+        "imie": "Jakub",
+        "nazwisko": "Jirsák",
+        "ur": "1618",
+        "zm": "1686",
+        "zm_data": "17 marca 1686",
+        "zm_miejsce": "Králova Lhota",
+        "fakty": [
+          [
+            "Zawód",
+            "kościelny; w 1654 gospodarz (90 strychów) w Královej Lhocie"
+          ],
+          [
+            "Wyznanie",
+            "niekatolik"
+          ],
+          [
+            "Ślub",
+            "1636 (pozwolenie z 22 grudnia 1635)"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net). Rok urodzenia według spisu poddanych z 1651 roku (33 lata)."
+      },
+      "ona": {
+        "imie": "Alžběta",
+        "nazwisko": "Škopová",
+        "ur": "1621",
+        "zm": "1694",
+        "zm_data": "22 września 1694",
+        "zm_miejsce": "Králova Lhota",
+        "ojciec": "Jakub Škop",
+        "rodzice": "jakub-skop",
+        "fakty": [
+          [
+            "Pochodziła",
+            "Meziříčí"
+          ],
+          [
+            "Wyznanie",
+            "niekatoliczka"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Jirsáková"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net). Rok urodzenia według spisu poddanych z 1651 roku (30 lat)."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Václav",
+          "strona": "vaclav-i-anna-jirsak",
+          "opis": "1639–1706"
+        },
+        {
+          "imie": "Kateřina",
+          "opis": ""
+        },
+        {
+          "imie": "Jiřík",
+          "opis": ""
+        },
+        {
+          "imie": "Jan",
+          "opis": ""
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Niekatolicy w Královej Lhocie",
+          "lata": "1635–1655",
+          "historie": [
+            {
+              "tytul": "Gospodarz i kościelny",
+              "elementy": [
+                {
+                  "akapit": "Jakub i Alžběta pobrali się w 1636 roku. W spisie poddanych według wyznania z 1651 roku oboje są zapisani jako niekatolicy. Trzy lata później Jakub był gospodarzem w Královej Lhocie na 90 strychach ziemi, był też kościelnym."
+                },
+                {
+                  "akapit": "Alžbětę proszono na chrzestną: w 1637 roku, a potem w 1650 i 1655 roku u córek rodziny Najmanów."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "exulanti.genebaze.cz (Stodola_net)",
+                    "url": "http://exulanti.genebaze.cz/Stodola_net/index.html"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "vaclav-safar",
       "pokolenie": 11,
       "podtytul": "ojciec Anny Jirsákovej",
@@ -5796,6 +5905,40 @@
           "imie": "Anna",
           "strona": "vaclav-i-anna-jirsak",
           "opis": ""
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "jakub-skop",
+      "pokolenie": 12,
+      "podtytul": "ojciec Alžběty Jirsákovej",
+      "on": {
+        "imie": "Jakub",
+        "nazwisko": "Škop",
+        "ur": "",
+        "zm": "przed 1636",
+        "zm_data": "przed grudniem 1635",
+        "fakty": [
+          [
+            "Pochodził",
+            "Meziříčí"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Alžběta",
+          "strona": "jakub-i-alzbeta-jirsak",
+          "opis": "1621–1694"
         }
       ],
       "tresc": []
