@@ -5199,13 +5199,24 @@
           [
             "W aktach",
             "Wentzel Jirsak"
+          ],
+          [
+            "Gospodarz",
+            "w Wielkim Taborze; w 1774 w Małym Taborze"
+          ],
+          [
+            "Starszy zboru",
+            "w Wielkim Taborze (1759, 1769, 1776)"
           ]
         ],
-        "uwaga": "Daty i miejsca według drzewa na MyHeritage; pozostałe dane według aktu ślubu córki Anny z 1776 roku.",
+        "uwaga": "Daty, rodzice, emigracja i urzędy według drzewa na MyHeritage i serwisu exulanti.genebaze.cz (Stodola_net); pozostałe dane według aktu ślubu córki Anny z 1776 roku.",
         "ur_data": "4 września 1715",
         "ur_miejsce": "Králova Lhota (Czechy)",
         "zm_data": "3 maja 1793",
-        "zm_miejsce": "Čermín (Czermin)"
+        "zm_miejsce": "Čermín (Czermin)",
+        "ojciec": "Jan Jirsák",
+        "matka": "Alžběta Chmelařová",
+        "rodzice": "jan-i-alzbeta-jirsak"
       },
       "ona": {
         "imie": "Kateřina",
@@ -5225,6 +5236,268 @@
           "imie": "Anna",
           "opis": "1760–1792 (MyHeritage); pierwsza żona Jana Pospíšila, ślub 1776",
           "strona": "jan-i-anna-marie"
+        },
+        {
+          "imie": "Václav",
+          "opis": "według serwisu exulanti.genebaze.cz"
+        },
+        {
+          "imie": "Jiří",
+          "opis": "według serwisu exulanti.genebaze.cz"
+        },
+        {
+          "imie": "Marie",
+          "opis": "według serwisu exulanti.genebaze.cz"
+        },
+        {
+          "imie": "Alžběta",
+          "opis": "według serwisu exulanti.genebaze.cz"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Emigracja i Tabor",
+          "lata": "1742–1776",
+          "historie": [
+            {
+              "tytul": "Z Královej Lhoty na Śląsk",
+              "elementy": [
+                {
+                  "akapit": "Václav urodził się w Královej Lhocie. Wiosną 1742 roku wyemigrował do Münsterbergu (Ziębic) razem z owdowiałym ojcem Janem i bratem Janem."
+                },
+                {
+                  "akapit": "Później gospodarzył w Wielkim Taborze (Friedrichův Tábor), gdzie w 1759 roku był starszym zboru, po stronie Richtera. Funkcję tę pełnił też w latach 1769 i 1776. W 1774 roku był gospodarzem w Małym Taborze."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "exulanti.genebaze.cz (Stodola_net)",
+                    "url": "http://exulanti.genebaze.cz/Stodola_net/index.html"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jan-i-alzbeta-jirsak",
+      "pokolenie": 9,
+      "podtytul": "rodzice Václava Jirsáka",
+      "on": {
+        "imie": "Jan",
+        "nazwisko": "Jirsák",
+        "ur": "1681",
+        "zm": "1745",
+        "zm_data": "17 sierpnia 1745",
+        "zm_miejsce": "Slavětín",
+        "ojciec": "Václav Jirsák",
+        "matka": "Anna Šafářová",
+        "rodzice": "vaclav-i-anna-jirsak",
+        "fakty": [
+          [
+            "Pochodził",
+            "Králova Lhota"
+          ],
+          [
+            "Ślub",
+            "1709 (pozwolenie z 30 października)"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "ona": {
+        "imie": "Alžběta",
+        "nazwisko": "Chmelařová",
+        "ur": "",
+        "zm": "przed 1742",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Jirsáková"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Anna",
+          "opis": ""
+        },
+        {
+          "imie": "Dorota",
+          "opis": "po mężu Zounar"
+        },
+        {
+          "imie": "Václav",
+          "opis": ""
+        },
+        {
+          "imie": "Václav",
+          "strona": "vaclav-i-katerina",
+          "opis": "1715–1793"
+        },
+        {
+          "imie": "Jiřík",
+          "opis": ""
+        },
+        {
+          "imie": "Alžběta",
+          "opis": ""
+        },
+        {
+          "imie": "Jan",
+          "opis": "wyemigrował z ojcem w 1742"
+        },
+        {
+          "imie": "Lukáš",
+          "opis": ""
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Grunt i zakazane książki",
+          "lata": "1707–1722",
+          "historie": [
+            {
+              "tytul": "Gospodarz z Královej Lhoty",
+              "elementy": [
+                {
+                  "akapit": "Jan był synem Václava Jirsáka z Královej Lhoty. W latach 1707–1715 odebrał należną mu spłatę z ojcowskiego gruntu."
+                },
+                {
+                  "akapit": "W 1713 roku znaleziono u niego zakazane (niekatolickie) książki. Musiał poddać się przesłuchaniom i złożyć wyznanie wiary."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "exulanti.genebaze.cz (Stodola_net)",
+                    "url": "http://exulanti.genebaze.cz/Stodola_net/index.html"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Emigracja i powrót",
+          "lata": "1742–1745",
+          "historie": [
+            {
+              "tytul": "Ucieczka do Münsterbergu",
+              "elementy": [
+                {
+                  "akapit": "Wiosną 1742 roku Jan, już wdowiec, wyemigrował do Münsterbergu (Ziębic) z nieżonatymi synami Janem i Václavem. W Královej Lhocie zostawił gospodarstwo z ogrodem o powierzchni 22 korców, niezadłużone od 1722 roku, wycenione na 250 złotych."
+                },
+                {
+                  "akapit": "Po wielu trudach na emigracji wrócił do Czech i zmarł w Slavětínie u córki Doroty, żony Jiříka Zounara. Według wpisu w księdze parafii Meziříčí stało się to 17 sierpnia 1745 roku, a Jan miał 70 lat."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "exulanti.genebaze.cz (Stodola_net)",
+                    "url": "http://exulanti.genebaze.cz/Stodola_net/index.html"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Rodzinna opowieść",
+          "lata": "tradycja",
+          "historie": [
+            {
+              "tytul": "Dziecko podane przez okno",
+              "elementy": [
+                {
+                  "akapit": "Według rodzinnej tradycji Jirsakowie pochodzili z Litomyśla. Ojciec Jirsák musiał uciekać z domu, gdy doniesiono panu, że przechowuje kaznodzieję, i ukrywał się w lesie. Umówił się z żoną, która podała czeladzi dobrą kolację, po której wszyscy twardo zasnęli. Na umówiony znak przyszedł pod dom, żona podała mu przez okno dziecko i razem uciekli na Śląsk."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "exulanti.genebaze.cz (Stodola_net)",
+                    "url": "http://exulanti.genebaze.cz/Stodola_net/index.html"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vaclav-i-anna-jirsak",
+      "pokolenie": 10,
+      "podtytul": "rodzice Jana Jirsáka",
+      "on": {
+        "imie": "Václav",
+        "nazwisko": "Jirsák",
+        "ur": "",
+        "zm": "przed 1707",
+        "fakty": [
+          [
+            "Pochodził",
+            "Králova Lhota"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "ona": {
+        "imie": "Anna",
+        "nazwisko": "Šafářová",
+        "ur": "",
+        "zm": "",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Jirsáková"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Jan",
+          "strona": "jan-i-alzbeta-jirsak",
+          "opis": "1681–1745"
+        },
+        {
+          "imie": "Mikuláš",
+          "opis": ""
+        },
+        {
+          "imie": "Matěj",
+          "opis": ""
+        },
+        {
+          "imie": "Dorota",
+          "opis": ""
+        },
+        {
+          "imie": "Jakub",
+          "opis": ""
+        },
+        {
+          "imie": "Václav",
+          "opis": ""
+        },
+        {
+          "imie": "Pavel",
+          "opis": ""
+        },
+        {
+          "imie": "Alžběta",
+          "opis": ""
+        },
+        {
+          "imie": "Mandalena",
+          "opis": ""
+        },
+        {
+          "imie": "Rozina",
+          "opis": ""
         }
       ],
       "tresc": []
