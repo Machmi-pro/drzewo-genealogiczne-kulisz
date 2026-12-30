@@ -2368,10 +2368,12 @@
             "Christjan Kohlisch, Krystian Kulisz"
           ]
         ],
-        "uwaga": "Data śmierci i wiek według aktu pochówku, rok urodzenia obliczony z wieku (53 lata).",
+        "uwaga": "Data śmierci i wiek według aktu pochówku, rok urodzenia obliczony z wieku (53 lata). Rodzice według drzewa na MyHeritage.",
         "ur": "ok. 1750",
         "zm_data": "26 lipca 1803",
-        "ojciec": "Michael Kohlisch (według drzewa FamilySearch)"
+        "ojciec": "Michael Kohlisch",
+        "matka": "Eva Eleonore Kohlisch",
+        "rodzice": "michael-i-eva-eleonore"
       },
       "ona": {
         "imie": "Anna Dorota",
@@ -2469,6 +2471,46 @@
           ]
         }
       ]
+    },
+    {
+      "id": "michael-i-eva-eleonore",
+      "pokolenie": 7,
+      "podtytul": "rodzice Krystiana Kulisza",
+      "on": {
+        "imie": "Michael",
+        "nazwisko": "Kohlisch",
+        "ur": "1725",
+        "fakty": [],
+        "uwaga": "Dane według drzewa na MyHeritage."
+      },
+      "ona": {
+        "imie": "Eva Eleonore",
+        "nazwisko": "",
+        "ur": "1723",
+        "ur_miejsce": "Posen (Poznańskie, Prusy)",
+        "zm": "1821",
+        "zm_data": "9 lutego 1821",
+        "zm_miejsce": "Fułki",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Kohlisch"
+          ]
+        ],
+        "uwaga": "Dane według drzewa na MyHeritage. Nazwiska panieńskiego nie znamy."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Krystian",
+          "strona": "krystian-i-anna-dorota",
+          "opis": "ok. 1750–1803"
+        },
+        {
+          "imie": "Anna Elisabeth (Dorota)",
+          "opis": "1753–1806; po mężu Bitner (Büttner), według MyHeritage"
+        }
+      ],
+      "tresc": []
     },
     {
       "id": "jan-i-katarzyna",
