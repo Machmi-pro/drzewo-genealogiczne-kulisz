@@ -738,6 +738,15 @@
       "oryginal": [
         "5. Olędry Fułkowskie. Roku Tysiąc Ośmset Dwodziestego pierwszego, Dnia Dziesiątego Miesiąca Lutego. Przed Nami Proboszczem Kałowskim Urzędnikiem Stanu Cywilnego, Gminy Kałowskiey, Obwodu Łęczyckiego, w Województwie Mazowieckim Stawili się Christian Kulisz Gospodarz żonaty, Syn zmarłey, tudzież Michał Szulc Gospodarz żonaty Sąmsiad, Obydway zamieszkali w Kolonii Fułkowskiey w Gminie Kałowskiey położoney, i oświadczyli Nam, iż Dnia Dziewiątego Miesiąca Lutego, roku bieżącego, o godzinie osmey w nocy, Ewa Kuliszowa wdowa lat Dziewięćdziesiąt osiem licząca, zamieszkała przy synie oświadczaiącym w Kolonii Fułkowskiey w Gminie Kałowskiey położoney, umarła w Domu pod numerem pierwszym. Poczem Akt ninieyszy został Stawaiącym przeczytany, i przez Nas podpisany. Stawaiący pisać nieumieią. Xiądz Alberyk Woyciechowski Proboszcz Kałowski, Urzędnik Cywilny."
       ]
+    },
+    "georg-kohlisch-chrzest-1786": {
+      "jezyk": "niemiecki",
+      "oryginal": [
+        "9. George: des Ehrsamen Christian Kohlisches, freygeseßnen zu Lubawe Sohn, so er gezeuget mit Fr. Anna Dorothea geb. Sidow, ward geb. d. 24ten Jan: u. getauft d. 29 Huj: Pathen waren Andreas Kloss, Gottfried Gründemann, Anna Dorothea Grunen (?)."
+      ],
+      "przeklad": [
+        "9. George: syn szanownego Christiana Kohlischa, wolnego gospodarza w Lubowie, spłodzony z panią Anną Dorotą z domu Sidow, urodził się 24 stycznia i został ochrzczony 29 tego miesiąca. Chrzestnymi byli Andreas Kloss, Gottfried Gründemann i Anna Dorothea Grunen (?)."
+      ]
     }
   },
   "pary": [
@@ -1991,7 +2000,7 @@
       "on": {
         "imie": "Georg",
         "nazwisko": "Kulisz",
-        "ur": "ok. 1784",
+        "ur": "1786",
         "fakty": [
           [
             "Zawód",
@@ -2022,14 +2031,15 @@
             "Kulisz, Kólisch, Kulisch, Kolis, Jerzy Kulisz"
           ]
         ],
-        "uwaga": "Rok urodzenia obliczony z wieku w aktach. Imiona rodziców według aktu zgonu.",
+        "uwaga": "Data i miejsce urodzenia oraz rodzice według aktu chrztu z 1786 roku.",
         "ojciec": "Krystian Kulisz",
         "matka": "Anna Dorota z d. Sidow",
         "rodzice": "krystian-i-anna-dorota",
         "ur_miejsce": "Lubowo koło Wronek",
         "zm": "1862",
         "zm_data": "15 stycznia 1862",
-        "zm_miejsce": "Wilków"
+        "zm_miejsce": "Wilków",
+        "ur_data": "24 stycznia 1786"
       },
       "ona": {
         "imie": "Marianna",
@@ -2079,6 +2089,32 @@
         }
       ],
       "tresc": [
+        {
+          "tytul": "Urodzenie",
+          "lata": "1786",
+          "historie": [
+            {
+              "tytul": "Akt chrztu Georga",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/georg-kohlisch-akt-chrztu-1786.jpg",
+                    "podpis": "Księga chrztów, wpis nr 9 (prawa strona), w języku niemieckim",
+                    "zrodlo": "Parafia ewangelicka we Wronkach, wpis nr 9/1786. Archiwum Państwowe w Poznaniu",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/e27510913d49a6225850fa3f9a800e3608181931ce2d3970df2ab513fb496a68",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Georg urodził się 24 stycznia 1786 roku w Lubowie i został ochrzczony 29 stycznia. Był synem Christiana Kohlischa, wolnego gospodarza, i Anny Doroty z domu Sidow."
+                },
+                {
+                  "akt": "georg-kohlisch-chrzest-1786"
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Ślub",
           "lata": "maj i czerwiec 1809",
@@ -2404,7 +2440,7 @@
         {
           "imie": "Georg",
           "strona": "georg-i-marianna",
-          "opis": "ur. ok. 1784, zm. 1862"
+          "opis": "ur. 24 stycznia 1786, Lubowo, zm. 1862"
         },
         {
           "grupa": "Rodzeństwo Georga według drzewa FamilySearch (drzewo użytkowników, bez aktów)"
