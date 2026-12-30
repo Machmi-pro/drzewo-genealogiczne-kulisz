@@ -732,6 +732,12 @@
         "Działo się w Pożdżenicach dwudziestego dziewiątego czerwca (dwunastego lipca) tysiąc dziewięćset dziesiątego roku o godzinie dziewiątej rano. Stawili się: Marcin Schliefke, robotnik zamieszkały w Zagrodnikach, lat trzydzieści siedem, i Adolf Kucharski, rolnik zamieszkały w Korablewie, lat trzydzieści sześć, i oświadczyli Nam, że w Zagrodnikach wczoraj o godzinie dwunastej w dzień umarła Karolina Schliefke z domu Schulz, lat czterdzieści dwa, urodzona w Truszczanku, mieszkająca przy mężu w Zagrodnikach, córka Karola i nieznanej z imienia matki, zmarłych małżonków Schulz, pozostawiwszy owdowiałego męża, wspomnianego Marcina Schliefke. Po naocznym przekonaniu się o śmierci Karoliny Schliefke z domu Schulz akt ten niepiśmiennym stawającym przeczytany i przez Nas podpisany został.",
         "Pastor (podpis)."
       ]
+    },
+    "eva-kulisz-zgon-1821": {
+      "jezyk": "polski",
+      "oryginal": [
+        "5. Olędry Fułkowskie. Roku Tysiąc Ośmset Dwodziestego pierwszego, Dnia Dziesiątego Miesiąca Lutego. Przed Nami Proboszczem Kałowskim Urzędnikiem Stanu Cywilnego, Gminy Kałowskiey, Obwodu Łęczyckiego, w Województwie Mazowieckim Stawili się Christian Kulisz Gospodarz żonaty, Syn zmarłey, tudzież Michał Szulc Gospodarz żonaty Sąmsiad, Obydway zamieszkali w Kolonii Fułkowskiey w Gminie Kałowskiey położoney, i oświadczyli Nam, iż Dnia Dziewiątego Miesiąca Lutego, roku bieżącego, o godzinie osmey w nocy, Ewa Kuliszowa wdowa lat Dziewięćdziesiąt osiem licząca, zamieszkała przy synie oświadczaiącym w Kolonii Fułkowskiey w Gminie Kałowskiey położoney, umarła w Domu pod numerem pierwszym. Poczem Akt ninieyszy został Stawaiącym przeczytany, i przez Nas podpisany. Stawaiący pisać nieumieią. Xiądz Alberyk Woyciechowski Proboszcz Kałowski, Urzędnik Cywilny."
+      ]
     }
   },
   "pary": [
@@ -2371,8 +2377,8 @@
         "uwaga": "Data śmierci i wiek według aktu pochówku, rok urodzenia obliczony z wieku (53 lata). Rodzice według drzewa na MyHeritage.",
         "ur": "ok. 1750",
         "zm_data": "26 lipca 1803",
-        "ojciec": "Michael Kohlisch",
-        "matka": "Eva Eleonore Kohlisch",
+        "ojciec": "Michael Kohlisch (?)",
+        "matka": "Eva Eleonore Kohlisch (?)",
         "rodzice": "michael-i-eva-eleonore"
       },
       "ona": {
@@ -2481,7 +2487,9 @@
         "nazwisko": "Kohlisch",
         "ur": "1725",
         "fakty": [],
-        "uwaga": "Dane według drzewa na MyHeritage."
+        "uwaga": "Dane według drzewa na MyHeritage. W 1821 roku żona była już wdową (akt jej zgonu).",
+        "zm_data": "przed 9 lutego 1821",
+        "zm": "przed 1821"
       },
       "ona": {
         "imie": "Eva Eleonore",
@@ -2490,27 +2498,69 @@
         "ur_miejsce": "Posen (Poznańskie, Prusy)",
         "zm": "1821",
         "zm_data": "9 lutego 1821",
-        "zm_miejsce": "Fułki",
+        "zm_miejsce": "Fułki (Kolonia Fułkowska)",
         "fakty": [
           [
             "Nazwisko po mężu",
             "Kohlisch"
+          ],
+          [
+            "W akcie zgonu",
+            "Ewa Kuliszowa, wdowa, lat 98"
+          ],
+          [
+            "Mieszkała",
+            "Kolonia Fułkowska, przy synu (1821)"
           ]
         ],
-        "uwaga": "Dane według drzewa na MyHeritage. Nazwiska panieńskiego nie znamy."
+        "uwaga": "Data i miejsce śmierci według aktu zgonu; imię Eleonore, urodzenie i mąż według drzewa na MyHeritage. Akt nie podaje nazwiska panieńskiego."
       },
       "lista_dzieci": [
         {
           "imie": "Krystian",
           "strona": "krystian-i-anna-dorota",
-          "opis": "ok. 1750–1803"
+          "opis": "ok. 1750–1803; syn według MyHeritage (?)"
         },
         {
           "imie": "Anna Elisabeth (Dorota)",
           "opis": "1753–1806; po mężu Bitner (Büttner), według MyHeritage"
+        },
+        {
+          "imie": "Christian (Kulisz)",
+          "opis": "gospodarz w Kolonii Fułkowskiej, żył w 1821 (akt zgonu matki)"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Śmierć Evy",
+          "lata": "1821",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Evy",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/eva-kulisz-akt-zgonu-1821.jpg",
+                    "podpis": "Księga zgonów, wpis nr 5",
+                    "zrodlo": "Parafia Kałów, akt nr 5/1821. Archiwum Państwowe w Łodzi",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=DbwLbTMHg6afbr1R1sEsFSVlbtVtuwahIcLqZ0c1wmn_GFoy3QyC5h2fFUYC5FkA&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=003-006.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Ewa Kuliszowa zmarła 9 lutego 1821 roku o ósmej wieczorem w Kolonii Fułkowskiej, w domu pod numerem pierwszym. Była wdową, miała 98 lat i mieszkała przy synu."
+                },
+                {
+                  "akapit": "Zgon zgłosili następnego dnia jej syn Christian Kulisz, gospodarz, i sąsiad Michał Szulc, także gospodarz. Obaj nie umieli pisać."
+                },
+                {
+                  "akt": "eva-kulisz-zgon-1821"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "jan-i-katarzyna",
