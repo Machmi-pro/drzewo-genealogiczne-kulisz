@@ -5306,7 +5306,16 @@
         "nazwisko": "Nevečeřal",
         "ur": "",
         "zm": "",
-        "fakty": [],
+        "fakty": [
+          [
+            "Zawód",
+            "gospodarz i tkacz w Czerminie; gospodarz w Wielkim Taborze"
+          ],
+          [
+            "W 1759",
+            "w Wielkim Taborze, po stronie Richtera"
+          ]
+        ],
         "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
       },
       "ona": {
@@ -5318,6 +5327,10 @@
           [
             "Nazwisko po mężu",
             "Nevečeřalová"
+          ],
+          [
+            "Inne zapisy",
+            "Korsinken, Korsinek, Korsineck, Korzinek"
           ]
         ],
         "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
@@ -5628,23 +5641,61 @@
       "on": {
         "imie": "Václav",
         "nazwisko": "Chmelař",
-        "ur": "",
-        "zm": "",
-        "fakty": [],
-        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+        "ur": "1634",
+        "zm": "1704",
+        "fakty": [
+          [
+            "Zawód",
+            "główny szafarz w Novým Dvorze (państwo dymokurskie)"
+          ],
+          [
+            "Mieszkał",
+            "w 1677 z Královej Lhoty, zapewne już wdowiec; w 1686 przyszedł do Slovči z państwa opoczyńskiego"
+          ],
+          [
+            "Ślub z Dorotą",
+            "pozwolenie z Opočna, 30 grudnia 1677"
+          ],
+          [
+            "Kolejny ślub",
+            "26 lipca 1693 w Městci Králové z Anną Zídkovą, córką kowala z Kněžic"
+          ],
+          [
+            "Wiek",
+            "70 lat"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net).",
+        "zm_data": "16 lutego 1704",
+        "zm_miejsce": "Sloveč"
       },
       "ona": {
         "imie": "Dorota",
         "nazwisko": "Šotolová",
-        "ur": "",
-        "zm": "",
+        "ur": "1659",
+        "zm": "1693",
         "fakty": [
           [
             "Nazwisko po mężu",
             "Chmelařová"
+          ],
+          [
+            "Wiek przy śmierci",
+            "około 43 lat (według wpisu)"
+          ],
+          [
+            "Spadek",
+            "w 1707 wymieniona w podziale po ojcu"
           ]
         ],
-        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net).",
+        "ur_data": "14 grudnia 1659",
+        "ur_miejsce": "Králova Lhota",
+        "zm_data": "22 czerwca 1693",
+        "zm_miejsce": "Nový Dvůr",
+        "ojciec": "Lukáš Šotola",
+        "matka": "Dorota Vrzáková",
+        "rodzice": "lukas-i-dorota-sotola"
       },
       "lista_dzieci": [
         {
@@ -5880,6 +5931,72 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lukas-i-dorota-sotola",
+      "pokolenie": 11,
+      "podtytul": "rodzice Doroty Chmelařovej",
+      "on": {
+        "imie": "Lukáš",
+        "nazwisko": "Šotola",
+        "ur": "",
+        "zm": "przed 1707",
+        "fakty": [],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "ona": {
+        "imie": "Dorota",
+        "nazwisko": "Vrzáková",
+        "ur": "",
+        "zm": "",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Šotolová"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Dorota",
+          "strona": "vaclav-i-dorota-chmelar",
+          "opis": "1659–1693"
+        },
+        {
+          "imie": "Jan",
+          "opis": ""
+        },
+        {
+          "imie": "Anna",
+          "opis": ""
+        },
+        {
+          "imie": "Kateřina",
+          "opis": ""
+        },
+        {
+          "imie": "Pavel",
+          "opis": ""
+        },
+        {
+          "imie": "Martin",
+          "opis": ""
+        },
+        {
+          "imie": "Mandalena",
+          "opis": ""
+        },
+        {
+          "imie": "Václav",
+          "opis": ""
+        },
+        {
+          "imie": "Jakub",
+          "opis": ""
+        }
+      ],
+      "tresc": []
     },
     {
       "id": "vaclav-safar",
