@@ -747,6 +747,18 @@
       "przeklad": [
         "9. George: syn szanownego Christiana Kohlischa, wolnego gospodarza w Lubowie, spłodzony z panią Anną Dorotą z domu Sidow, urodził się 24 stycznia i został ochrzczony 29 tego miesiąca. Chrzestnymi byli Andreas Kloss, Gottfried Gründemann i Anna Dorothea Grunen (?)."
       ]
+    },
+    "maria-jelonek-zgon-1834": {
+      "jezyk": "polski",
+      "oryginal": [
+        "No 37. Jelonkowa, Marya. Działo się we wsi i Gminie Zelow, Obwodzie Sieradzkim Woiewodztwie Kaliskiem dnia piątego Sierpnia tysiąc ośmset trzydziestego czwartego roku o godzinie pierwszej z południa. Stawili się Jozef Gąsiorowski, gospodarz, lat trzydzieści dwa, i Jan Cejnar, płóciennik, lat trzydzieści cztery liczący, obadwaj tu w Zelowie zamieszkali i oświadczyli, że w dniu trzecim Sierpnia roku bieżącego (: dnia 3. Sierpnia 1834 :) o godzinie trzeciej z południa umarła tu w Zelowie Marya z Anderszow pierwszego ślubu Gąsiorowska wtorego Jelonkowa, tu w Zelowie przy synu swoim wyżej wymienionym Jozefie Gąsiorowskim zamieszkała, lat pięćdziesiąt ośm licząca, corka Wacława, gospodarza, i Elżbiety małżonkow Anderszow ze wsi Massowa w Szląsku, zostawiwszy po sobie owdowiałego męża Fredryka Jelonka, i dwoch synow z pierwszego małżeństwa Jozefa i Franciszka. Po przekonaniu się naocznie o zejściu Maryi z Anderszow pierwszego ślubu Gąsiorowskiej wtorego Jelonkowej, akt ten stawaiącym z ktorych pierwszy iest synem zmarłej, przeczytany i przez nich podpisany został. Jozef Gąsiorowski, Johann Zeinar. X. Jan Mozes, Pasterz Parafii Ewangelickiej Zelowskiej."
+      ]
+    },
+    "waclaw-andersz-zgon-1824": {
+      "jezyk": "polski",
+      "oryginal": [
+        "23. Zelów. Roku Tysiąc ośmset dwudziestego czwartego dnia czwartego miesiąca Października o godzinie dziewiątey rano. Przed nami Proboszczem Parafii Buczek Urzędnikiem Stanu Cywilnego Gminy Buczek Powiatu Szadkowskiego w Woiewództwie Kaliskim Stawili się Jan Andersz liczący lat trzydzieści cztery, Wilchelm Andersz liczący lat trzydzieści, synowie zmarłego, rolnicy w wsi Zelowie zamieszkali i oświadczyli nam iż dnia drugiego miesiąca Października o godzinie drugiey po północy roku bieżącego w Domu pod numerem pięćdziesiąt pięć syna swego Wilchelma Andersz syna swego umarł Wacław Andersz liczący lat ośmdziesiąt wdowiec. Po czem przekonaliśmy się naocznie o śmierci zmarłego. A że oświadczaiący pisać nie umieią przeto Akt ninieyszy zeyścia po przeczytaniu onego stawaiącym przez nas tylko podpisany został. Xiądz Karol Ochmanowski Proboszcz Parafii Buczek Urzędnik Cywilny."
+      ]
     }
   },
   "pary": [
@@ -4494,7 +4506,9 @@
           ]
         ],
         "uwaga": "Rok urodzenia według drzewa na MyHeritage; pozostałe dane według aktu ślubu syna Józefa z 1828 roku.",
-        "ur": "1771"
+        "ur": "1771",
+        "zm": "przed 1834",
+        "zm_data": "przed 3 sierpnia 1834"
       },
       "ona": {
         "imie": "Maria",
@@ -4502,24 +4516,152 @@
         "fakty": [
           [
             "Nazwisko po mężu",
-            "Gąsiorowska"
+            "Gąsiorowska, z drugiego ślubu Jelonek"
+          ],
+          [
+            "Drugi mąż",
+            "Fryderyk Jelonek (żył w 1834)"
+          ],
+          [
+            "Mieszkała",
+            "Zelów, przy synu Józefie (1834)"
           ]
         ],
-        "uwaga": "Daty i miejsca według drzewa na MyHeritage; nazwisko po akcie ślubu syna Józefa z 1828 roku.",
+        "uwaga": "Data i miejsce śmierci, rodzice i drugie małżeństwo według aktu zgonu z 1834 roku; rok i miejsce urodzenia według drzewa na MyHeritage.",
         "ur": "1776",
         "ur_miejsce": "Masów (Massow), Łubniany",
         "zm": "1834",
         "zm_data": "3 sierpnia 1834",
-        "zm_miejsce": "Zelów"
+        "zm_miejsce": "Zelów",
+        "ojciec": "Wacław Andersz",
+        "matka": "Elżbieta Andersz",
+        "rodzice": "waclaw-i-elzbieta"
       },
       "lista_dzieci": [
         {
           "imie": "Józef",
           "opis": "ur. 5 grudnia 1802, zm. 22 stycznia 1855",
           "strona": "jozef-i-elzbieta"
+        },
+        {
+          "imie": "Franciszek",
+          "opis": "żył w 1834 (akt zgonu matki)"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Śmierć Marii",
+          "lata": "1834",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Marii",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/maria-andersz-akt-zgonu-1834.jpg",
+                    "podpis": "Księga zgonów, akt nr 37",
+                    "zrodlo": "Parafia ewangelicka w Zelowie, akt nr 37/1834. Archiwum Państwowe w Łodzi",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=tUNjv3Mhs77U5F-wpSD6X5AvR1eU9KvW_48Q_mL3ubdJpDYcOZ8m6HG2er_OXrqn&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=035-039.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Maria zmarła w Zelowie 3 sierpnia 1834 roku o trzeciej po południu, w wieku 58 lat. Mieszkała przy synu Józefie, który zgłosił zgon razem z płóciennikiem Janem Cejnarem (w podpisie Johann Zeinar)."
+                },
+                {
+                  "akapit": "Była córką Wacława i Elżbiety Anderszów ze wsi Massowa na Śląsku. Po śmierci Józefa Gąsiorowskiego wyszła za Fryderyka Jelonka. Zostawiła owdowiałego męża i dwóch synów z pierwszego małżeństwa, Józefa i Franciszka."
+                },
+                {
+                  "akt": "maria-jelonek-zgon-1834"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waclaw-i-elzbieta",
+      "pokolenie": 7,
+      "podtytul": "rodzice Marii Andersz",
+      "on": {
+        "imie": "Wacław",
+        "nazwisko": "Andersz",
+        "ur": "ok. 1744",
+        "zm": "1824",
+        "zm_data": "2 października 1824",
+        "zm_miejsce": "Zelów",
+        "fakty": [
+          [
+            "Zawód",
+            "gospodarz"
+          ],
+          [
+            "Pochodził",
+            "Massow (Masów) na Śląsku"
+          ]
+        ],
+        "uwaga": "Rok urodzenia obliczony z wieku w akcie zgonu (80 lat)."
+      },
+      "ona": {
+        "imie": "Elżbieta",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "przed 1824",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Andersz"
+          ]
+        ],
+        "uwaga": "Dane według aktów zgonu męża (1824) i córki (1834). Nazwiska panieńskiego nie znamy."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Maria",
+          "strona": "jozef-i-maria",
+          "opis": "ok. 1776–1834"
+        },
+        {
+          "imie": "Jan",
+          "opis": "ur. ok. 1790; w 1824 rolnik w Zelowie"
+        },
+        {
+          "imie": "Wilhelm",
+          "opis": "ur. ok. 1794; w 1824 rolnik w Zelowie"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Śmierć Wacława",
+          "lata": "1824",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Wacława",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/waclaw-andersz-akt-zgonu-1824.jpg",
+                    "podpis": "Księga zgonów, akt nr 23 (dół lewej strony i góra prawej)",
+                    "zrodlo": "Parafia Buczek, akt nr 23/1824. Archiwum Państwowe w Łodzi",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=Lyd0ZGqWrdqgj-HFCh_YDS0hRn1QqcjqbyxcuzWzE-Gw4y31v4Bpxpxbv0zBLukt&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=020-027.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Wacław Andersz zmarł w Zelowie 2 października 1824 roku o drugiej w nocy, w domu syna Wilhelma pod numerem 55. Miał 80 lat i był wdowcem."
+                },
+                {
+                  "akapit": "Zgon zgłosili dwa dni później jego synowie Jan i Wilhelm, rolnicy z Zelowa. Obaj nie umieli pisać."
+                },
+                {
+                  "akt": "waclaw-andersz-zgon-1824"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "jan-i-anna-jersak",
