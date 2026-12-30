@@ -249,7 +249,7 @@ def element(el):
     if "akt" in el:
         # pełny tekst aktu z "akty" w rodzina.json: oryginał, a pod nim przekład
         a = data["akty"][el["akt"]]
-        lang = {"rosyjski": "ru"}.get(a["jezyk"], "pl")
+        lang = {"rosyjski": "ru", "czeski": "cs"}.get(a["jezyk"], "pl")
         def blok(tytul, akapity, lg):
             return (f'<details class="akt"><summary>{tytul}</summary><div lang="{lg}">'
                     + "".join(f"<p>{e(x)}</p>" for x in akapity) + '</div></details>')
