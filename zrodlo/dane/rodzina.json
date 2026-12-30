@@ -5091,25 +5091,72 @@
       "on": {
         "imie": "Vavřinec",
         "nazwisko": "Němeček",
-        "ur": "",
-        "zm": "",
-        "fakty": [],
-        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+        "ur": "1746",
+        "zm": "1794",
+        "fakty": [
+          [
+            "Pełne imiona",
+            "Vavřinec Lorenc (Wawrzyn)"
+          ],
+          [
+            "Zawód",
+            "kowal w Czerminie"
+          ],
+          [
+            "Urząd",
+            "ławnik (konšel) w Wielkim Taborze (1789)"
+          ],
+          [
+            "Ślub z Heleną",
+            "17 maja 1770, Wielki Tabor"
+          ],
+          [
+            "Drugi ślub",
+            "1 lipca 1781, z Johaną Petrákovą"
+          ],
+          [
+            "Trzecie małżeństwo",
+            "z Šarlotą Izopovą"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net).",
+        "ur_miejsce": "Čermín (Czermin)",
+        "zm_data": "23 maja 1794",
+        "zm_miejsce": "Velký Friedrichův Tábor (Tabor Wielki)",
+        "ojciec": "Vavřín Lorenc Němeček",
+        "matka": "Dorota",
+        "rodzice": "vavrin-i-dorota-nemecek"
       },
       "ona": {
         "imie": "Helena",
         "nazwisko": "Blasius",
-        "ur": "",
-        "zm": "",
+        "ur": "1747",
+        "zm": "1781",
         "fakty": [
           [
             "Nazwisko po mężu",
             "Němečková"
+          ],
+          [
+            "Ślub",
+            "17 maja 1770, w wieku 23 lat"
+          ],
+          [
+            "Inne zapisy",
+            "Blasiussin"
           ]
         ],
-        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net).",
+        "zm_data": "5 maja 1781",
+        "zm_miejsce": "Čermín (Czermin)",
+        "ojciec": "Jan Blasius",
+        "rodzice": "jan-blasius"
       },
       "lista_dzieci": [
+        {
+          "imie": "Anna",
+          "opis": "druga córka o tym imieniu"
+        },
         {
           "imie": "Anna",
           "strona": "jan-i-anna-jersak",
@@ -5137,7 +5184,7 @@
         },
         {
           "imie": "Fridrich",
-          "opis": ""
+          "opis": "z trzeciego małżeństwa, z Šarlotą Izopovą"
         }
       ],
       "tresc": []
@@ -5371,6 +5418,123 @@
         },
         {
           "imie": "Lidmila",
+          "opis": ""
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "vavrin-i-dorota-nemecek",
+      "pokolenie": 8,
+      "podtytul": "rodzice Vavřinca Němečka",
+      "on": {
+        "imie": "Vavřín Lorenc",
+        "nazwisko": "Němeček",
+        "ur": "1730 (?)",
+        "zm": "1761",
+        "zm_data": "10 października 1761",
+        "zm_miejsce": "Velký Friedrichův Tábor (Tabor Wielki)",
+        "fakty": [
+          [
+            "Zawód",
+            "gospodarz w Wielkim Taborze, jeden z założycieli kolonii"
+          ],
+          [
+            "W 1759",
+            "popierał Kosarina"
+          ],
+          [
+            "Wiek",
+            "31 lat"
+          ],
+          [
+            "Inne zapisy",
+            "Laurenty Nemeczek"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "ona": {
+        "imie": "Dorota",
+        "nazwisko": "",
+        "ur": "1715",
+        "zm": "1775",
+        "zm_data": "20 października 1775",
+        "zm_miejsce": "Velký Friedrichův Tábor (Tabor Wielki)",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Němečková"
+          ],
+          [
+            "Wiek",
+            "60 lat"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net). Nazwisko panieńskie nieznane."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Kateřina",
+          "opis": ""
+        },
+        {
+          "imie": "Vavřinec",
+          "strona": "vavrinec-i-helena-nemecek",
+          "opis": "1746–1794"
+        },
+        {
+          "imie": "Anna",
+          "opis": ""
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "jan-blasius",
+      "pokolenie": 8,
+      "podtytul": "ojciec Heleny Němečkovej",
+      "on": {
+        "imie": "Jan",
+        "nazwisko": "Blasius",
+        "ur": "",
+        "zm": "przed 1770",
+        "zm_data": "przed 1770",
+        "fakty": [
+          [
+            "Zawód",
+            "młynarz w Czerminie"
+          ],
+          [
+            "Inne zapisy",
+            "Blasiussin, Blasjusses, Blasii"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Johanna",
+          "opis": ""
+        },
+        {
+          "imie": "Helena",
+          "strona": "vavrinec-i-helena-nemecek",
+          "opis": "1747–1781"
+        },
+        {
+          "imie": "Karel",
+          "opis": ""
+        },
+        {
+          "imie": "Jan",
           "opis": ""
         }
       ],
