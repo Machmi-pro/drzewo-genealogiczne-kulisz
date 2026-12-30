@@ -4153,7 +4153,11 @@
         "fakty": [
           [
             "Zawód",
-            "rolnik, starszy wsi"
+            "rolnik, gospodarz w Małym Taborze (1759)"
+          ],
+          [
+            "Starszy zboru",
+            "1766, 1776"
           ],
           [
             "Mieszkał",
@@ -4168,12 +4172,12 @@
             "Johann Pospiszyl"
           ]
         ],
-        "uwaga": "Rok i miejsce urodzenia według drzewa na MyHeritage, śmierć i pochówek według aktu zgonu."
+        "uwaga": "Rok i miejsce urodzenia według drzewa na MyHeritage, śmierć i pochówek według aktu zgonu; losy według serwisu exulanti.genebaze.cz (Stodola_net)."
       },
       "ona": {
         "imie": "Anna",
         "nazwisko": "Komárková",
-        "ur": "1731",
+        "ur": "1731 (?)",
         "zm": "1786",
         "fakty": [
           [
@@ -4181,7 +4185,9 @@
             "Pospíšilová"
           ]
         ],
-        "uwaga": "Dane według drzewa na MyHeritage."
+        "uwaga": "Dane według drzewa na MyHeritage i serwisu exulanti.genebaze.cz (Stodola_net).",
+        "zm_data": "26 maja 1786",
+        "zm_miejsce": "Malý Friedrichův Tábor"
       },
       "lista_dzieci": [
         {
@@ -4211,6 +4217,72 @@
         }
       ],
       "tresc": [
+        {
+          "tytul": "Emigracja i Münsterberg",
+          "lata": "1742–1743",
+          "historie": [
+            {
+              "tytul": "Pierwsze lata na Śląsku",
+              "elementy": [
+                {
+                  "akapit": "Jan wyemigrował z Czech do Münsterbergu (Ziębic). W sierpniu 1742 roku był tam chrzestnym Václava Žákovskiego, a 29 lipca 1743 roku Bartłomieja Rychetskiego. W 1743 roku gospodarzył razem z rodzicami w Domslavicach."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "exulanti.genebaze.cz (Stodola_net)",
+                    "url": "http://exulanti.genebaze.cz/Stodola_net/index.html"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Rekrut i dezerter",
+          "lata": "ok. 1753",
+          "historie": [
+            {
+              "tytul": "Porwany do wojska",
+              "elementy": [
+                {
+                  "akapit": "Jan był jednym z założycieli Małego Taboru. Popadł w spór z zarządcą dóbr, a ten kazał go siłą oddać do wojska jako rekruta z Polski."
+                },
+                {
+                  "akapit": "Pospíšil zdezerterował i przez jakiś czas przebywał w Polsce. Około 1753 roku odważył się przyjść do Friedrichowego Taboru. Nauczyciel z Taboru doniósł na niego jako na dezertera, ale po dłuższych rozmowach Jana zwolniono z wojska."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "exulanti.genebaze.cz (Stodola_net)",
+                    "url": "http://exulanti.genebaze.cz/Stodola_net/index.html"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "W Taborze",
+          "lata": "1759–1776",
+          "historie": [
+            {
+              "tytul": "Gospodarz i starszy zboru",
+              "elementy": [
+                {
+                  "akapit": "W 1759 roku gospodarzył w Małym Taborze i w sporach kolonistów popierał Kosarina. W latach 1766 i 1776 był starszym zboru."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "exulanti.genebaze.cz (Stodola_net)",
+                    "url": "http://exulanti.genebaze.cz/Stodola_net/index.html"
+                  }
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Śmierć Jana",
           "lata": "1777",
