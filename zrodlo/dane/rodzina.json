@@ -4015,6 +4015,39 @@
           "lata": "listopad–grudzień 1802",
           "historie": [
             {
+              "tytul": "Odpis umowy z Czermina",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/andrs-umowa-zelow-1802-a.jpg",
+                    "podpis": "Odpis umowy o kupno Zelowa, Czermin, 20 listopada 1802, w pierwszej księdze zelowskiej (po czesku)",
+                    "zrodlo": "Tomáš Stodola, „Exulantský rod Andršů”, 2010",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/andrs-umowa-zelow-1802-b.jpg",
+                    "podpis": "Dalsze strony odpisu z nazwiskami kolonistów",
+                    "zrodlo": "Tomáš Stodola, „Exulantský rod Andršů”, 2010",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "20 listopada 1802 roku w Czerminie koloniści umówili się z Alexandrem de Korvin Petrozelinem w sprawie kupna Zelowa. Umowę po czesku przepisano do pierwszej księgi zelowskiej. Wśród nazwisk w odpisie są sołtys Jan Pospiszył (rychtář) i Jan Jrsak."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Tomáš Stodola, „Exulantský rod Andršů”, 2010 (prezentacja po czesku)",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf"
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Umowa o kupno wsi Zelów",
               "elementy": [
                 {
@@ -4599,6 +4632,18 @@
           [
             "Pochodził",
             "Massow (Masów) na Śląsku"
+          ],
+          [
+            "Grunt w Masowie",
+            "nr 1"
+          ],
+          [
+            "Grunt w Zelowie",
+            "nr 45, z synem Ignacym"
+          ],
+          [
+            "W opracowaniu",
+            "Václav Andrš"
           ]
         ],
         "uwaga": "Rok urodzenia obliczony z wieku w akcie zgonu (80 lat)."
@@ -4606,15 +4651,16 @@
       "ona": {
         "imie": "Elżbieta",
         "nazwisko": "",
-        "ur": "",
-        "zm": "przed 1824",
+        "ur": "ok. 1747",
+        "zm": "1824",
         "fakty": [
           [
             "Nazwisko po mężu",
             "Andersz"
           ]
         ],
-        "uwaga": "Dane według aktów zgonu męża (1824) i córki (1834). Nazwiska panieńskiego nie znamy."
+        "uwaga": "Imię według aktów zgonu męża (1824) i córki (1834); data śmierci i przybliżony rok urodzenia (zmarła mając 77 lat) według opracowania Tomáša Stodoli. Nazwiska panieńskiego nie znamy.",
+        "zm_data": "1 marca 1824"
       },
       "lista_dzieci": [
         {
@@ -4623,15 +4669,172 @@
           "opis": "ok. 1776–1834"
         },
         {
+          "imie": "Józef",
+          "opis": "ur. ok. 1779 (opracowanie Stodoli)"
+        },
+        {
           "imie": "Jan",
           "opis": "ur. ok. 1790; w 1824 rolnik w Zelowie"
         },
         {
           "imie": "Wilhelm",
           "opis": "ur. ok. 1794; w 1824 rolnik w Zelowie"
+        },
+        {
+          "imie": "Franciszka",
+          "opis": "ur. ok. 1793 (opracowanie Stodoli)"
+        },
+        {
+          "imie": "Ignacy",
+          "opis": "gospodarował z ojcem w Zelowie (opracowanie Stodoli)"
+        },
+        {
+          "imie": "Wacław",
+          "opis": "został w Masowie (opracowanie Stodoli)"
         }
       ],
       "tresc": [
+        {
+          "tytul": "Skąd przyszli Anderszowie",
+          "lata": "1620–1774",
+          "historie": [
+            {
+              "tytul": "Czescy wygnańcy",
+              "elementy": [
+                {
+                  "akapit": "Andršowie, po polsku Anderszowie, to rodzina czeskich exulantów, czyli ludzi, którzy opuścili Czechy z powodu wiary. Po bitwie pod Białą Górą (1620) katolicyzm stał się tam jedynym dozwolonym wyznaniem, a sto lat później, w czasie wojen śląskich, ruszyła nowa fala emigracji chłopów i rzemieślników. Od 1749 roku powstawały czeskie kolonie na pruskim Śląsku."
+                },
+                {
+                  "akapit": "Skąd dokładnie przyszli przodkowie Wacława, nie wiadomo. Autor opracowania podaje dwie możliwości: rodzina Václava i Kateřiny Andršów, uwięzionych w 1762 roku w Nitrze, albo rodzina chałupnika Martina Andrša ze Štěnkova, który wyemigrował w 1742 roku. Mogli też nie być z nimi spokrewnieni. Sam autor uważa, że raczej nie pochodzili od Martina i że trzeba ich szukać na wschodzie Czech."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Tomáš Stodola, „Exulantský rod Andršů”, 2010 (prezentacja po czesku)",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Masów",
+          "lata": "od 1774",
+          "historie": [
+            {
+              "tytul": "Dwa gospodarstwa na Śląsku",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/andrs-masow-grunt-15.jpg",
+                    "podpis": "Księga gruntowa Masowa: sprzedaż gruntu nr 15 po Jiříku (George) Andršu",
+                    "zrodlo": "Tomáš Stodola, „Exulantský rod Andršů”, 2010",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Anderszowie mieli w Masowie pod Opolem dwa gospodarstwa, zapewne od 1774 roku: nr 1 należał do Václava (potem do jego syna Václava), a nr 15 do Jiříka. Dzieci chrzcili w kościele ewangelickim w Opolu, a zmarłych chowali prawdopodobnie na cmentarzu w lesie koło Świerkli."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Tomáš Stodola, „Exulantský rod Andršů”, 2010 (prezentacja po czesku), księga gruntowa Masowa, sygn. 608, Archiwum w Opolu",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Zelów",
+          "lata": "1802–1822",
+          "historie": [
+            {
+              "tytul": "Odpis umowy z Czermina",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/andrs-umowa-zelow-1802-a.jpg",
+                    "podpis": "Odpis umowy o kupno Zelowa, Czermin, 20 listopada 1802, w pierwszej księdze zelowskiej (po czesku)",
+                    "zrodlo": "Tomáš Stodola, „Exulantský rod Andršů”, 2010",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/andrs-umowa-zelow-1802-b.jpg",
+                    "podpis": "Dalsze strony odpisu z nazwiskami kolonistów",
+                    "zrodlo": "Tomáš Stodola, „Exulantský rod Andršů”, 2010",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "20 listopada 1802 roku w Czerminie koloniści umówili się z Alexandrem de Korvin Petrozelinem w sprawie kupna Zelowa. Umowę po czesku przepisano do pierwszej księgi zelowskiej. Wśród nazwisk w odpisie są sołtys Jan Pospiszył (rychtář) i Jan Jrsak. Anderszowie byli wśród założycieli Zelowa."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Tomáš Stodola, „Exulantský rod Andršů”, 2010 (prezentacja po czesku)",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Wśród założycieli Zelowa",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/andrs-kosciol-zelow.jpg",
+                    "podpis": "Kościół ewangelicki w Zelowie, dawne zdjęcie",
+                    "zrodlo": "Tomáš Stodola, „Exulantský rod Andršů”, 2010",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "akapit": "W 1802 roku koloniści wykupili Zelów, a Anderszowie byli wśród założycieli i należeli do najzamożniejszych rodzin. Gruntów w Masowie przy tym nie sprzedali. Wacław z synem Ignacym mieli w Zelowie grunt nr 45 i gospodarował do 1818 roku. Jego syn Jan był współwłaścicielem gruntu nr 41, a Wilhelm miał grunt nr 83. Rodzina przyjaźniła się z organizatorem kupna Alexandrem Petrozelinem, który często był chrzestnym ich dzieci, i była blisko związana z Gąsiorowskimi."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Tomáš Stodola, „Exulantský rod Andršů”, 2010 (prezentacja po czesku)",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Jan Andrš, pierwszy wójt Zelowa",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/andrs-podpis-wojta-1821.jpg",
+                    "podpis": "Podpis wójta Jana Andrša (Anders, woyt) pod prośbą o wsparcie budowy kościoła, 1821",
+                    "zrodlo": "Tomáš Stodola, „Exulantský rod Andršů”, 2010",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Pierwszym znanym wójtem Zelowa był krewny z tej samej rodziny, Jan Andrš, syn Ondřeja. Urząd sprawował od 1807 roku i pełnił go jeszcze w 1822. Po 1824 roku przeniósł się z rodziną do Zduńskiej Woli."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Tomáš Stodola, „Exulantský rod Andršů”, 2010 (prezentacja po czesku)",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf"
+                  }
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Śmierć Wacława",
           "lata": "1824",
@@ -4656,6 +4859,30 @@
                 },
                 {
                   "akt": "waclaw-andersz-zgon-1824"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Dalsze losy rodu",
+          "lata": "1842–2010",
+          "historie": [
+            {
+              "tytul": "Z Zelowa w świat",
+              "elementy": [
+                {
+                  "akapit": "Wilhelm, najstarszy syn Wilhelma, urodzony w 1820 roku, ożenił się w 1842 roku z Karoliną Fibich. Gdy w Zelowie zaczęło brakować ziemi, jego rodzina w latach 60. XIX wieku ruszyła na wschód, przez Żyrardów i Marienberg na Ukrainę, gdzie Anderszowie zakładali wsie Aleksandrówka i Bohemka. W latach 30. XX wieku kilku z nich zginęło w stalinowskich czystkach i na Syberii."
+                },
+                {
+                  "akapit": "Anderszowie trafili też do USA (Dakota Południowa, gdzie przyjęli nazwisko Andersh), do Michałówki, Kanady i Brazylii, dokąd w 1929 roku wyjechał Teofil z Pożdżenic. W drugiej wojnie światowej Anderszowie walczyli po obu stronach frontu. W 2010 roku w Zelowie odbył się pierwszy międzynarodowy zjazd rodu."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Tomáš Stodola, „Exulantský rod Andršů”, 2010 (prezentacja po czesku)",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf"
+                  }
                 }
               ]
             }
@@ -4813,6 +5040,39 @@
           "tytul": "Kupno Zelowa",
           "lata": "listopad–grudzień 1802",
           "historie": [
+            {
+              "tytul": "Odpis umowy z Czermina",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/andrs-umowa-zelow-1802-a.jpg",
+                    "podpis": "Odpis umowy o kupno Zelowa, Czermin, 20 listopada 1802, w pierwszej księdze zelowskiej (po czesku)",
+                    "zrodlo": "Tomáš Stodola, „Exulantský rod Andršů”, 2010",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/andrs-umowa-zelow-1802-b.jpg",
+                    "podpis": "Dalsze strony odpisu z nazwiskami kolonistów",
+                    "zrodlo": "Tomáš Stodola, „Exulantský rod Andršů”, 2010",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "20 listopada 1802 roku w Czerminie koloniści umówili się z Alexandrem de Korvin Petrozelinem w sprawie kupna Zelowa. Umowę po czesku przepisano do pierwszej księgi zelowskiej. Wśród nazwisk w odpisie są sołtys Jan Pospiszył (rychtář) i Jan Jrsak."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Tomáš Stodola, „Exulantský rod Andršů”, 2010 (prezentacja po czesku)",
+                    "url": "http://exulanti.genebaze.cz/Ke_stazeni/Andrs_novy.pdf"
+                  }
+                }
+              ]
+            },
             {
               "tytul": "Umowa o kupno wsi Zelów",
               "elementy": [
