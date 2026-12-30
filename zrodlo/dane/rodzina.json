@@ -4905,9 +4905,29 @@
           [
             "W drzewie MyHeritage",
             "Jan Jersák"
+          ],
+          [
+            "Gospodarz",
+            "w Erdmannsdorfie, potem w Zelowie"
+          ],
+          [
+            "Zelów",
+            "przybył z Erdmannsdorfu; wśród pierwszych kolonistów (1803)"
+          ],
+          [
+            "Posesja",
+            "nr 11 (spis z 1813); w spisie gospodarzy z 14 września 1820"
+          ],
+          [
+            "Ślub",
+            "21 kwietnia 1793"
+          ],
+          [
+            "Inne zapisy",
+            "Johann Girsak; najpierw „junior”, potem „stary Jersak”"
           ]
         ],
-        "uwaga": "Daty, miejsca i rodzice według drzewa na MyHeritage; zamieszkanie według aktu ślubu córki Elżbiety z 1828 roku.",
+        "uwaga": "Daty, miejsca i rodzice według drzewa na MyHeritage i serwisu exulanti.genebaze.cz (Stodola_net); zamieszkanie w 1828 roku według aktu ślubu córki Elżbiety.",
         "ur": "1770",
         "ur_data": "14 listopada 1770",
         "ur_miejsce": "Čermín (Czermin)",
@@ -4933,11 +4953,21 @@
           [
             "W drzewie MyHeritage",
             "Anna Němečková"
+          ],
+          [
+            "Ślub",
+            "21 kwietnia 1793"
           ]
         ],
-        "uwaga": "Lata życia według drzewa na MyHeritage; nazwisko panieńskie według indeksu Geneteka.",
+        "uwaga": "Daty, miejsce urodzenia i rodzice według serwisu exulanti.genebaze.cz (Stodola_net) i drzewa na MyHeritage; nazwisko panieńskie także według indeksu Geneteka.",
         "ur": "1774",
-        "zm": "1841"
+        "zm": "1841",
+        "ur_data": "4 listopada 1774",
+        "ur_miejsce": "Čermín (Czermin)",
+        "zm_data": "13 marca 1841",
+        "ojciec": "Vavřinec Němeček",
+        "matka": "Helena Blasius",
+        "rodzice": "vavrinec-i-helena-nemecek"
       },
       "lista_dzieci": [
         {
@@ -4972,6 +5002,10 @@
         {
           "imie": "Maria",
           "opis": "żona Macieja Pospiecha, zm. 29 marca 1864"
+        },
+        {
+          "imie": "Samuel",
+          "opis": "według serwisu exulanti.genebaze.cz"
         }
       ],
       "tresc": [
@@ -5042,7 +5076,7 @@
                   }
                 },
                 {
-                  "akapit": "Dokumenty wymieniają Jana Jersaka (w odpisie: Jan Jrsak). Nie rozstrzygają, czy chodzi o tego Jana, który miał wtedy 32 lata, czy o jego ojca Johanna (Jana) Jirsaka."
+                  "akapit": "Według serwisu exulanti.genebaze.cz ławnikiem w Bachowicach był ojciec, Johann (Jan) Jirsak. Jan Jrsak z odpisu widnieje wśród kolonistów z Erdmannsdorfu (21 listopada 1802), a z Erdmannsdorfu przybył do Zelowa syn, więc to prawdopodobnie on."
                 }
               ]
             }
@@ -5051,36 +5085,109 @@
       ]
     },
     {
+      "id": "vavrinec-i-helena-nemecek",
+      "pokolenie": 7,
+      "podtytul": "rodzice Anny Jersak",
+      "on": {
+        "imie": "Vavřinec",
+        "nazwisko": "Němeček",
+        "ur": "",
+        "zm": "",
+        "fakty": [],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "ona": {
+        "imie": "Helena",
+        "nazwisko": "Blasius",
+        "ur": "",
+        "zm": "",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Němečková"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Anna",
+          "strona": "jan-i-anna-jersak",
+          "opis": "1774–1841"
+        },
+        {
+          "imie": "Anna",
+          "opis": ""
+        },
+        {
+          "imie": "Lorenc",
+          "opis": ""
+        },
+        {
+          "imie": "Marie",
+          "opis": ""
+        },
+        {
+          "imie": "Kateřina Ráchel",
+          "opis": ""
+        },
+        {
+          "imie": "Jan Lorenc",
+          "opis": ""
+        },
+        {
+          "imie": "Fridrich",
+          "opis": ""
+        }
+      ],
+      "tresc": []
+    },
+    {
       "id": "johann-i-anna-jirsak",
       "pokolenie": 7,
       "podtytul": "rodzice Jana Jersaka",
       "on": {
         "imie": "Johann (Jan)",
         "nazwisko": "Jirsak",
-        "ur": "1747",
-        "zm": "1826",
+        "ur": "1746",
+        "zm": "1821",
         "fakty": [
           [
             "Zawód",
-            "kolonista, tkacz"
+            "gospodarz i tkacz w Czerminie"
           ],
           [
             "Ślub",
-            "26 września 1769, Tabor Wielki"
+            "26 września 1769, Czermin lub Wielki Tabor"
+          ],
+          [
+            "Gospodarz",
+            "w Sophienthalu"
           ],
           [
             "Urząd",
-            "ławnik kolonii bachowskiej (1802)"
+            "ławnik (konšel) w Bachowicach"
+          ],
+          [
+            "Zelów",
+            "przybył z Sophienthalu; wśród pierwszych kolonistów (1803)"
           ],
           [
             "Własność",
             "posesja nr 32 w Zelowie (spis z 1813)"
+          ],
+          [
+            "Wiek",
+            "75 lat"
+          ],
+          [
+            "W drzewie MyHeritage",
+            "ur. 1747, zm. 22 grudnia 1826 w Zelowie"
           ]
         ],
-        "uwaga": "Dane według drzewa na MyHeritage. Ławnik Jan Jersak z Bachowic występuje w umowie kupna Zelowa z 1802 roku.",
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net) i drzewa na MyHeritage. Ławnik Jan Jersak z Bachowic występuje w umowie kupna Zelowa z 1802 roku.",
         "ur_miejsce": "Grodziec (Fridrichův Hradec)",
-        "zm_data": "22 grudnia 1826",
-        "zm_miejsce": "Zelów",
+        "zm_data": "14 lipca 1821",
         "ojciec": "Václav Jirsák",
         "matka": "Kateřina",
         "rodzice": "vaclav-i-katerina"
@@ -5094,9 +5201,17 @@
           [
             "Nazwisko po mężu",
             "Jirsáková"
+          ],
+          [
+            "Inne zapisy",
+            "Niewieczerzal, Newetzersal, Newetzerzal"
           ]
         ],
-        "uwaga": "Dane według drzewa na MyHeritage."
+        "uwaga": "Dane według drzewa na MyHeritage i serwisu exulanti.genebaze.cz (Stodola_net).",
+        "zm_data": "28 maja 1773",
+        "ojciec": "Jan Nevečeřal",
+        "matka": "Dorota Kořínková",
+        "rodzice": "jan-i-dorota-neveceral"
       },
       "lista_dzieci": [
         {
@@ -5183,6 +5298,72 @@
       ]
     },
     {
+      "id": "jan-i-dorota-neveceral",
+      "pokolenie": 8,
+      "podtytul": "rodzice Anny Jirsákovej",
+      "on": {
+        "imie": "Jan",
+        "nazwisko": "Nevečeřal",
+        "ur": "",
+        "zm": "",
+        "fakty": [],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "ona": {
+        "imie": "Dorota",
+        "nazwisko": "Kořínková",
+        "ur": "",
+        "zm": "",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Nevečeřalová"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Anna",
+          "strona": "johann-i-anna-jirsak",
+          "opis": "1745–1773"
+        },
+        {
+          "imie": "Jan",
+          "opis": ""
+        },
+        {
+          "imie": "Marie",
+          "opis": ""
+        },
+        {
+          "imie": "Jana",
+          "opis": ""
+        },
+        {
+          "imie": "Alžběta",
+          "opis": ""
+        },
+        {
+          "imie": "Josef",
+          "opis": ""
+        },
+        {
+          "imie": "Kateřina",
+          "opis": ""
+        },
+        {
+          "imie": "Alžběta",
+          "opis": ""
+        },
+        {
+          "imie": "Lidmila",
+          "opis": ""
+        }
+      ],
+      "tresc": []
+    },
+    {
       "id": "vaclav-i-katerina",
       "pokolenie": 8,
       "podtytul": "rodzice Johanna Jirsaka i Anny Pospíšil",
@@ -5223,13 +5404,19 @@
         "nazwisko": "Jirsáková",
         "ur": "1723",
         "zm": "1785",
-        "fakty": [],
-        "uwaga": "Dane według drzewa na MyHeritage. Nazwisko panieńskie nieznane."
+        "fakty": [
+          [
+            "Wiek",
+            "62 lata"
+          ]
+        ],
+        "uwaga": "Dane według drzewa na MyHeritage i serwisu exulanti.genebaze.cz (Stodola_net). Nazwisko panieńskie nieznane.",
+        "zm_data": "12 kwietnia 1785"
       },
       "lista_dzieci": [
         {
           "imie": "Johann (Jan)",
-          "opis": "1747–1826 (MyHeritage)",
+          "opis": "1746–1821",
           "strona": "johann-i-anna-jirsak"
         },
         {
@@ -5302,7 +5489,7 @@
           ],
           [
             "Ślub",
-            "1709 (pozwolenie z 30 października)"
+            "1709, Sloveč (państwo dymokurskie); pozwolenie z 30 października"
           ]
         ],
         "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
@@ -5310,15 +5497,22 @@
       "ona": {
         "imie": "Alžběta",
         "nazwisko": "Chmelařová",
-        "ur": "",
-        "zm": "przed 1742",
+        "ur": "1693",
+        "zm": "1725",
         "fakty": [
           [
             "Nazwisko po mężu",
             "Jirsáková"
           ]
         ],
-        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net).",
+        "ur_data": "12 marca 1693",
+        "ur_miejsce": "Nový Dvůr",
+        "zm_data": "1 stycznia 1725",
+        "zm_miejsce": "Králova Lhota",
+        "ojciec": "Václav Chmelař",
+        "matka": "Dorota Šotolová",
+        "rodzice": "vaclav-i-dorota-chmelar"
       },
       "lista_dzieci": [
         {
@@ -5428,6 +5622,72 @@
       ]
     },
     {
+      "id": "vaclav-i-dorota-chmelar",
+      "pokolenie": 10,
+      "podtytul": "rodzice Alžběty Jirsákovej",
+      "on": {
+        "imie": "Václav",
+        "nazwisko": "Chmelař",
+        "ur": "",
+        "zm": "",
+        "fakty": [],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "ona": {
+        "imie": "Dorota",
+        "nazwisko": "Šotolová",
+        "ur": "",
+        "zm": "",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Chmelařová"
+          ]
+        ],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Alžběta",
+          "strona": "jan-i-alzbeta-jirsak",
+          "opis": "1693–1725"
+        },
+        {
+          "imie": "Jakub",
+          "opis": ""
+        },
+        {
+          "imie": "Jiří",
+          "opis": ""
+        },
+        {
+          "imie": "Magdalena",
+          "opis": ""
+        },
+        {
+          "imie": "Rozina",
+          "opis": ""
+        },
+        {
+          "imie": "Mikuláš",
+          "opis": ""
+        },
+        {
+          "imie": "Pavel",
+          "opis": ""
+        },
+        {
+          "imie": "Jan",
+          "opis": ""
+        },
+        {
+          "imie": "Kateřina",
+          "opis": ""
+        }
+      ],
+      "tresc": []
+    },
+    {
       "id": "vaclav-i-anna-jirsak",
       "pokolenie": 10,
       "podtytul": "rodzice Jana Jirsáka",
@@ -5451,11 +5711,21 @@
         "zm": "",
         "fakty": [
           [
+            "Pochodziła",
+            "Očelice"
+          ],
+          [
+            "Ślub",
+            "pozwolenie z 5 grudnia 1664 (?)"
+          ],
+          [
             "Nazwisko po mężu",
             "Jirsáková"
           ]
         ],
-        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net).",
+        "ojciec": "Václav Šafář",
+        "rodzice": "vaclav-safar"
       },
       "lista_dzieci": [
         {
@@ -5497,6 +5767,34 @@
         },
         {
           "imie": "Rozina",
+          "opis": ""
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "vaclav-safar",
+      "pokolenie": 11,
+      "podtytul": "ojciec Anny Jirsákovej",
+      "on": {
+        "imie": "Václav",
+        "nazwisko": "Šafář",
+        "ur": "",
+        "zm": "",
+        "fakty": [],
+        "uwaga": "Dane według serwisu exulanti.genebaze.cz (Stodola_net)."
+      },
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Anna",
+          "strona": "vaclav-i-anna-jirsak",
           "opis": ""
         }
       ],
