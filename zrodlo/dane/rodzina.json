@@ -797,6 +797,17 @@
         "Dnia 21 listopada 1802 roku powyższą umowę, w obecności tutejszego urzędu, jeszcze raz przeczytano niżej podpisanym tutejszym kolonistom, którzy dobrowolnie do niej przystępują i [zobowiązują się] dotrzymać jej we wszystkich punktach pod wyżej wymienioną karą […]"
       ],
       "uwaga": "Odczyt z rękopisu na zdjęciach; miejsca nieczytelne oznaczone […], niepewne (?)."
+    },
+    "dorota-szaub-1888": {
+      "jezyk": "rosyjski",
+      "oryginal": [
+        "259. Вымысловъ. Состоялось въ Пабяницахъ Сентября двадцать четвертаго / Октября шестаго дня тысяча восемьсотъ восемьдесятъ восьмого года въ десять часовъ утромъ. Явились Эдуардъ Шнайда земледѣлецъ жительствующій въ Вымысловѣ шестидесяти лѣтъ и Мартинъ Шаубъ земледѣлецъ жительствующій въ Марковкѣ пятидесяти двухъ лѣтъ и объявили, что сего числа въ часъ утромъ умерла въ Вымысловѣ тамъ жительствовавшая Дорота Шаубъ урожденная Бастянъ восьмидесяти пяти лѣтъ отъ роду, родившаяся въ Раймерсвайлеръ, дочь Филипа и Магдалены урожденной Германъ (Herman) умершихъ супруговъ Бастянъ, вдова умершаго Даніила Шаубъ. По наочномъ удостовѣреніи о кончинѣ Дороты Шаубъ урожденной Бастянъ, актъ сей по прочтеніи нами только подписанъ, потому что присутствующіе неграмотны.",
+        "Пасторъ Циммеръ"
+      ],
+      "przeklad": [
+        "259. Wymysłów. Działo się w Pabianicach 24 września / 6 października 1888 roku o dziesiątej rano. Stawili się Eduard Sznajda, rolnik zamieszkały w Wymysłowie, lat 60, i Martin Szaub, rolnik zamieszkały w Markówce, lat 52, i oświadczyli, że tego dnia o pierwszej w nocy zmarła w Wymysłowie, tam zamieszkała, Dorota Szaub z domu Bastian, lat 85, urodzona w Reimersweiler, córka zmarłych małżonków Bastian, Filipa i Magdaleny z domu Herman, wdowa po zmarłym Danielu Szaub. Po naocznym przekonaniu się o zgonie Doroty Szaub z domu Bastian akt ten po przeczytaniu został podpisany tylko przez nas, ponieważ obecni są niepiśmienni.",
+        "Pastor Zimmer"
+      ]
     }
   },
   "pary": [
@@ -7675,15 +7686,19 @@
           [
             "W wywodzie",
             "Dorothea Luise Bastian"
+          ],
+          [
+            "Wiek w chwili śmierci",
+            "85 lat"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu córki Doroty z 1874 roku. Daty i miejsca urodzenia i śmierci oraz rodzice według wywodu przodków Adolfa Schliefke.",
+        "uwaga": "Śmierć, miejsce urodzenia i rodzice według aktu zgonu z 1888 roku. Datę urodzenia podaje wywód przodków Adolfa Schliefke.",
         "ur": "1802",
         "ur_data": "20 listopada 1802",
         "ur_miejsce": "Reimersweiler (Alzacja)",
         "zm": "1888",
         "zm_data": "6 października 1888",
-        "zm_miejsce": "Wymysław koło Pabianic",
+        "zm_miejsce": "Wymysłów",
         "rodzice": "johann-philipp-i-marie-magdalena",
         "ojciec": "Johann Philipp Bastian",
         "matka": "Marie Magdalena z d. Hermann"
@@ -7699,7 +7714,37 @@
           "opis": "ur. 2 lutego 1837, Markówka; po mężu Weichert, potem Eichelt"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Śmierć Doroty",
+          "lata": "1888",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Doroty",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/dorota-szaub-akt-zgonu-1888.jpg",
+                    "podpis": "Akt zgonu Doroty, nr 259, w języku rosyjskim",
+                    "zrodlo": "Parafia ewangelicka Pabianice, akt nr 259/1888",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=AhxxO_Vc1yi11zU6_ChPVgq9QzFtptklZl4AHmldx9cpMftpYfwn0tE2ZTYLmlI6JD4l7LzDxA9VPYzFpH9Uow,,&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=256-261.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Dorota zmarła w Wymysłowie 6 października 1888 roku (24 września starego stylu) o pierwszej w nocy, w wieku 85 lat. Urodziła się w Reimersweiler w Alzacji jako córka Filipa Bastiana i Magdaleny z domu Herman. Była wdową po Danielu Szaubie."
+                },
+                {
+                  "akapit": "Śmierć zgłosili Eduard Sznajda, rolnik z Wymysłowa, i Martin Szaub, rolnik z Markówki, lat 52."
+                },
+                {
+                  "akt": "dorota-szaub-1888"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "johann-martin-i-eva",
