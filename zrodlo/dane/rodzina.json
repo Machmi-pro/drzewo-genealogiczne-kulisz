@@ -829,6 +829,13 @@
         "Majątek przywieziony: gotówka 264, dokumenty sądowe 1100, konie 100, razem 1464.",
         "Zajęcie: rolnik. Klasa świadczeń dla kolonisty: druga. Departament: kaliski. Odległość w milach: 137. Uwagi: jak poprzedni (o poprzednim na liście napisano, że to człowiek równie zręczny jak uczciwy i znający się na uprawie roli)."
       ]
+    },
+    "ewa-katarzyna-schaub-1829": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Kolonia Markówka. 38. Działo się w Pabianicach, dnia dwudziestego ósmego września, przed południem o godzinie dziesiątey, Roku tysiąc ośmset dwudziestego dziewiątego. Stawili się Henryk Weber, komornik z Markówki, lat trzydzieści liczący, i Ferdynand Nitschke, Kościelny Parafii Ewangielickiey Pabianice, lat sześćdziesiąt pięć maiący, i oświadczyli: że w dniu dwudziestym siódmym miesiąca bieżącego, w nocy o godzinie drugiey, w Markówce umarła: Ewa Katarzyna Szaub, z Ekkertów, małżonka Marcina Szaub w Markówce zamieszkałego, licząca lat sześćdziesiąt i sześć, zostawiwszy po sobie prócz wspomnionego męża Marcina Szaub ośmioro dzieci, synów: Michała; Marcina; Fryderyka i Daniela; córki: Dorotę zamężną Michalską (?); Elźbietę zamężną Hohlweger (?); Małgorzatę zamężną Weber. Po przekonaniu się naocznie o zeyściu Ewy Katarzyny Szaub, Akt ten stawaiącym, z których pierwszy iest zięciem zmarłey, przeczytany i podpisany został.",
+        "Ferdinand Nitschke. Heinrich Weber. X. D. Biedermann (?)"
+      ]
     }
   },
   "pary": [
@@ -7845,9 +7852,33 @@
       },
       "lista_dzieci": [
         {
+          "imie": "Michał",
+          "opis": "akt zgonu matki, 1829"
+        },
+        {
+          "imie": "Marcin",
+          "opis": "akt zgonu matki, 1829"
+        },
+        {
+          "imie": "Fryderyk",
+          "opis": "akt zgonu matki, 1829"
+        },
+        {
           "imie": "Daniel",
           "opis": "1794–1857 (wywód przodków)",
           "strona": "daniel-i-dorota"
+        },
+        {
+          "imie": "Dorota",
+          "opis": "po mężu Michalska (?) (akt zgonu matki, 1829)"
+        },
+        {
+          "imie": "Elżbieta",
+          "opis": "po mężu Hohlweger (?) (akt zgonu matki, 1829)"
+        },
+        {
+          "imie": "Małgorzata",
+          "opis": "po mężu Weber (akt zgonu matki, 1829)"
         }
       ],
       "tresc": [
@@ -7892,6 +7923,32 @@
               ]
             }
           ]
+        },
+        {
+          "tytul": "Śmierć Ewy Katarzyny",
+          "lata": "1829",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Ewy Katarzyny",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/ewa-katarzyna-schaub-akt-zgonu-1829.jpg",
+                    "podpis": "Akt zgonu Ewy Katarzyny, nr 38, w języku polskim",
+                    "zrodlo": "Parafia ewangelicka Pabianice, akt nr 38/1829. Archiwum Państwowe w Łodzi",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=zUbFISix45eWIIkNlWuc4GKcLNdhuYqc3YzHNNO9o8SMq6yq4qfHoNQ_ZG5LK3yZRJgR1xDn8iDnVxxK2U3Jaw,,&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=35-38.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Ewa Katarzyna Szaub z domu Eckhardt zmarła w Markówce 27 września 1829 roku o drugiej w nocy, w wieku 66 lat. Zostawiła męża Marcina i ośmioro dzieci: synów Michała, Marcina, Fryderyka i Daniela oraz córki Dorotę, Elżbietę i Małgorzatę z ich mężami. Śmierć zgłosili jej zięć Henryk Weber, komornik z Markówki, i Ferdynand Nitschke, kościelny parafii."
+                },
+                {
+                  "akt": "ewa-katarzyna-schaub-1829"
+                }
+              ]
+            }
+          ]
         }
       ],
       "ona": {
@@ -7901,9 +7958,17 @@
           [
             "Nazwisko po mężu",
             "Schaub"
+          ],
+          [
+            "W akcie zgonu",
+            "Ewa Katarzyna Szaub z Ekkertów"
+          ],
+          [
+            "Wiek w chwili śmierci",
+            "66 lat"
           ]
         ],
-        "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
+        "uwaga": "Śmierć według aktu zgonu z 1829 roku. Data i miejsce urodzenia oraz rodzice według wywodu przodków Adolfa Schliefke.",
         "ur": "1763",
         "ur_data": "2 czerwca 1763",
         "ur_miejsce": "Drachenbronn (Alzacja)",
