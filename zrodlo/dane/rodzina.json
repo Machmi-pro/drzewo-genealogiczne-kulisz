@@ -854,6 +854,13 @@
         "Jan Wenk. H. Wietmann. X. Bartel (?)",
         "Dopisek na marginesie: zobacz Akt zejścia z r. 1855 № 73."
       ]
+    },
+    "rozalia-dawid-1856": {
+      "jezyk": "polski",
+      "oryginal": [
+        "W: Ostrów. 22. Działo się w Pabianicach dnia trzeciego / piętnastego Marca tysiąc ośmset pięćdziesiątego szóstego roku o godzinie czwartej popołudniu. Stawili się Wojciech Dawid, owczarz w Ostrowie zamieszkały, lat siedmdziesiąt jeden mający i Jakób Dawid, włodarz w mieście Łasku zamieszkały, lat trzydzieści ośm mający i oświadczyli nam, że w Ostrowie dnia czternastego miesiąca bieżącego o godzinie szóstej z rana umarła Rozalia Dawid z Słodczyńskich, żona owczarza, urodzona w Turz (?), z Szymona i Maryanny z Konów (?) małżonków Słodczyńskich rolników zmarłych, lat sześćdziesiąt dziewięć mająca, zostawiwszy po sobie prócz męża Wojciecha Dawid, owczarza w Ostrowie zamieszkałego, dziesięć dzieci: siedmiu synów: Jana; Jakóba; Karola; Feliksa; Piotra; Wojciecha i Franciszka; trzy córki: Joannę zamężną Rambę; Maryannę zamężną Dytrych i Rozalią owdowiałą Schmidt. Po przekonaniu się o zejściu Rozalii Dawid z Słodczyńskich Akt stawającym, z których pierwszy mężem, drugi synem zmarłej, przeczytany, przez nas tylko podpisany został, gdyż z stawających żaden pisać nie umie.",
+        "X. D. Biedermann (?)"
+      ]
     }
   },
   "pary": [
@@ -7261,17 +7268,29 @@
             "Słocianka (1817, 1820)"
           ],
           [
-            "W akcie z 1857",
+            "W aktach z 1856 i 1857",
             "Rozalia z Słodczyńskich"
+          ],
+          [
+            "Wiek w chwili śmierci",
+            "69 lat"
           ]
         ],
-        "uwaga": "Dane według aktu urodzenia córki Róży z 1834 roku, aktu drugiego ślubu męża z 1857 roku (data i miejsce śmierci) i aktu ślubu syna Wojciecha z 1861 roku. Rok urodzenia obliczony z wieku w akcie z 1834 roku.",
-        "ur": "ok. 1790",
+        "uwaga": "Śmierć, rodzice i miejsce urodzenia według aktu zgonu z 1856 roku; rok urodzenia obliczony z wieku w tym akcie. Nazwisko Słocińska według aktu ślubu syna z 1861 roku.",
+        "ur": "ok. 1787",
         "zm": "1856",
         "zm_data": "14 marca 1856",
-        "zm_miejsce": "Ostrów"
+        "zm_miejsce": "Ostrów",
+        "ur_miejsce": "Turze (?)",
+        "ojciec": "Szymon Słodczyński",
+        "matka": "Marianna z d. Kon (?)",
+        "rodzice": "szymon-i-marianna-slodczynscy"
       },
       "lista_dzieci": [
+        {
+          "imie": "Jan",
+          "opis": "akt zgonu matki, 1856"
+        },
         {
           "imie": "Jakub",
           "opis": "ur. 1817, Cieciołów (Geneteka, parafia Sternalice)"
@@ -7281,13 +7300,33 @@
           "opis": "ur. 1820, Sternalice (Geneteka)"
         },
         {
+          "imie": "Feliks (?)",
+          "opis": "akt zgonu matki, 1856"
+        },
+        {
+          "imie": "Piotr",
+          "opis": "akt zgonu matki, 1856"
+        },
+        {
           "imie": "Wojciech",
           "strona": "wojciech-i-marianna",
           "opis": "1828–1904; ur. w Sternalicach"
         },
         {
-          "imie": "Róża",
-          "opis": "ur. 17 grudnia 1834, Kowale"
+          "imie": "Franciszek",
+          "opis": "akt zgonu matki, 1856"
+        },
+        {
+          "imie": "Joanna",
+          "opis": "po mężu Ramba (akt zgonu matki, 1856)"
+        },
+        {
+          "imie": "Marianna",
+          "opis": "po mężu Dytrych (akt zgonu matki, 1856)"
+        },
+        {
+          "imie": "Róża (Rozalia)",
+          "opis": "ur. 17 grudnia 1834, Kowale; w 1856 wdowa Schmidt (?)"
         }
       ],
       "tresc": [
@@ -7315,6 +7354,32 @@
                 },
                 {
                   "akt": "roza-dawid-1834"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Śmierć Rozalii",
+          "lata": "1856",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Rozalii",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/rozalia-dawid-akt-zgonu-1856.jpg",
+                    "podpis": "Akt zgonu Rozalii, nr 22, w języku polskim",
+                    "zrodlo": "Parafia ewangelicka Pabianice, akt nr 22/1856",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=8YYcGPZIX8kmU4kd5k9MclH3H4EWY6aTiVNkSajwSuer-ziEfZqXsNBy8ZPrcfR6&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=022-027.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Rozalia zmarła w Ostrowie 14 marca 1856 roku o szóstej rano, w wieku 69 lat. Była córką rolników Szymona i Marianny Słodczyńskich. Zostawiła męża Wojciecha i dziesięcioro dzieci. Śmierć zgłosili mąż i syn Jakub, włodarz w Łasku."
+                },
+                {
+                  "akt": "rozalia-dawid-1856"
                 }
               ]
             }
@@ -7350,6 +7415,46 @@
           ]
         }
       ]
+    },
+    {
+      "id": "szymon-i-marianna-slodczynscy",
+      "pokolenie": 6,
+      "linia": "her",
+      "podtytul": "rodzice: Rozalia Dawid",
+      "on": {
+        "imie": "Szymon",
+        "nazwisko": "Słodczyński",
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik"
+          ]
+        ],
+        "uwaga": "Dane według aktu zgonu córki Rozalii z 1856 roku. W 1856 roku już nie żył.",
+        "ur": "",
+        "zm": "przed 1856"
+      },
+      "ona": {
+        "imie": "Marianna",
+        "nazwisko": "Kon (?)",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Słodczyńska"
+          ]
+        ],
+        "uwaga": "Dane według aktu zgonu córki Rozalii z 1856 roku. W 1856 roku już nie żyła.",
+        "ur": "",
+        "zm": "przed 1856"
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Rozalia",
+          "opis": "ok. 1787–1856",
+          "strona": "wojciech-dawid-i-rozalia"
+        }
+      ],
+      "tresc": []
     },
     {
       "id": "karol-i-zuzanna",
