@@ -7770,7 +7770,12 @@
       "on": {
         "imie": "Johann Martin",
         "nazwisko": "Schaub",
-        "fakty": [],
+        "fakty": [
+          [
+            "Działka w Markówce",
+            "nr 13, część II (1811)"
+          ]
+        ],
         "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
         "ur": "1764",
         "ur_data": "10 stycznia 1764",
@@ -7789,7 +7794,50 @@
           "strona": "daniel-i-dorota"
         }
       ],
-      "tresc": [],
+      "tresc": [
+        {
+          "tytul": "Ziemia w Markówce",
+          "lata": "1811",
+          "historie": [
+            {
+              "tytul": "Mapa kolonistów Hochweiler (Markówki)",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/markowka-mapa-1811.jpg",
+                    "podpis": "Karta kolonistom Hochweiler z obrębu wymysłowskiego, 1811",
+                    "zrodlo": "Archiwum Główne Akt Dawnych. Szukaj w Archiwach",
+                    "url": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/748e809bdb5cb088adc0556889763cb19867d16ef9ff71a5ccddaa7f9fcb77d7",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/markowka-mapa-1811-czesc-2.jpg",
+                    "podpis": "Fragment mapy: działki części II z nazwiskami",
+                    "zrodlo": "Archiwum Główne Akt Dawnych. Szukaj w Archiwach",
+                    "url": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/748e809bdb5cb088adc0556889763cb19867d16ef9ff71a5ccddaa7f9fcb77d7",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Na mapie z 1811 roku działka nr 13 w części II jest podpisana „Martin Szaub”."
+                },
+                {
+                  "akapit": "Mapa nosi tytuł „Karta kolonistom Hochweiler z obrębu wymisłowskiego Urzędu Leśnego Pabianic dodać się mających gruntów leśnych”, według reskryptu z Warszawy z 14 sierpnia 1811 roku. Hochweiler to dawna niemiecka nazwa Markówki."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "O nazwie:",
+                    "tekst": "Wsie regionu sieradzkiego: Markówka / Hochweiler",
+                    "url": "http://sieradzkiewsie.blogspot.com/2013/04/markowka.html"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "ona": {
         "imie": "Eva Chatharina",
         "nazwisko": "Eckhardt",
@@ -7898,6 +7946,10 @@
           [
             "Ślub",
             "23 lutego 1789, Oberbetschdorf (Alzacja)"
+          ],
+          [
+            "Działka w Markówce",
+            "nr 1, część II (1811) (?)"
           ]
         ],
         "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
@@ -7918,7 +7970,50 @@
           "strona": "daniel-i-dorota"
         }
       ],
-      "tresc": [],
+      "tresc": [
+        {
+          "tytul": "Ziemia w Markówce",
+          "lata": "1811",
+          "historie": [
+            {
+              "tytul": "Mapa kolonistów Hochweiler (Markówki)",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/markowka-mapa-1811.jpg",
+                    "podpis": "Karta kolonistom Hochweiler z obrębu wymysłowskiego, 1811",
+                    "zrodlo": "Archiwum Główne Akt Dawnych. Szukaj w Archiwach",
+                    "url": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/748e809bdb5cb088adc0556889763cb19867d16ef9ff71a5ccddaa7f9fcb77d7",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/markowka-mapa-1811-czesc-2.jpg",
+                    "podpis": "Fragment mapy: działki części II z nazwiskami",
+                    "zrodlo": "Archiwum Główne Akt Dawnych. Szukaj w Archiwach",
+                    "url": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/748e809bdb5cb088adc0556889763cb19867d16ef9ff71a5ccddaa7f9fcb77d7",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Na mapie z 1811 roku działka nr 1 w części II jest podpisana „Filips Bastian”. Imię Filip nosili wtedy w Markówce zarówno Johann Philipp, jak i jego ojciec Philipp, więc przypisanie jest niepewne (?)."
+                },
+                {
+                  "akapit": "Mapa nosi tytuł „Karta kolonistom Hochweiler z obrębu wymisłowskiego Urzędu Leśnego Pabianic dodać się mających gruntów leśnych”, według reskryptu z Warszawy z 14 sierpnia 1811 roku. Hochweiler to dawna niemiecka nazwa Markówki."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "O nazwie:",
+                    "tekst": "Wsie regionu sieradzkiego: Markówka / Hochweiler",
+                    "url": "http://sieradzkiewsie.blogspot.com/2013/04/markowka.html"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "ona": {
         "imie": "Marie Magdalena",
         "nazwisko": "Hermann",
@@ -7951,7 +8046,12 @@
       "on": {
         "imie": "Philipp",
         "nazwisko": "Bastian",
-        "fakty": [],
+        "fakty": [
+          [
+            "Działka w Markówce",
+            "nr 1, część II (1811) (?)"
+          ]
+        ],
         "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
         "ur": "1727",
         "ur_data": "16 stycznia 1727",
@@ -7970,7 +8070,50 @@
           "strona": "johann-philipp-i-marie-magdalena"
         }
       ],
-      "tresc": [],
+      "tresc": [
+        {
+          "tytul": "Ziemia w Markówce",
+          "lata": "1811",
+          "historie": [
+            {
+              "tytul": "Mapa kolonistów Hochweiler (Markówki)",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/markowka-mapa-1811.jpg",
+                    "podpis": "Karta kolonistom Hochweiler z obrębu wymysłowskiego, 1811",
+                    "zrodlo": "Archiwum Główne Akt Dawnych. Szukaj w Archiwach",
+                    "url": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/748e809bdb5cb088adc0556889763cb19867d16ef9ff71a5ccddaa7f9fcb77d7",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/markowka-mapa-1811-czesc-2.jpg",
+                    "podpis": "Fragment mapy: działki części II z nazwiskami",
+                    "zrodlo": "Archiwum Główne Akt Dawnych. Szukaj w Archiwach",
+                    "url": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/748e809bdb5cb088adc0556889763cb19867d16ef9ff71a5ccddaa7f9fcb77d7",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Na mapie z 1811 roku działka nr 1 w części II jest podpisana „Filips Bastian”. Może to być Philipp albo jego syn Johann Philipp (?)."
+                },
+                {
+                  "akapit": "Mapa nosi tytuł „Karta kolonistom Hochweiler z obrębu wymisłowskiego Urzędu Leśnego Pabianic dodać się mających gruntów leśnych”, według reskryptu z Warszawy z 14 sierpnia 1811 roku. Hochweiler to dawna niemiecka nazwa Markówki."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "O nazwie:",
+                    "tekst": "Wsie regionu sieradzkiego: Markówka / Hochweiler",
+                    "url": "http://sieradzkiewsie.blogspot.com/2013/04/markowka.html"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "ona": {
         "imie": "Maria Elisabeth",
         "nazwisko": "Bruckner",
