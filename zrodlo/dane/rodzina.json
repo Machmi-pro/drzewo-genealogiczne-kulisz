@@ -836,6 +836,15 @@
         "Kolonia Markówka. 38. Działo się w Pabianicach, dnia dwudziestego ósmego września, przed południem o godzinie dziesiątey, Roku tysiąc ośmset dwudziestego dziewiątego. Stawili się Henryk Weber, komornik z Markówki, lat trzydzieści liczący, i Ferdynand Nitschke, Kościelny Parafii Ewangielickiey Pabianice, lat sześćdziesiąt pięć maiący, i oświadczyli: że w dniu dwudziestym siódmym miesiąca bieżącego, w nocy o godzinie drugiey, w Markówce umarła: Ewa Katarzyna Szaub, z Ekkertów, małżonka Marcina Szaub w Markówce zamieszkałego, licząca lat sześćdziesiąt i sześć, zostawiwszy po sobie prócz wspomnionego męża Marcina Szaub ośmioro dzieci, synów: Michała; Marcina; Fryderyka i Daniela; córki: Dorotę zamężną Michalską (?); Elźbietę zamężną Hohlweger (?); Małgorzatę zamężną Weber. Po przekonaniu się naocznie o zeyściu Ewy Katarzyny Szaub, Akt ten stawaiącym, z których pierwszy iest zięciem zmarłey, przeczytany i podpisany został.",
         "Ferdinand Nitschke. Heinrich Weber. X. D. Biedermann (?)"
       ]
+    },
+    "anna-buttner-1800": {
+      "jezyk": "niemiecki",
+      "oryginal": [
+        "29. d. 13. (?) Junius ist in Lubowe die Wittwe des Wirth Gottfried Büttner Namens Anna geb. Kohlischin begraben, welche am 11. (?) hujus an Seitenstechen und in einem Alter von 53 Jahren verstorben."
+      ],
+      "przeklad": [
+        "29. Dnia 13 (?) czerwca pochowano w Lubowie wdowę po gospodarzu Gottfriedzie Büttnerze, imieniem Anna, z domu Kohlisch, która zmarła 11 (?) tego miesiąca na kłucie w boku, w wieku 53 lat."
+      ]
     }
   },
   "pary": [
@@ -2642,13 +2651,13 @@
       },
       "lista_dzieci": [
         {
+          "imie": "Anna",
+          "opis": "ur. ok. 1747, zm. 1800, Lubowo; wdowa po Gottfriedzie Büttnerze"
+        },
+        {
           "imie": "Krystian",
           "strona": "krystian-i-anna-dorota",
           "opis": "ok. 1750–1803; syn według MyHeritage (?)"
-        },
-        {
-          "imie": "Anna Elisabeth (Dorota)",
-          "opis": "1753–1806; po mężu Bitner (Büttner), według MyHeritage"
         },
         {
           "imie": "Christian (Kulisz)",
@@ -2656,6 +2665,32 @@
         }
       ],
       "tresc": [
+        {
+          "tytul": "Śmierć córki Anny",
+          "lata": "1800",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Anny Büttner",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/anna-buttner-akt-zgonu-1800.jpg",
+                    "podpis": "Księga zmarłych, rok 1800, wpis nr 29, w języku niemieckim",
+                    "zrodlo": "Archiwum Państwowe w Poznaniu. Szukaj w Archiwach",
+                    "url": "https://photos.szukajwarchiwach.gov.pl/713312579d4cc1ae2773062678acf2dc7acb4966719ea02658342a73ee55822b_max",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Anna z domu Kohlisch, wdowa po gospodarzu Gottfriedzie Büttnerze, zmarła w czerwcu 1800 roku w wieku 53 lat. Pochowano ją w Lubowie."
+                },
+                {
+                  "akt": "anna-buttner-1800"
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Śmierć Evy",
           "lata": "1821",
