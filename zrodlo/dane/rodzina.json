@@ -808,6 +808,27 @@
         "259. Wymysłów. Działo się w Pabianicach 24 września / 6 października 1888 roku o dziesiątej rano. Stawili się Eduard Sznajda, rolnik zamieszkały w Wymysłowie, lat 60, i Martin Szaub, rolnik zamieszkały w Markówce, lat 52, i oświadczyli, że tego dnia o pierwszej w nocy zmarła w Wymysłowie, tam zamieszkała, Dorota Szaub z domu Bastian, lat 85, urodzona w Reimersweiler, córka zmarłych małżonków Bastian, Filipa i Magdaleny z domu Herman, wdowa po zmarłym Danielu Szaub. Po naocznym przekonaniu się o zgonie Doroty Szaub z domu Bastian akt ten po przeczytaniu został podpisany tylko przez nas, ponieważ obecni są niepiśmienni.",
         "Pastor Zimmer"
       ]
+    },
+    "bastian-kolonisci-1804": {
+      "jezyk": "niemiecki",
+      "oryginal": [
+        "April 1804.",
+        "Namen der Kolonisten Familie: Phillip Bastian, 36, s. Ehefr. Magdalena geb. Herrmann, 39 J.",
+        "Kinder. Söhne: Philipp Heinrich v. 16, Philipp v. 12, Jacob v. 10 J. Töchter: Magdalena v. 6, Dorothea v. 1 J.",
+        "Knechte und Mägde: Knecht Johann Kraft Karcher v. 37 J. Personen Zahl der Familie: 8.",
+        "Vaterland: Reimersweiler, Bezirk Weissenburg im Dept. Niederrhein.",
+        "Importations Vermögen: baar Geld 264, gerichtl. Dokumente 1100, Pferde 100, Summa 1464.",
+        "Handthierung: Bauer. Klasse der Benefizien: 2te. Departement: Kalisch. Entfernung (Meilen): 137. Bemerkungen: Wie der Vorige."
+      ],
+      "przeklad": [
+        "Kwiecień 1804.",
+        "Rodzina kolonisty: Phillip Bastian, lat 36, z żoną Magdaleną z domu Herrmann, lat 39.",
+        "Dzieci. Synowie: Philipp Heinrich lat 16, Philipp lat 12, Jacob lat 10. Córki: Magdalena lat 6, Dorothea lat 1.",
+        "Parobcy i służące: parobek Johann Kraft Karcher, lat 37. Liczba osób w rodzinie: 8.",
+        "Pochodzenie: Reimersweiler, okręg Weissenburg, departament Dolnego Renu.",
+        "Majątek przywieziony: gotówka 264, dokumenty sądowe 1100, konie 100, razem 1464.",
+        "Zajęcie: rolnik. Klasa świadczeń dla kolonisty: druga. Departament: kaliski. Odległość w milach: 137. Uwagi: jak poprzedni (o poprzednim na liście napisano, że to człowiek równie zręczny jak uczciwy i znający się na uprawie roli)."
+      ]
     }
   },
   "pary": [
@@ -7733,6 +7754,41 @@
       ],
       "tresc": [
         {
+          "tytul": "Przyjazd Doroty",
+          "lata": "1804",
+          "historie": [
+            {
+              "tytul": "Lista kolonistów z kwietnia 1804",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/bastian-lista-kolonistow-1804.jpg",
+                    "podpis": "Lista rodzin kolonistów, kwiecień 1804, w języku niemieckim",
+                    "zrodlo": "Archiwum Główne Akt Dawnych. Szukaj w Archiwach",
+                    "url": "https://photos.szukajwarchiwach.gov.pl/8255838c57342b23fcd54f4963048f133b46c9874ec67e10fccc4933eede9af0_max",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/bastian-lista-kolonistow-1804-wiersz.jpg",
+                    "podpis": "Fragment listy: rodzina Bastianów",
+                    "zrodlo": "Archiwum Główne Akt Dawnych. Szukaj w Archiwach",
+                    "url": "https://photos.szukajwarchiwach.gov.pl/8255838c57342b23fcd54f4963048f133b46c9874ec67e10fccc4933eede9af0_max",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Dorota przyjechała z rodzicami jako małe dziecko. Na liście kolonistów z kwietnia 1804 roku Dorothea, córka Phillipa Bastiana i Magdaleny z domu Herrmann z Reimersweiler, ma rok."
+                },
+                {
+                  "akt": "bastian-kolonisci-1804"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "tytul": "Śmierć Doroty",
           "lata": "1888",
           "historie": [
@@ -7949,7 +8005,7 @@
           ],
           [
             "Działka w Markówce",
-            "nr 1, część II (1811) (?)"
+            "nr 1, część II (1811)"
           ]
         ],
         "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
@@ -7965,12 +8021,63 @@
       },
       "lista_dzieci": [
         {
+          "imie": "Philipp Heinrich",
+          "opis": "ur. ok. 1788 (lista kolonistów 1804)"
+        },
+        {
+          "imie": "Philipp",
+          "opis": "ur. ok. 1792 (lista kolonistów 1804)"
+        },
+        {
+          "imie": "Jacob",
+          "opis": "ur. ok. 1794 (lista kolonistów 1804)"
+        },
+        {
+          "imie": "Magdalena",
+          "opis": "ur. ok. 1798 (lista kolonistów 1804)"
+        },
+        {
           "imie": "Dorota",
           "opis": "1802–1888 (wywód przodków)",
           "strona": "daniel-i-dorota"
         }
       ],
       "tresc": [
+        {
+          "tytul": "Przyjazd kolonistów",
+          "lata": "1804",
+          "historie": [
+            {
+              "tytul": "Lista kolonistów z kwietnia 1804",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/bastian-lista-kolonistow-1804.jpg",
+                    "podpis": "Lista rodzin kolonistów, kwiecień 1804, w języku niemieckim",
+                    "zrodlo": "Archiwum Główne Akt Dawnych. Szukaj w Archiwach",
+                    "url": "https://photos.szukajwarchiwach.gov.pl/8255838c57342b23fcd54f4963048f133b46c9874ec67e10fccc4933eede9af0_max",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/bastian-lista-kolonistow-1804-wiersz.jpg",
+                    "podpis": "Fragment listy: rodzina Bastianów",
+                    "zrodlo": "Archiwum Główne Akt Dawnych. Szukaj w Archiwach",
+                    "url": "https://photos.szukajwarchiwach.gov.pl/8255838c57342b23fcd54f4963048f133b46c9874ec67e10fccc4933eede9af0_max",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "W kwietniu 1804 roku Phillip Bastian z Reimersweiler, lat 36, rolnik, był na liście kolonistów z żoną Magdaleną z domu Herrmann, piątką dzieci i parobkiem. Przywieźli majątek oszacowany na 1464 i mieli trafić do departamentu kaliskiego."
+                },
+                {
+                  "akt": "bastian-kolonisci-1804"
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Ziemia w Markówce",
           "lata": "1811",
@@ -7997,7 +8104,7 @@
                   }
                 },
                 {
-                  "akapit": "Na mapie z 1811 roku działka nr 1 w części II jest podpisana „Filips Bastian”. Imię Filip nosili wtedy w Markówce zarówno Johann Philipp, jak i jego ojciec Philipp, więc przypisanie jest niepewne (?)."
+                  "akapit": "Na mapie z 1811 roku działka nr 1 w części II jest podpisana „Filips Bastian”. To najpewniej Johann Philipp, który według listy z 1804 roku sprowadził się z rodziną jako gospodarz."
                 },
                 {
                   "akapit": "Mapa nosi tytuł „Karta kolonistom Hochweiler z obrębu wymisłowskiego Urzędu Leśnego Pabianic dodać się mających gruntów leśnych”, według reskryptu z Warszawy z 14 sierpnia 1811 roku. Hochweiler to dawna niemiecka nazwa Markówki."
@@ -8046,12 +8153,7 @@
       "on": {
         "imie": "Philipp",
         "nazwisko": "Bastian",
-        "fakty": [
-          [
-            "Działka w Markówce",
-            "nr 1, część II (1811) (?)"
-          ]
-        ],
+        "fakty": [],
         "uwaga": "Dane według wywodu przodków Adolfa Schliefke.",
         "ur": "1727",
         "ur_data": "16 stycznia 1727",
@@ -8070,50 +8172,7 @@
           "strona": "johann-philipp-i-marie-magdalena"
         }
       ],
-      "tresc": [
-        {
-          "tytul": "Ziemia w Markówce",
-          "lata": "1811",
-          "historie": [
-            {
-              "tytul": "Mapa kolonistów Hochweiler (Markówki)",
-              "elementy": [
-                {
-                  "zdjecie": {
-                    "plik": "skany/markowka-mapa-1811.jpg",
-                    "podpis": "Karta kolonistom Hochweiler z obrębu wymysłowskiego, 1811",
-                    "zrodlo": "Archiwum Główne Akt Dawnych. Szukaj w Archiwach",
-                    "url": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/748e809bdb5cb088adc0556889763cb19867d16ef9ff71a5ccddaa7f9fcb77d7",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "zdjecie": {
-                    "plik": "skany/markowka-mapa-1811-czesc-2.jpg",
-                    "podpis": "Fragment mapy: działki części II z nazwiskami",
-                    "zrodlo": "Archiwum Główne Akt Dawnych. Szukaj w Archiwach",
-                    "url": "https://www.szukajwarchiwach.gov.pl/skan/-/skan/748e809bdb5cb088adc0556889763cb19867d16ef9ff71a5ccddaa7f9fcb77d7",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "akapit": "Na mapie z 1811 roku działka nr 1 w części II jest podpisana „Filips Bastian”. Może to być Philipp albo jego syn Johann Philipp (?)."
-                },
-                {
-                  "akapit": "Mapa nosi tytuł „Karta kolonistom Hochweiler z obrębu wymisłowskiego Urzędu Leśnego Pabianic dodać się mających gruntów leśnych”, według reskryptu z Warszawy z 14 sierpnia 1811 roku. Hochweiler to dawna niemiecka nazwa Markówki."
-                },
-                {
-                  "przypis": {
-                    "etykieta": "O nazwie:",
-                    "tekst": "Wsie regionu sieradzkiego: Markówka / Hochweiler",
-                    "url": "http://sieradzkiewsie.blogspot.com/2013/04/markowka.html"
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
+      "tresc": [],
       "ona": {
         "imie": "Maria Elisabeth",
         "nazwisko": "Bruckner",
