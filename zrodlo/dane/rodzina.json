@@ -845,6 +845,15 @@
       "przeklad": [
         "29. Dnia 13 (?) czerwca pochowano w Lubowie wdowę po gospodarzu Gottfriedzie Büttnerze, imieniem Anna, z domu Kohlisch, która zmarła 11 (?) tego miesiąca na kłucie w boku, w wieku 53 lat."
       ]
+    },
+    "wojciech-dawid-1857": {
+      "jezyk": "polski",
+      "oryginal": [
+        "№ 3. Łask. Masłowice.",
+        "Działo się w Mieście Wieluniu dnia ósmego Lutego tysiąc ośm set pięćdziesiątego siódmego roku o godzinie pierwszej z południa. Wiadomo czyniemy, że w obecności świadków: Jana Wenk, rymarza, lat trzydzieści dziewięć mającego w Starzenicach zamieszkałego i Henryka Wietmanna, Kantora przy Kościele Ewangelickim, lat dwadzieścia dwa liczącego, w Wieluniu zamieszkałego, na dniu dzisiejszym w Kościele Ewangelickim Parafialnym Wieluńskim zawartem zostało religijne małżeństwo pomiędzy Wojciechem Dawid, owczarzem, wdowcem po niegdy Rozalii z Słodczyńskich zmarłej w Ostrowie dnia czternastego Marca roku zeszłego, wyznania Ewangelicko-Augsburgskiego, lat siedmdziesiąt mającym, w Łasku zamieszkałym, – a Anną z Zawadów Dawid, wdową po niegdy Pawle Dawid byłym owczarzu, zmarłym w Małoszynie dnia dwudziestego czwartego Grudnia tysiąc ośm set pięćdziesiątego piątego roku, wyznania Ewangelicko-Augsburgskiego, lat sześćdziesiąt mającą w Masłowicach zamieszkałą. Małżeństwo to poprzedziły trzy zapowiedzie w Kościele Ewangelickim Parafialnym Wieluńskim, jak niemniej w Kościele Ewangelickim Pabianiec w dniach: jedenastym, ośmnastym i dwudziestym piątym Stycznia, roku bieżącego. Tamowania małżeństwa nie było. Małżonkowie nowi oświadczyli że umowy przedślubnej nie zawarli. Akt ten stawającym i świadkom przeczytany, przez świadków podpisanym został, stawający oznajmili że pisać nie umieją.",
+        "Jan Wenk. H. Wietmann. X. Bartel (?)",
+        "Dopisek na marginesie: zobacz Akt zejścia z r. 1855 № 73."
+      ]
     }
   },
   "pary": [
@@ -7222,9 +7231,17 @@
           [
             "Żył",
             "1861, na dożywociu przy synu"
+          ],
+          [
+            "Drugi ślub",
+            "8 lutego 1857, Wieluń, z Anną Dawid z d. Zawada"
+          ],
+          [
+            "Mieszkał w 1857",
+            "Łask"
           ]
         ],
-        "uwaga": "Dane według aktu urodzenia córki Róży z 1834 roku i aktu ślubu syna Wojciecha z 1861 roku. Rok urodzenia obliczony z wieku w akcie z 1834 roku.",
+        "uwaga": "Dane według aktu urodzenia córki Róży z 1834 roku, aktu własnego drugiego ślubu z 1857 roku i aktu ślubu syna Wojciecha z 1861 roku. Rok urodzenia obliczony z wieku w akcie z 1834 roku.",
         "ur": "ok. 1794"
       },
       "ona": {
@@ -7242,10 +7259,17 @@
           [
             "W indeksie",
             "Słocianka (1817, 1820)"
+          ],
+          [
+            "W akcie z 1857",
+            "Rozalia z Słodczyńskich"
           ]
         ],
-        "uwaga": "Dane według aktu urodzenia córki Róży z 1834 roku i aktu ślubu syna Wojciecha z 1861 roku. Rok urodzenia obliczony z wieku w akcie z 1834 roku. W lutym 1861 roku już nie żyła.",
-        "ur": "ok. 1790"
+        "uwaga": "Dane według aktu urodzenia córki Róży z 1834 roku, aktu drugiego ślubu męża z 1857 roku (data i miejsce śmierci) i aktu ślubu syna Wojciecha z 1861 roku. Rok urodzenia obliczony z wieku w akcie z 1834 roku.",
+        "ur": "ok. 1790",
+        "zm": "1856",
+        "zm_data": "14 marca 1856",
+        "zm_miejsce": "Ostrów"
       },
       "lista_dzieci": [
         {
@@ -7291,6 +7315,35 @@
                 },
                 {
                   "akt": "roza-dawid-1834"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Drugi ślub",
+          "lata": "1857",
+          "historie": [
+            {
+              "tytul": "Akt drugiego ślubu Wojciecha",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/wojciech-dawid-akt-slubu-1857.jpg",
+                    "podpis": "Akt ślubu Wojciecha z Anną, nr 3, w języku polskim",
+                    "zrodlo": "Parafia ewangelicka Wieluń, akt nr 3/1857",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=Saw2dC4R6NqxUJJ_ZihJIg0pIF5d1HjiszRsmL2Bm4xK8lFv6UVlkdaAj1SUWoIo&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=02-03.jpg",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "akapit": "8 lutego 1857 roku w Wieluniu Wojciech, owczarz z Łasku, lat 70, wdowiec po Rozalii, poślubił Annę z domu Zawada, lat 60, wdowę po owczarzu Pawle Dawidzie, mieszkającą w Masłowicach."
+                },
+                {
+                  "akapit": "Rozalia, pierwsza żona, zmarła w Ostrowie 14 marca 1856 roku."
+                },
+                {
+                  "akt": "wojciech-dawid-1857"
                 }
               ]
             }
