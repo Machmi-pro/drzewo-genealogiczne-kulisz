@@ -7562,14 +7562,15 @@
             "ewangelickie"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu z 1874 roku i aktu ślubu córki Emilii z 1900 roku. Datę urodzenia i przybliżony rok śmierci podaje wywód przodków Adolfa Schliefke.",
+        "uwaga": "Dane według aktu ślubu z 1874 roku i aktu ślubu córki Emilii z 1900 roku. Datę urodzenia podaje wywód przodków Adolfa Schliefke, rok i miejsce śmierci indeks zgonów w Genetece (parafia ewangelicka Łask, akt 43/1907).",
         "ur": "1837",
         "ur_miejsce": "Markówka",
         "ojciec": "Daniel Szaub",
         "matka": "Dorota z d. Bastian",
         "rodzice": "daniel-i-dorota",
         "ur_data": "2 lutego 1837",
-        "zm": "ok. 1907"
+        "zm": "1907",
+        "zm_miejsce": "Anielin"
       },
       "lista_dzieci": [
         {
@@ -7705,13 +7706,29 @@
       },
       "lista_dzieci": [
         {
-          "imie": "Henryk",
-          "opis": "ur. ok. 1834; w 1874 rolnik w Markówce"
+          "imie": "Jan Henryk",
+          "opis": "ur. ok. 1834; ślub 1858, Łask, z Pauliną Maksymilianą Bukowską (Geneteka); w 1874 rolnik w Markówce"
+        },
+        {
+          "imie": "Marcin",
+          "opis": "ślub 1865, Pabianice, z Apolonią Bich (Geneteka)"
         },
         {
           "imie": "Dorota",
           "strona": "karol-i-dorota",
-          "opis": "ur. 2 lutego 1837, Markówka; po mężu Weichert, potem Eichelt"
+          "opis": "ur. 2 lutego 1837, Markówka, zm. 1907, Anielin (Geneteka); po mężu Weichert, potem Eichelt"
+        },
+        {
+          "imie": "Anna Maria",
+          "opis": "ślub 1865, Pabianice, z Jonaszem Henrykiem Kieferem; zm. 1937, Łódź (Geneteka)"
+        },
+        {
+          "imie": "Klara",
+          "opis": "po mężu Below; zm. 1865, Stęszyce (Geneteka)"
+        },
+        {
+          "imie": "Magdalena",
+          "opis": "po mężu Schmeide; zm. 1926, Wymysłów Francuski (Geneteka)"
         }
       ],
       "tresc": [
