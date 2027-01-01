@@ -1604,32 +1604,6 @@
           ]
         },
         {
-          "tytul": "Eugenia Kulisz w Łodzi",
-          "lata": "1916",
-          "historie": [
-            {
-              "tytul": "Przesyłka pieniężna dla Eugenii",
-              "elementy": [
-                {
-                  "zdjecie": {
-                    "plik": "skany/eugenia-kulisz-godzina-polski-1916.jpg",
-                    "podpis": "„Pieniądze do odebrania”",
-                    "zrodlo": "„Godzina Polski” nr 212 z 1 sierpnia 1916, s. 5",
-                    "url": "https://bc.wbp.lodz.pl/Content/41955/Godzina_Polski1916nr212bc.pdf#page=5",
-                    "szeroko": false
-                  }
-                },
-                {
-                  "akapit": "1 sierpnia 1916 roku gazeta podała, że w łódzkim banku czeka przesyłka pieniężna dla Eugenii Kulisz, mieszkającej przy Szosie Pabianickiej 6. Joanna Eugenia z domu Pelzer była żoną Reinholda, syna Michała i Wilhelminy."
-                },
-                {
-                  "akt": "kulisz-pieniadze-1916"
-                }
-              ]
-            }
-          ]
-        },
-        {
           "tytul": "Śmierć",
           "lata": "11 grudnia 1929",
           "historie": [
@@ -1710,8 +1684,28 @@
         },
         {
           "tytul": "Sklep ze swetrami Reinholda i Joanny Eugenii",
-          "lata": "1930–1940",
+          "lata": "1916–1940",
           "historie": [
+            {
+              "tytul": "Przesyłka pieniężna dla Eugenii",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/eugenia-kulisz-godzina-polski-1916.jpg",
+                    "podpis": "„Pieniądze do odebrania”",
+                    "zrodlo": "„Godzina Polski” nr 212 z 1 sierpnia 1916, s. 5",
+                    "url": "https://bc.wbp.lodz.pl/Content/41955/Godzina_Polski1916nr212bc.pdf#page=5",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "akapit": "1 sierpnia 1916 roku gazeta podała, że w łódzkim banku czeka przesyłka pieniężna dla Eugenii Kulisz, mieszkającej przy Szosie Pabianickiej 6. Joanna Eugenia z domu Pelzer była żoną Reinholda, syna Michała i Wilhelminy."
+                },
+                {
+                  "akt": "kulisz-pieniadze-1916"
+                }
+              ]
+            },
             {
               "tytul": "Teczka Reinholda, 1930",
               "elementy": [
