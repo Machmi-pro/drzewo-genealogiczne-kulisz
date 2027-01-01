@@ -1114,7 +1114,8 @@
         },
         {
           "imie": "Ilona",
-          "opis": "ur. 18 października 1927, Wadlew, zm. 8 stycznia 1993, Łódź; po mężu Matys (mąż: Blahoslav Alois Matys, 1922–1964, według MyHeritage)"
+          "opis": "ur. 18 października 1927, Wadlew, zm. 8 stycznia 1993, Łódź; po mężu Matys (mąż: Blahoslav Alois Matys, 1922–1964, według MyHeritage)",
+          "strona": "ilona-i-alojzy"
         }
       ],
       "tresc": [
@@ -6781,6 +6782,62 @@
         "ona",
         "on"
       ]
+    },
+    {
+      "id": "ilona-i-alojzy",
+      "pokolenie": 1.5,
+      "linia": "his",
+      "kolejnosc": [
+        "ona",
+        "on"
+      ],
+      "ona": {
+        "imie": "Ilona",
+        "nazwisko": "Kulisz",
+        "ur": "1927",
+        "ur_data": "18 października 1927",
+        "ur_miejsce": "Wadlew",
+        "zm": "1993",
+        "zm_data": "8 stycznia 1993",
+        "zm_miejsce": "Łódź",
+        "ojciec": "Mieczysław Kulisz",
+        "matka": "Władysława z d. Frezewitte",
+        "rodzice": "mieczyslaw-i-wladyslawa",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Matys"
+          ]
+        ],
+        "uwaga": "Data urodzenia i mąż według rodzinnego wykresu, miejsce urodzenia i data śmierci według MyHeritage."
+      },
+      "on": {
+        "imie": "Alojzy",
+        "nazwisko": "Matys",
+        "ur": "1922",
+        "ur_data": "16 czerwca (?) 1922",
+        "zm": "1964",
+        "zm_data": "26 lipca 1964",
+        "fakty": [
+          [
+            "W MyHeritage",
+            "Blahoslav Alois"
+          ]
+        ],
+        "uwaga": "Daty według rodzinnego wykresu."
+      },
+      "dzieci": [],
+      "lista_dzieci": [
+        {
+          "imie": "Jerzy",
+          "opis": "ur. 1946, Velké Losiny (Czechosłowacja); żona Barbara Niciak"
+        },
+        {
+          "imie": "Henryk",
+          "opis": "ur. 1950, Łódź; żona Elżbieta Izdebska"
+        }
+      ],
+      "tresc": []
     },
     {
       "id": "gustav-i-lydia",
