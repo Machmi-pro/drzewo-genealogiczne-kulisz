@@ -911,6 +911,13 @@
         "Roku tysiąc ośmset dwudziestego drugiego dnia 12 lutego. My Urzędnik Stanu Cywilnego gminy wieyskiey Rawskiey powiatu Rawskiego woiewództwa Mazowieckiego stawił się Fridrych Kwast lat 19, podług złożoney metryki wyiętey z ksiąg kościoła parafialnego i akta znania przez woyta gminy uczynionym Konopnicki, przez Notaryusza i Sąd Pokoiu potwierdzoney, z Gatliba i Anny Krystyny z Pollów Kwastów spłodzony syn, oyca iuż nieżyiącego, matki zaś zamieszkałey przy synu swoim w Kolonii Kaleń. Stawiła się także Maryanna Henelowna panna lat 18, podług złożoney metryki wyiętey z ksiąg kościoła parafialnego Szkoszewskiego. Strony stawaiące żądaią, abyśmy przystąpili do obchodu ułożonego między niemi małżeństwa, to iest: pierwsza dnia 26 stycznia, druga zaś dnia pierwszego lutego r.b. o godzinie 12 w południe, także w niedzielę. Gdy żadne tamowanie przeciw rzeczonemu małżeństwu nie zaszło, a rodzice i krewni ninieyszym na obchod zezwalaią, my przychylaiąc się do namienionych stron żądania i po przeczytaniu wszystkich wyż spomnionych papierów iako też działu 6 Kodexu Napoleona w tytule o małżeństwie zapytaliśmy się przyszłego małżonka i przyszłey małżonki, czyli chcą się z sobą połączyć węzłem małżeństwa. Na co z nich każde oddzielnie odpowiedziało, iż taka ich iest wola. Oświadczamy w imieniu prawa, iż Fridrich Kwast i Maryanna Henelowna połączeni są z sobą węzłem małżeństwa. Tego wszystkiego spisaliśmy akt w przytomności Jana Kwast lat czterdzieści ieden, Gotfridzie Kwast lat czterdzieści trzy, Krystyanie Kwast lat dwadzieścia dwa, braci rodzonych, i Krysztofie Zaych (?) lat trzydzieści dwa, wszystkich obsiadłych na gospodarstwie w Kolonii Kaleń. Ninieyszy akt spisany i przeczytany został głośno i wyraźnie.",
         "Stefan Sitkay, Urzędnik Stanu Cywilnego."
       ]
+    },
+    "jan-schliefke-1833": {
+      "jezyk": "polski",
+      "oryginal": [
+        "N. 30. Kolonia Trząs.",
+        "Działo się w Wsi Koszewicach dnia dwudziestego szóstego Marca tysiącznego ośmsetnego trzydziestego trzeciego roku o godzinie drugiey z południa. Stawił się Jan Sliwka (?) Kolonista w Trząsie zamieszkały, lat czterdzieści ośm maiący, w obecności Gotliba Gross lat trzydzieści, Gotliba Kiszmon (?) lat trzydzieści pięć maiących, Kolonistów z Trząsu, okazał nam dziecię płci męzkiey urodzone w Trząsie na dniu dwudziestym czwartym Marca roku bieżącego o godzinie trzeciey z południa z iego małżonki z Anny Maryanny z Gąsiorów (?) lat trzydzieści ośm maiącey. Dziecięciu temu na Chrzcie Świętym w dniu dzisiayszym odbytym nadane iest imię Jan Samuel, a rodzicami iego chrzestnemi byli wyżey wyrażony Gotlib Gross z Anną Krystyną Kiszmann (?). Akt ten stawaiącemu y świadkom został przeczytany, przez Nas tylko podpisany, ponieważ stawaiący y świadkowie pisać nieumieią. […] Jankowski Rządca Kościoła Filii Koszewic."
+      ]
     }
   },
   "pary": [
@@ -8262,6 +8269,56 @@
       ]
     },
     {
+      "id": "jan-i-anna-maryanna",
+      "pokolenie": 5,
+      "linia": "her",
+      "podtytul": "rodzice Jana Schliefke (?)",
+      "on": {
+        "imie": "Jan",
+        "nazwisko": "Schliefke (?)",
+        "ur": "ok. 1785",
+        "fakty": [
+          [
+            "Zawód",
+            "kolonista"
+          ],
+          [
+            "Mieszkał",
+            "Trząs (1833)"
+          ],
+          [
+            "W akcie",
+            "Śliwka (?)"
+          ]
+        ],
+        "uwaga": "Dane według aktu urodzenia syna z 1833 roku; rok urodzenia obliczony z wieku."
+      },
+      "ona": {
+        "imie": "Anna Maryanna",
+        "nazwisko": "Gąsior (?)",
+        "ur": "ok. 1795",
+        "fakty": [
+          [
+            "W akcie",
+            "z Gąsiorów (?)"
+          ]
+        ],
+        "uwaga": "Dane według aktu urodzenia syna z 1833 roku; rok urodzenia obliczony z wieku."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Jan",
+          "strona": "jan-i-rozalia",
+          "opis": "ur. 24 marca 1833 (?), Trząs"
+        },
+        {
+          "imie": "Michał",
+          "opis": "ur. ok. 1834–1840 (?), brat Jana; akta jego dzieci na stronie Jana"
+        }
+      ],
+      "tresc": []
+    },
+    {
       "id": "johann-martin-i-eva",
       "pokolenie": 6,
       "podtytul": "rodzice: Daniel Szaub",
@@ -9646,10 +9703,19 @@
           [
             "W akcie",
             "Schlifke"
+          ],
+          [
+            "W akcie z 1833",
+            "Jan Samuel, syn Jana Śliwki (?)"
           ]
         ],
-        "uwaga": "Dane według aktu chrztu syna Martina z 1872 roku i jego aktu ślubu z 1893 roku. Rok urodzenia obliczony z wieku w akcie z 1872 roku.",
-        "ur": "ok. 1830"
+        "uwaga": "Dane według aktu chrztu syna Martina z 1872 roku i jego aktu ślubu z 1893 roku. Data urodzenia i rodzice według aktu z 1833 roku; że to ta sama osoba, nie jest pewne.",
+        "ur": "1833 (?)",
+        "ur_data": "24 marca 1833 (?)",
+        "ur_miejsce": "Trząs",
+        "ojciec": "Jan Schliefke (?)",
+        "matka": "Anna Maryanna z d. Gąsior (?)",
+        "rodzice": "jan-i-anna-maryanna"
       },
       "ona": {
         "imie": "Rozalia",
@@ -9679,6 +9745,34 @@
         }
       ],
       "tresc": [
+        {
+          "tytul": "Narodziny",
+          "lata": "1833",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Jana Samuela (?)",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/jan-schliefke-akt-ur-1833.jpg",
+                    "podpis": "Akt nr 30 z 1833 roku, w języku polskim",
+                    "zrodlo": "Księgi parafialne, kościół filialny w Koszewicach, akt nr 30/1833",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "24 marca 1833 roku w kolonii Trząs urodził się Jan Samuel, syn kolonisty Jana, lat 48, i Anny Maryanny, lat 38. Nazwisko ojca zapisano jako Śliwka (?), prawdopodobnie tak ksiądz zapisał nazwisko Schliefke."
+                },
+                {
+                  "akapit": "To prawdopodobnie Jan Schliefke: Trząs to późniejszy Daichland, gdzie mieszkał, a ojcem chrzestnym był Gottlieb Gross, noszący to samo nazwisko co żona Jana, Rozalia. Pewności nie ma."
+                },
+                {
+                  "akt": "jan-schliefke-1833"
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Michał, brat Jana",
           "lata": "1870–1873",
