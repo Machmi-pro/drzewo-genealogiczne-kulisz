@@ -8294,7 +8294,7 @@
       "podtytul": "rodzice Jana Schliefke (?)",
       "on": {
         "imie": "Jan",
-        "nazwisko": "Schliefke (?)",
+        "nazwisko": "Schliefke",
         "ur": "ok. 1785",
         "fakty": [
           [
@@ -8314,12 +8314,16 @@
       },
       "ona": {
         "imie": "Anna Maryanna",
-        "nazwisko": "Gąsior (?)",
+        "nazwisko": "Gąsiorowska",
         "ur": "ok. 1795",
         "fakty": [
           [
-            "W akcie",
+            "W akcie z 1833",
             "z Gąsiorów (?)"
+          ],
+          [
+            "W indeksie z 1859",
+            "Marianna Gąsiorowska (Geneteka)"
           ]
         ],
         "uwaga": "Dane według aktu urodzenia syna z 1833 roku; rok urodzenia obliczony z wieku."
@@ -8329,6 +8333,10 @@
           "imie": "Jan",
           "strona": "jan-i-rozalia",
           "opis": "ur. 24 marca 1833 (?), Trząs"
+        },
+        {
+          "imie": "Bogumił",
+          "opis": "ślub w 1859 w Bełchatowie z Anną Karoliną Łacisław (Geneteka: akt 23/1859, rodzice Jan i Marianna Gąsiorowska)"
         },
         {
           "imie": "Michał",
@@ -9831,7 +9839,7 @@
                   }
                 },
                 {
-                  "akapit": "24 marca 1833 roku w kolonii Trząs urodził się Jan Samuel, syn kolonisty Jana, lat 48, i Anny Maryanny, lat 38. Nazwisko ojca zapisano jako Śliwka (?), prawdopodobnie tak ksiądz zapisał nazwisko Schliefke."
+                  "akapit": "24 marca 1833 roku w kolonii Trząs urodził się Jan Samuel, syn kolonisty Jana, lat 48, i Anny Maryanny, lat 38. Nazwisko ojca w akcie wygląda na Śliwka, najpewniej tak zapisano nazwisko Schliefke: w 1859 roku w Bełchatowie żenił się Bogumił Schliefke, syn Jana i Marianny Gąsiorowskiej (Geneteka)."
                 },
                 {
                   "akapit": "To prawdopodobnie Jan Schliefke: Trząs to późniejszy Daichland, gdzie mieszkał, a ojcem chrzestnym był Gottlieb Gross, noszący to samo nazwisko co żona Jana, Rozalia. Pewności nie ma."
