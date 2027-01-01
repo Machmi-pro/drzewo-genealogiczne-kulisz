@@ -861,6 +861,17 @@
         "W: Ostrów. 22. Działo się w Pabianicach dnia trzeciego / piętnastego Marca tysiąc ośmset pięćdziesiątego szóstego roku o godzinie czwartej popołudniu. Stawili się Wojciech Dawid, owczarz w Ostrowie zamieszkały, lat siedmdziesiąt jeden mający i Jakób Dawid, włodarz w mieście Łasku zamieszkały, lat trzydzieści ośm mający i oświadczyli nam, że w Ostrowie dnia czternastego miesiąca bieżącego o godzinie szóstej z rana umarła Rozalia Dawid z Słodczyńskich, żona owczarza, urodzona w Turz (?), z Szymona i Maryanny z Konów (?) małżonków Słodczyńskich rolników zmarłych, lat sześćdziesiąt dziewięć mająca, zostawiwszy po sobie prócz męża Wojciecha Dawid, owczarza w Ostrowie zamieszkałego, dziesięć dzieci: siedmiu synów: Jana; Jakóba; Karola; Feliksa; Piotra; Wojciecha i Franciszka; trzy córki: Joannę zamężną Rambę; Maryannę zamężną Dytrych i Rozalią owdowiałą Schmidt. Po przekonaniu się o zejściu Rozalii Dawid z Słodczyńskich Akt stawającym, z których pierwszy mężem, drugi synem zmarłej, przeczytany, przez nas tylko podpisany został, gdyż z stawających żaden pisać nie umie.",
         "X. D. Biedermann (?)"
       ]
+    },
+    "emilia-schliefke-1870": {
+      "jezyk": "rosyjski",
+      "oryginal": [
+        "№ 193. Дайхландъ. Состоялось въ деревнѣ Клещовѣ, въ двадцать второй / четвертый день Ноября / Декабря тысяча восемьсотъ семидесятаго года, въ два часа по полудни. Явился Михаилъ Шлифке (Schliefke), земледѣлецъ жительствующій въ селеніи Дайхландѣ, тридцати лѣтъ отъ роду, въ присутствіи свидѣтелей: Мартина Гибнера, земледѣльца, двадцати трехъ лѣтъ, и также Христіана Гибнера, поденщика, двадцати шести лѣтъ отъ роду, жительствующихъ въ селеніи Дайхландѣ, и предъявилъ намъ младенца женскаго пола, объявляя, что онъ родился тамже девятнадцатаго / перваго Ноября / Декабря текущаго года, въ девять часовъ вечера, отъ законной его жены Юліанны урожденной Гораль, тридцати двухъ лѣтъ отъ роду. Младенцу этому при святомъ Крещеніи, совершенномъ сего числа, дано имя Эмилія, а воспріемниками были упомянутый Мартинъ Гибнеръ и Кристина Метнеръ. Актъ сей объявляющему и свидѣтелямъ, изъ коихъ Христіанъ Гибнеръ двоюродный братъ объявляющаго, прочитанъ, но по ихъ неграмотности нами не подписанъ.",
+        "Пасторъ Ф. Гефке, содержащій книги гражданскаго состоянія."
+      ],
+      "przeklad": [
+        "Nr 193. Daichland. Działo się we wsi Kleszczów 22 listopada / 4 grudnia 1870 roku o drugiej po południu. Stawił się Michał Schliefke, rolnik zamieszkały w osadzie Daichland, lat 30, w obecności świadków: Martina Hibnera, rolnika, lat 23, i Christiana Hibnera, robotnika dniówkowego, lat 26, zamieszkałych w Daichlandzie, i okazał nam dziecko płci żeńskiej, oświadczając, że urodziło się tamże 19 listopada / 1 grudnia bieżącego roku o dziewiątej wieczorem z jego ślubnej żony Julianny z domu Goral, lat 32. Dziecku na chrzcie świętym, udzielonym dzisiaj, nadano imię Emilia, a rodzicami chrzestnymi byli wspomniany Martin Hibner i Krystyna Metner. Akt ten przeczytano oświadczającemu i świadkom, z których Christian Hibner jest jego bratem ciotecznym lub stryjecznym, lecz z powodu ich niepiśmienności nie został przez nich podpisany.",
+        "Pastor F. Gefke (?), prowadzący księgi stanu cywilnego."
+      ]
     }
   },
   "pary": [
@@ -9436,7 +9447,36 @@
           "opis": "1872–1929; ur. we wsi Daichland"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Michał, brat Jana",
+          "lata": "1870",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Emilii, córki Michała",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/michal-schliefke-akt-ur-emilii-1870.jpg",
+                    "podpis": "Akt urodzenia Emilii, nr 193, w języku rosyjskim",
+                    "zrodlo": "Księgi parafii w Kleszczowie, akt nr 193/1870. Archiwum Państwowe w Piotrkowie Trybunalskim",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Michał Schliefke, brat Jana, był rolnikiem w Daichlandzie (dziś Trząs) i w 1870 roku miał 30 lat. 1 grudnia urodziła mu się tam córka Emilia. Jej matką była Julianna z domu Goral, lat 32."
+                },
+                {
+                  "akapit": "Świadkami byli Martin i Christian Hibnerowie z Daichlandu. Akt nazywa Christiana bratem ciotecznym lub stryjecznym Michała."
+                },
+                {
+                  "akt": "emilia-schliefke-1870"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "karol-i-karolina",
