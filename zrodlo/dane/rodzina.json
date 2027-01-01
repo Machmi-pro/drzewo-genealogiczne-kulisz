@@ -872,6 +872,17 @@
         "Nr 193. Daichland. Działo się we wsi Kleszczów 22 listopada / 4 grudnia 1870 roku o drugiej po południu. Stawił się Michał Schliefke, rolnik zamieszkały w osadzie Daichland, lat 30, w obecności świadków: Martina Hibnera, rolnika, lat 23, i Christiana Hibnera, robotnika dniówkowego, lat 26, zamieszkałych w Daichlandzie, i okazał nam dziecko płci żeńskiej, oświadczając, że urodziło się tamże 19 listopada / 1 grudnia bieżącego roku o dziewiątej wieczorem z jego ślubnej żony Julianny z domu Goral, lat 32. Dziecku na chrzcie świętym, udzielonym dzisiaj, nadano imię Emilia, a rodzicami chrzestnymi byli wspomniany Martin Hibner i Krystyna Metner. Akt ten przeczytano oświadczającemu i świadkom, z których Christian Hibner jest jego bratem ciotecznym lub stryjecznym, lecz z powodu ich niepiśmienności nie został przez nich podpisany.",
         "Pastor F. Gefke (?), prowadzący księgi stanu cywilnego."
       ]
+    },
+    "jan-schliefke-1873": {
+      "jezyk": "rosyjski",
+      "oryginal": [
+        "№ 11. Дайчландъ. Состоялось въ деревнѣ Клещовѣ, въ первый / тринадцатый день Января тысяча восемьсотъ семьдесятъ третьяго года, въ пять часовъ по полудни. Явился Михаилъ Шлифке, земледѣлецъ, жительствующій въ селеніи Дайчландъ, тридцати девяти лѣтъ отъ роду, въ присутствіи свидѣтелей: Мартина Гибнера, двадцати четырехъ лѣтъ, а также Христіана Гибнера, сорока лѣтъ отъ роду, земледѣльцевъ, жительствующихъ въ селеніи Дайчландъ, и предъявилъ намъ младенца мужескаго пола, объявляя, что онъ родился въ томъ же селеніи Дайчландъ двадцать четвертаго Декабря минувшаго / пятаго Января настоящаго года, въ девять часовъ утра, отъ законной его жены Юліанны урожденной Гораль, тридцати восьми лѣтъ отъ роду. Младенцу этому при святомъ Крещеніи, совершенномъ сего числа, дано имя Иванъ, а воспріемниками были: упомянутый Христіанъ Гибнеръ и Юліанна Шпехтъ (?). Актъ сей объявляющему и свидѣтелямъ прочитанъ, но по ихъ неграмотности нами не подписанъ.",
+        "Пасторъ Ф. Гефке, содержащій книги гражданскаго состоянія."
+      ],
+      "przeklad": [
+        "Nr 11. Daichland. Działo się we wsi Kleszczów 1/13 stycznia 1873 roku o piątej po południu. Stawił się Michał Schliefke, rolnik zamieszkały w osadzie Daichland, lat 39, w obecności świadków: Martina Hibnera, lat 24, i Christiana Hibnera, lat 40, rolników zamieszkałych w Daichlandzie, i okazał nam dziecko płci męskiej, oświadczając, że urodziło się w tejże osadzie Daichland 24 grudnia ubiegłego roku / 5 stycznia bieżącego roku o dziewiątej rano z jego ślubnej żony Julianny z domu Goral, lat 38. Dziecku na chrzcie świętym, udzielonym dzisiaj, nadano imię Jan, a rodzicami chrzestnymi byli wspomniany Christian Hibner i Julianna Szpecht (?). Akt ten przeczytano oświadczającemu i świadkom, lecz z powodu ich niepiśmienności nie został przez nich podpisany.",
+        "Pastor F. Gefke (?), prowadzący księgi stanu cywilnego."
+      ]
     }
   },
   "pary": [
@@ -9450,7 +9461,7 @@
       "tresc": [
         {
           "tytul": "Michał, brat Jana",
-          "lata": "1870",
+          "lata": "1870–1873",
           "historie": [
             {
               "tytul": "Akt urodzenia Emilii, córki Michała",
@@ -9471,6 +9482,25 @@
                 },
                 {
                   "akt": "emilia-schliefke-1870"
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Jana, syna Michała",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/michal-schliefke-akt-ur-jana-1873.jpg",
+                    "podpis": "Akt urodzenia Jana, nr 11, w języku rosyjskim",
+                    "zrodlo": "Księgi parafii w Kleszczowie, akt nr 11/1873. Archiwum Państwowe w Piotrkowie Trybunalskim",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "5 stycznia 1873 roku w Daichlandzie urodził się Jan, syn Michała Schliefke i Julianny z domu Goral. Ojciec miał wtedy według aktu 39 lat, matka 38."
+                },
+                {
+                  "akt": "jan-schliefke-1873"
                 }
               ]
             }
