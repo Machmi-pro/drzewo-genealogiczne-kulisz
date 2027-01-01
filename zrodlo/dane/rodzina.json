@@ -883,6 +883,19 @@
         "Nr 11. Daichland. Działo się we wsi Kleszczów 1/13 stycznia 1873 roku o piątej po południu. Stawił się Michał Schliefke, rolnik zamieszkały w osadzie Daichland, lat 39, w obecności świadków: Martina Hibnera, lat 24, i Christiana Hibnera, lat 40, rolników zamieszkałych w Daichlandzie, i okazał nam dziecko płci męskiej, oświadczając, że urodziło się w tejże osadzie Daichland 24 grudnia ubiegłego roku / 5 stycznia bieżącego roku o dziewiątej rano z jego ślubnej żony Julianny z domu Goral, lat 38. Dziecku na chrzcie świętym, udzielonym dzisiaj, nadano imię Jan, a rodzicami chrzestnymi byli wspomniany Christian Hibner i Julianna Szpecht (?). Akt ten przeczytano oświadczającemu i świadkom, lecz z powodu ich niepiśmienności nie został przez nich podpisany.",
         "Pastor F. Gefke (?), prowadzący księgi stanu cywilnego."
       ]
+    },
+    "kulisz-pieniadze-1916": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Pieniądze do odebrania.",
+        "Do Banku wschodniego dla handlu i przemysłu nadeszły przesyłki pieniężne dla osób następujących: Eugenja Kulisz, Szosa Pabianicka 6, Marya Gawrońska, Nowo-Lutomierska 3, Salomon Rosenthal, Mikołajewska 61, Zischel (?) Bromberg, Cegielniana 74 i M. Sokołow, Mikołajewska 37, mieszkanie Millera, na r-k Worobejszyna."
+      ]
+    },
+    "kulisz-uczenica-1934": {
+      "jezyk": "polski",
+      "oryginal": [
+        "POTRZEBNA uczenica do pracowni sukien. Wiadomość w sklepie swetrów ul. Pabjanicka 8. E. Kulisz."
+      ]
     }
   },
   "pary": [
@@ -1591,6 +1604,32 @@
           ]
         },
         {
+          "tytul": "Eugenia Kulisz w Łodzi",
+          "lata": "1916",
+          "historie": [
+            {
+              "tytul": "Przesyłka pieniężna dla Eugenii",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/eugenia-kulisz-godzina-polski-1916.jpg",
+                    "podpis": "„Pieniądze do odebrania”",
+                    "zrodlo": "„Godzina Polski”, 1916, nr 212, s. 5",
+                    "url": "https://bc.wbp.lodz.pl/Content/41955/Godzina_Polski1916nr212bc.pdf#page=5",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "akapit": "W 1916 roku w łódzkim banku czekała przesyłka pieniężna dla Eugenii Kulisz, mieszkającej przy Szosie Pabianickiej 6. Joanna Eugenia z domu Pelzer była żoną Reinholda, syna Michała i Wilhelminy."
+                },
+                {
+                  "akt": "kulisz-pieniadze-1916"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "tytul": "Śmierć",
           "lata": "11 grudnia 1929",
           "historie": [
@@ -1664,6 +1703,54 @@
                 },
                 {
                   "akt": "jozef-1930"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Sklep ze swetrami Reinholda i Joanny Eugenii",
+          "lata": "1934",
+          "historie": [
+            {
+              "tytul": "Ogłoszenie ze sklepu swetrów",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/kulisz-sklep-swetrow-echo-1934.jpg",
+                    "podpis": "Ogłoszenie drobne",
+                    "zrodlo": "„Echo”, 1934, nr 122, s. 2",
+                    "url": "https://bc.wbp.lodz.pl/Content/37298/Echo1934kwIINr122bc.pdf#page=2",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "akapit": "W 1934 roku w sklepie swetrów E. Kulisz przy ul. Pabianickiej 8 w Łodzi można było dowiedzieć się o pracę dla uczennicy w pracowni sukien."
+                },
+                {
+                  "akt": "kulisz-uczenica-1934"
+                }
+              ]
+            },
+            {
+              "tytul": "Teczki w archiwum",
+              "elementy": [
+                {
+                  "akapit": "W archiwum są dwie teczki o wytwórniach swetrów (bez skanów w sieci): wyrób swetrów przy ul. Pabianickiej 6, właściciel Reinhold Kulisz, oraz ręczna wytwórnia swetrów przy ul. Pabianickiej 8, właścicielka Joanna Kulisz."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Teczka:",
+                    "tekst": "Wyrób swetrów, Pabianicka 6, Reinhold Kulisz (szukajwarchiwach.gov.pl)",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/9584877"
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Teczka:",
+                    "tekst": "Ręczna wytwórnia swetrów, Pabianicka 8, Joanna Kulisz (szukajwarchiwach.gov.pl)",
+                    "url": "https://www.szukajwarchiwach.gov.pl/ru/jednostka/-/jednostka/9584876"
+                  }
                 }
               ]
             }
