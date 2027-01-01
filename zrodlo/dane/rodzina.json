@@ -916,7 +916,7 @@
       "jezyk": "polski",
       "oryginal": [
         "N. 30. Kolonia Trząs.",
-        "Działo się w Wsi Koszewicach dnia dwudziestego szóstego Marca tysiącznego ośmsetnego trzydziestego trzeciego roku o godzinie drugiey z południa. Stawił się Jan Sliwka (?) Kolonista w Trząsie zamieszkały, lat czterdzieści ośm maiący, w obecności Gotliba Gross lat trzydzieści, Gotliba Kiszmon (?) lat trzydzieści pięć maiących, Kolonistów z Trząsu, okazał nam dziecię płci męzkiey urodzone w Trząsie na dniu dwudziestym czwartym Marca roku bieżącego o godzinie trzeciey z południa z iego małżonki z Anny Maryanny z Gąsiorów (?) lat trzydzieści ośm maiącey. Dziecięciu temu na Chrzcie Świętym w dniu dzisiayszym odbytym nadane iest imię Jan Samuel, a rodzicami iego chrzestnemi byli wyżey wyrażony Gotlib Gross z Anną Krystyną Kiszmann (?). Akt ten stawaiącemu y świadkom został przeczytany, przez Nas tylko podpisany, ponieważ stawaiący y świadkowie pisać nieumieią. […] Jankowski Rządca Kościoła Filii Koszewic."
+        "Działo się w Wsi Kaszewicach dnia dwudziestego szóstego Marca tysiącznego ośmsetnego trzydziestego trzeciego roku o godzinie drugiey z południa. Stawił się Jan Sliwka (?) Kolonista w Trząsie zamieszkały, lat czterdzieści ośm maiący, w obecności Gotliba Gross lat trzydzieści, Gotliba Kiszmon (?) lat trzydzieści pięć maiących, Kolonistów z Trząsu, okazał nam dziecię płci męzkiey urodzone w Trząsie na dniu dwudziestym czwartym Marca roku bieżącego o godzinie trzeciey z południa z iego małżonki z Anny Maryanny z Gąsiorów (?) lat trzydzieści ośm maiącey. Dziecięciu temu na Chrzcie Świętym w dniu dzisiayszym odbytym nadane iest imię Jan Samuel, a rodzicami iego chrzestnemi byli wyżey wyrażony Gotlib Gross z Anną Krystyną Kiszmann (?). Akt ten stawaiącemu y świadkom został przeczytany, przez Nas tylko podpisany, ponieważ stawaiący y świadkowie pisać nieumieią. […] Jankowski Rządca Kościoła Filii Kaszewic."
       ]
     },
     "karolina-schliefke-1885": {
@@ -928,6 +928,14 @@
       "przeklad": [
         "Nr 23. Lipy i Daichland. Działo się w Bełchatowie 11/23 sierpnia 1885 roku o szóstej po południu. Oświadczamy, że w obecności świadków Johanna Hartwiga, rolnika z Daichlandu, lat 44, i Eduarda Gandora, robotnika dniówkowego z Daichlandu, lat 25, w dniu dzisiejszym w bełchatowskim kościele ewangelicko-augsburskim zawarto związek małżeński między Karolem Kleindienstem, kawalerem, bednarzem zamieszkałym w kolonii Lipy, urodzonym w Zamościu, synem zmarłych robotników dniówkowych Karola i Luizy z domu Mutz (?) małżonków Kleindienstów, lat 25, wyznania ewangelicko-augsburskiego, a Karoliną Schliefke, panną zamieszkałą przy rodzicach, rolnikach w Daichlandzie, i tamże urodzoną, córką Jana i Rozalii z domu Gross małżonków Schliefke, lat 24 i pół, wyznania ewangelicko-augsburskiego. Ślub poprzedziły trzy zapowiedzi, ogłoszone w kościołach parafialnych ewangelicko-augsburskich w Bełchatowie i Kleszczowie 4/16 sierpnia bieżącego roku i w dwie poprzednie niedziele. Nowożeńcy oświadczają, że nie zawarli umowy przedślubnej. Akt przeczytano obecnym i świadkom, a podpisali go tylko My, ponieważ wszystkie osoby w nim wymienione oświadczają, że są niepiśmienne.",
         "Pastor Eduard Fiedler, administrator."
+      ]
+    },
+    "ewa-rosina-gross-1834": {
+      "jezyk": "polski",
+      "oryginal": [
+        "11. Trząs Kolonia.",
+        "Działo się w Kaszewicach dnia dwudziestego drugiego w Lutem tysiąc ośmset trzydziestego czwartego roku w południe. Stawił się Gotlib Gros Kolonista w Trząsie, lat trzydzieści ieden maiący, w przytomności świadków Jochana Dauszer lat maiącego trzydzieści dziewięć i Józefa Kasikowskiego lat sześćdziesiąt sześć, Kolonistów osiadłych w Trząsie, i okazał Nam dziecię płci żeńskiey wczoray wieczorem tu w Trząsie urodzone w stanie małżeńskim z Niego i Anny Luissy Heynik (?) lat dwadzieścia pięć maiącey Małżonki. Dziecięciu temu na Chrzcie Świętym dziś odbytym nadane są imiona Ewa Rosina, a krzesnemi byli Jochan Dauszer z Anną Rosiną Kismanką. Akt ninieyszy stawaiącemu Oycu i świadkom przeczytawszy My proboszcz z Józefem Kasikowskim podpisaliśmy, gdyż Oyciec i drugi świadek pisać nieumieią.",
+        "Xiądz Idzi Pleszyński Proboszcz Parzna i Kaszewic […]. Józef Kasikowski świadek."
       ]
     }
   },
@@ -8330,6 +8338,48 @@
       "tresc": []
     },
     {
+      "id": "gottlieb-i-anna-luiza",
+      "pokolenie": 5,
+      "linia": "her",
+      "podtytul": "rodzice Rozalii Gross (?)",
+      "on": {
+        "imie": "Gottlieb",
+        "nazwisko": "Gross",
+        "ur": "ok. 1803",
+        "fakty": [
+          [
+            "Zawód",
+            "kolonista"
+          ],
+          [
+            "Mieszkał",
+            "Trząs (1833–1834)"
+          ]
+        ],
+        "uwaga": "Dane według aktu urodzenia córki z 1834 roku; rok urodzenia obliczony z wieku."
+      },
+      "ona": {
+        "imie": "Anna Luiza",
+        "nazwisko": "Heynik (?)",
+        "ur": "ok. 1809",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Gross"
+          ]
+        ],
+        "uwaga": "Dane według aktu urodzenia córki z 1834 roku; rok urodzenia obliczony z wieku."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Rozalia",
+          "strona": "jan-i-rozalia",
+          "opis": "Ewa Rosina (?), ur. 21 lutego 1834, Trząs"
+        }
+      ],
+      "tresc": []
+    },
+    {
       "id": "johann-martin-i-eva",
       "pokolenie": 6,
       "podtytul": "rodzice: Daniel Szaub",
@@ -9739,10 +9789,19 @@
           [
             "W akcie z 1872",
             "Gross"
+          ],
+          [
+            "W akcie z 1834",
+            "Ewa Rosina"
           ]
         ],
-        "uwaga": "Dane według aktu chrztu syna Martina z 1872 roku i jego aktu ślubu z 1893 roku. Rok urodzenia obliczony z wieku w akcie z 1872 roku.",
-        "ur": "ok. 1836"
+        "uwaga": "Dane według aktu chrztu syna Martina z 1872 roku i jego aktu ślubu z 1893 roku. Data urodzenia i rodzice według aktu z 1834 roku; że to ta sama osoba, nie jest pewne.",
+        "ur": "1834 (?)",
+        "ur_data": "21 lutego 1834 (?)",
+        "ur_miejsce": "Trząs",
+        "ojciec": "Gottlieb Gross (?)",
+        "matka": "Anna Luiza z d. Heynik (?)",
+        "rodzice": "gottlieb-i-anna-luiza"
       },
       "lista_dzieci": [
         {
@@ -9758,7 +9817,7 @@
       "tresc": [
         {
           "tytul": "Narodziny",
-          "lata": "1833",
+          "lata": "1833–1834",
           "historie": [
             {
               "tytul": "Akt urodzenia Jana Samuela (?)",
@@ -9767,7 +9826,7 @@
                   "zdjecie": {
                     "plik": "skany/jan-schliefke-akt-ur-1833.jpg",
                     "podpis": "Akt nr 30 z 1833 roku, w języku polskim",
-                    "zrodlo": "Księgi parafialne, kościół filialny w Koszewicach, akt nr 30/1833",
+                    "zrodlo": "Księgi parafialne, kościół filialny w Kaszewicach, akt nr 30/1833",
                     "szeroko": true
                   }
                 },
@@ -9779,6 +9838,28 @@
                 },
                 {
                   "akt": "jan-schliefke-1833"
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Ewy Rosiny Gross (?)",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/rozalia-gross-akt-ur-1834.jpg",
+                    "podpis": "Akt nr 11 z 1834 roku, w języku polskim",
+                    "zrodlo": "Księgi parafii Parzno, kościół filialny w Kaszewicach, akt nr 11/1834",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "21 lutego 1834 roku w kolonii Trząs urodziła się Ewa Rosina, córka kolonisty Gottlieba Gross, lat 31, i Anny Luizy, lat 25."
+                },
+                {
+                  "akapit": "Być może to Rozalia, żona Jana. Pewności nie ma: w akcie ma imiona Ewa Rosina, nie Rozalia. Gottlieb Gross był też chrzestnym Jana Samuela w 1833 roku."
+                },
+                {
+                  "akt": "ewa-rosina-gross-1834"
                 }
               ]
             }
