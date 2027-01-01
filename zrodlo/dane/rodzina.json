@@ -896,6 +896,21 @@
       "oryginal": [
         "POTRZEBNA uczenica do pracowni sukien. Wiadomość w sklepie swetrów ul. Pabjanicka 8. E. Kulisz."
       ]
+    },
+    "frydrych-kwast-zapowiedzi-1822": {
+      "jezyk": "polski",
+      "oryginal": [
+        "N. 7. Kolonia Kaleń. Akt zapowiedzi.",
+        "Roku tysiąc ośmset dwudziestego [drugiego] dnia dwudziestego szóstego stycznia. My Urzędnik Stanu Cywilnego gminy wieyskiey Rawskiey powiatu Rawskiego woiewództwa Mazowieckiego udawszy się przed drzwi główne wniścia do domu naszego gminnego ogłosiliśmy po pierwszy raz, po drugi zaś dnia 1 lutego r.b. o godzinie 12 w południe, także w niedzielę, iż zaszło przyrzeczenie małżeństwa między Fridrychem Kwast lat 19, obsiadłym na gospodarstwie w Kolonii Kaleń, z Gotliba i Anny Krystyny z Polów Kwastów spłodzony, oyca iuż nieżyiącego, w assystencyi matki swey zamieszkałey przy synie swoim w Kolonii Kaleń, a Maryanną Henelowną panną lat 16, […] w Kolonii Kaleń, z Krzysztofa i Rozalii Betlierów Henelów małżonków, w assystencyi rodziców swych zamieszkałych w Kolonii Kaleń. Ninieyszy akt po przeczytaniu onegoż stawaiącym przybite zostały na drzwiach domu naszego gminnego."
+      ]
+    },
+    "frydrych-kwast-slub-1822": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Kolonia Kaleń. Akt ślubu.",
+        "Roku tysiąc ośmset dwudziestego drugiego dnia 12 lutego. My Urzędnik Stanu Cywilnego gminy wieyskiey Rawskiey powiatu Rawskiego woiewództwa Mazowieckiego stawił się Fridrych Kwast lat 19, podług złożoney metryki wyiętey z ksiąg kościoła parafialnego i akta znania przez woyta gminy uczynionym Konopnicki, przez Notaryusza i Sąd Pokoiu potwierdzoney, z Gatliba i Anny Krystyny z Pollów Kwastów spłodzony syn, oyca iuż nieżyiącego, matki zaś zamieszkałey przy synu swoim w Kolonii Kaleń. Stawiła się także Maryanna Henelowna panna lat 18, podług złożoney metryki wyiętey z ksiąg kościoła parafialnego Szkoszewskiego. Strony stawaiące żądaią, abyśmy przystąpili do obchodu ułożonego między niemi małżeństwa, to iest: pierwsza dnia 26 stycznia, druga zaś dnia pierwszego lutego r.b. o godzinie 12 w południe, także w niedzielę. Gdy żadne tamowanie przeciw rzeczonemu małżeństwu nie zaszło, a rodzice i krewni ninieyszym na obchod zezwalaią, my przychylaiąc się do namienionych stron żądania i po przeczytaniu wszystkich wyż spomnionych papierów iako też działu 6 Kodexu Napoleona w tytule o małżeństwie zapytaliśmy się przyszłego małżonka i przyszłey małżonki, czyli chcą się z sobą połączyć węzłem małżeństwa. Na co z nich każde oddzielnie odpowiedziało, iż taka ich iest wola. Oświadczamy w imieniu prawa, iż Fridrich Kwast i Maryanna Henelowna połączeni są z sobą węzłem małżeństwa. Tego wszystkiego spisaliśmy akt w przytomności Jana Kwast lat czterdzieści ieden, Gotfridzie Kwast lat czterdzieści trzy, Krystyanie Kwast lat dwadzieścia dwa, braci rodzonych, i Krysztofie Zaych (?) lat trzydzieści dwa, wszystkich obsiadłych na gospodarstwie w Kolonii Kaleń. Ninieyszy akt spisany i przeczytany został głośno i wyraźnie.",
+        "Stefan Sitkay, Urzędnik Stanu Cywilnego."
+      ]
     }
   },
   "pary": [
@@ -3420,16 +3435,36 @@
           ],
           [
             "W aktach",
-            "z Pahlów (akt ślubu), z Baurów (zapowiedzi)"
+            "z Pahlów (akt ślubu), z Baurów (zapowiedzi); w 1822 Anna Krystyna z Polów"
+          ],
+          [
+            "Mieszkała",
+            "Kaleń, przy synu Frydrychu (1822)"
           ]
         ],
         "uwaga": "Odczyt nazwiska panieńskiego jest niepewny."
       },
       "lista_dzieci": [
         {
+          "imie": "Gottfried",
+          "opis": "ur. ok. 1779; świadek na ślubie Frydrycha w 1822"
+        },
+        {
+          "imie": "Jan",
+          "opis": "ur. ok. 1781; świadek na ślubie Frydrycha w 1822 (może to Jan Jerzy ?)"
+        },
+        {
           "imie": "Jan Jerzy",
           "opis": "ur. ok. 1786",
           "strona": "jan-jerzy-i-dorota-elzbieta"
+        },
+        {
+          "imie": "Krystian",
+          "opis": "ur. ok. 1800; świadek na ślubie Frydrycha w 1822"
+        },
+        {
+          "imie": "Frydrych",
+          "opis": "ur. ok. 1803; ślub 12 lutego 1822 w Kaleniu z Maryanną Henel"
         }
       ],
       "tresc": [
@@ -3454,6 +3489,45 @@
                 },
                 {
                   "akt": "zgon-gottlieb-1810"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Ślub syna Frydrycha",
+          "lata": "1822",
+          "historie": [
+            {
+              "tytul": "Zapowiedzi i akt ślubu Frydrycha Kwasta i Maryanny Henel",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/frydrych-kwast-akt-slubu-1822-a.jpg",
+                    "podpis": "Zapowiedzi (nr 7) i początek aktu ślubu",
+                    "zrodlo": "Akta stanu cywilnego gminy wiejskiej Rawskiej, Kolonia Kaleń, 1822, k. 39v–40. Archiwum Państwowe w Łodzi",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/frydrych-kwast-akt-slubu-1822-b.jpg",
+                    "podpis": "Dalszy ciąg aktu ślubu",
+                    "zrodlo": "Akta stanu cywilnego gminy wiejskiej Rawskiej, Kolonia Kaleń, 1822, k. 39v–40. Archiwum Państwowe w Łodzi",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "12 lutego 1822 roku w Kaleniu 19-letni Frydrych Kwast, syn nieżyjącego już Gottlieba i Anny Krystyny, ożenił się z Maryanną Henel, córką Krzysztofa i Rozalii. Matka pana młodego mieszkała przy nim."
+                },
+                {
+                  "akapit": "Świadkami byli trzej rodzeni bracia: Jan (lat 41), Gottfried (43) i Krystian Kwast (22), oraz Krzysztof Zaych (?) (32), wszyscy gospodarze z Kalenia."
+                },
+                {
+                  "akt": "frydrych-kwast-zapowiedzi-1822"
+                },
+                {
+                  "akt": "frydrych-kwast-slub-1822"
                 }
               ]
             }
