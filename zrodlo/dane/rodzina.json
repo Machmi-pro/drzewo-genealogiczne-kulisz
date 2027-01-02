@@ -1083,7 +1083,7 @@
       "jezyk": "polski",
       "oryginal": [
         "2. Wieś Truszczonek.",
-        "Roku Tysiąc Osmset Dwunastego Dnia Dziewiętnastego Miesiąca Lipca, przed Nami Proboszczem Rozpierskim sprawuiącym Obowiązki Urzędnika Cywilnego Gminy Rozpierskiey Powiatu Piotrkowskiego w Departamencie Kaliskim. Stawił się Jan Marcin Szulc maiący podług złożoney przed nami Metryki wyiętey z Xiąg Kościoła Szymankowskiego (?) urodzony we Wsi Herebek (?) w Śląsku położoney lat Dwadzieścia Siedm przy Rodzicach dotąd zostaiący w Assystencyi Oyca swego Jerzego Szulca we wsi Truszczonku na Gospodarstwie osiadłego i matki swoiey Elżbiety Szulcowey z Gnerów (?) liczącey lat Pięćdziesiąt i dwa. Stawiła się także Anna Kopkówna Panna córka Jana Kopki i Maryanny Ferszterówny iuż od lat Dwudziestu Siedmiu zmarłych we wsi Kuźnicy w Śląsku, dowodząca złożoną przed Nami Metryką wyiętą z Xiąg Kościoła Parafialnego Kotłowickiego (?) urodzona we wsi Kuźnicy w Kreyzie Brzeskim w Śląsku położoney, pod Rokiem Tysiącznym Siedmsetnym Ośmdziesiątym piątym a Dniem szesnastym Miesiąca Marca zapisaną iż Rok Dwudziesty Siódmy kończy w Assystencyi Michała Golika Wuia swego lat pięćdziesiąt dwa liczącego w Gminie naszey mieszkaiącego we wsi Truszczonku.",
+        "Roku Tysiąc Osmset Dwunastego Dnia Dziewiętnastego Miesiąca Lipca, przed Nami Proboszczem Rozpierskim sprawuiącym Obowiązki Urzędnika Cywilnego Gminy Rozpierskiey Powiatu Piotrkowskiego w Departamencie Kaliskim. Stawił się Jan Marcin Szulc maiący podług złożoney przed nami Metryki wyiętey z Xiąg Kościoła Szymankowskiego (?) urodzony we Wsi Herebek (?) w Śląsku położoney lat Dwadzieścia Siedm przy Rodzicach dotąd zostaiący w Assystencyi Oyca swego Jerzego Szulca we wsi Truszczonku na Gospodarstwie osiadłego i matki swoiey Elżbiety Szulcowey z Gauerów (?) liczącey lat Pięćdziesiąt i dwa. Stawiła się także Anna Kopkówna Panna córka Jana Kopki i Maryanny Ferszterówny iuż od lat Dwudziestu Siedmiu zmarłych we wsi Kuźnicy w Śląsku, dowodząca złożoną przed Nami Metryką wyiętą z Xiąg Kościoła Parafialnego Kotłowickiego (?) urodzona we wsi Kuźnicy w Kreyzie Brzeskim w Śląsku położoney, pod Rokiem Tysiącznym Siedmsetnym Ośmdziesiątym piątym a Dniem szesnastym Miesiąca Marca zapisaną iż Rok Dwudziesty Siódmy kończy w Assystencyi Michała Golika Wuia swego lat pięćdziesiąt dwa liczącego w Gminie naszey mieszkaiącego we wsi Truszczonku.",
         "Strony stawaiące żądaią abyśmy do ułożonego między niemi obchodu Małżeństwa przystąpili, którego Zapowiedzi czynione były przed drzwiami naszego Domu Gminnego, to iest pierwsza dnia piątego druga dnia Dwunastego Miesiąca Lipca Roku bieżącego o godzinie Dwunastey w południe. Gdy żadne tamowanie przeciw rzeczonemu Małżeństwu nie zaszło a Rodzice ninieyszym na obchód Małżeństwa zezwalaią, przychylaiąc się zatem do żądania stron, po przeczytaniu wszystkich wyżey wspomnionych papierów i Działu szóstego w Tytule Kodexu Napoleona o Małżeństwie zapytaliśmy się przyszłego małżonka i przyszłey małżonki czyli chcą się połączyć z sobą związkiem Małżeńskim? na co gdy każde z nich oddzielnie odpowiedziało, iż taka ich iest wola, ogłaszamy w imieniu prawa iż Jan Marcin Szulc i Panna Anna Kopkówna są połączeni z sobą węzłem Małżeństwa.",
         "Czego Akt spisaliśmy w przytomności Daniela Rahby (?) Sołtysa we wsi Gieskach Okupnika mieszkaiącego liczącego lat Pięćdziesiąt, Johana Rau na Gospodarstwie osiadłego we wsi Truszczonku liczącego lat Trzydzieści, niemniey Johana Szueydra (?) we wsi Gieskach na Gospodarstwie osiadłego liczącego lat Czterdzieści trzy i Jana Szuberta we wsi Truszczonku na Gospodarstwie osiadłego liczącego lat czterdzieści cztery. Akt ninieyszy został stawaiącym przeczytany, a przez nas samych podpisanym został iże żaden z stawaiących pisać nie umie.",
         "X. Piotr Zdyrkiewicz Proboszcz Rozpierski sprawuiący Obowiązki Urzędnika Stanu Cywilnego."
@@ -10698,7 +10698,7 @@
         "ur": "ok. 1785",
         "ur_miejsce": "Herebek (?), Śląsk",
         "ojciec": "Jerzy Schulz",
-        "matka": "Elżbieta z d. Gner (?)",
+        "matka": "Elżbieta z d. Gauer (?)",
         "rodzice": "jerzy-i-elzbieta-schulz"
       },
       "ona": {
@@ -10720,9 +10720,17 @@
       },
       "lista_dzieci": [
         {
+          "imie": "Anna Rozyna",
+          "opis": "ur. 1813, Truszczanek (Geneteka: akt urodzenia 134/1813, parafia Rozprza; w indeksie matka jako Joanna Kopka)"
+        },
+        {
           "imie": "Maryanna",
           "strona": "konrad-i-maria",
           "opis": "ur. 3 listopada 1815 w Gieskach, zm. 14 marca 1855 w Poraju; po mężu Rau"
+        },
+        {
+          "imie": "Anna",
+          "opis": "ur. 1819 (Geneteka: akt urodzenia 104/1819, parafia Rozprza)"
         },
         {
           "imie": "Jan",
@@ -10815,7 +10823,7 @@
       },
       "ona": {
         "imie": "Elżbieta",
-        "nazwisko": "Gner (?)",
+        "nazwisko": "Gauer (?)",
         "ur": "ok. 1760",
         "fakty": [
           [
