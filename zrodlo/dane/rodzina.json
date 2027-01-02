@@ -10432,6 +10432,10 @@
         "nazwisko": "Schulz",
         "fakty": [
           [
+            "Ślub",
+            "1860, Bełchatów (Geneteka: akt 3/1860)"
+          ],
+          [
             "Zawód",
             "rolnik"
           ],
@@ -10596,9 +10600,29 @@
       },
       "lista_dzieci": [
         {
+          "imie": "Krystian Wilhelm",
+          "opis": "ur. 1833 (Geneteka: akt urodzenia 167/1833, parafia Rozprza)"
+        },
+        {
+          "imie": "Bogumił",
+          "opis": "ślub w 1855 w Bełchatowie z Krystyną Stephan (Geneteka: akt ślubu 18/1855)"
+        },
+        {
+          "imie": "Jan Karol",
+          "opis": "ur. 1839, Poraj; ślub w 1873 w Pożdżenicach z Julianną Zerbian; zm. 3 grudnia 1918, Gieski (Geneteka: urodzenie 15/1839, ślub 1/1873, zgon 116/1918)"
+        },
+        {
           "imie": "Karolina",
           "strona": "karol-i-karolina",
-          "opis": "ur. ok. 1841, Huta Poraj, zm. 11 sierpnia 1893; po mężu Schulz"
+          "opis": "ur. 1841, Poraj; ślub w 1860 w Bełchatowie z Karolem Schulzem; zm. 11 sierpnia 1893; po mężu Schulz (Geneteka: urodzenie 106/1841, ślub 3/1860)"
+        },
+        {
+          "imie": "Zuzanna",
+          "opis": "ur. 1846, Poraj; ślub w 1867 w Bełchatowie z Gotfrydem Gutsche; zm. 1920, Kalisko (Geneteka: urodzenie 133/1846, ślub 3/1867, zgon 11/1920)"
+        },
+        {
+          "imie": "Janina (?)",
+          "opis": "po mężu Hütt, zm. 13 grudnia 1918, Gieski; czy to córka tej pary, nie jest pewne (Geneteka: akt zgonu 125/1918)"
         }
       ],
       "tresc": [
