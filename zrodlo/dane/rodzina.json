@@ -1120,6 +1120,15 @@
         "Powyższey Kopii zgodność z Oryginałem w Księgach pozostałym bez Stępla napisanym, z pod Numeru Karty 3. Akta t. z Roku 1813/14 wyiętym, podpisem własnoręcznym i Pieczęcią Kościelną ztwierdzam. Dan w Rozprzy Mieście i Plebanii Dnia 26. Maia 1832 r.",
         "X. Piotr Zdyrkiewicz Proboszcz Rozpierski."
       ]
+    },
+    "elzbieta-rau-zgon-1810": {
+      "jezyk": "polski",
+      "oryginal": [
+        "52. Truszczanek. Elżbieta.",
+        "Roku Tysiącznego Ośmsetnego dziesiątego, o godzinie czwartey po południu. Przed Nami Proboszczem Rozpierskim sprawuiącym obowiązki Urzędnika Stanu Cywilnego Gminy Rozpierskiey Powiatu Piotrkowskiego w Departamencie Kaliskim stawili się Konrad Rau Kolonista Okupnik we Wsi Truszczanku Gospodarstwo swoie maiący, liczący lat pięćdziesiąt dziewięć, oraz Sąsiad iego Godfryd Gramlich Gospodarz tamże Okupnik maiący lat pięćdziesiąt cztery, i oświadczyli nam, iż dnia trzydziestego Września roku bieżącego o godzinie dziewiątey ranney umarła Żona tegoż Konrada Rau Elizabeta Wirtzin maiąca lat czterdzieści siedm w Domu iego pod Numerem drugim. Po którym oświadczeniu i zobaczeniu Zmarłey Kobiety, My Akt ninieyszy Zeyścia po przeczytaniu onego stawaiącym podpisali, bo obydwa Swiadkowie pisać nie umieią.",
+        "Xiądz Paweł Hedecki (?) Proboszcz Rozpierski sprawuiący obowiązki Urzędnika Stanu Cywilnego.",
+        "Wyznania Luterskiego."
+      ]
     }
   },
   "pary": [
@@ -10536,7 +10545,7 @@
         "zm_data": "3 sierpnia 1854",
         "zm_miejsce": "Poraj",
         "ojciec": "Konrad Rau",
-        "matka": "Elżbieta z d. Lange",
+        "matka": "Elżbieta z d. Wirtz",
         "rodzice": "konrad-i-elzbieta",
         "fakty": [
           [
@@ -10742,25 +10751,38 @@
         "fakty": [
           [
             "Zawód",
-            "gospodarz"
+            "kolonista okupny, gospodarz"
           ],
           [
             "Mieszkał",
             "Truszczanek"
           ]
         ],
-        "uwaga": "Dane według zeznania świadków do ślubu syna z 1832 roku. Wtedy już nie żył."
+        "uwaga": "Dane według aktu zgonu żony z 1810 roku i zeznania świadków do ślubu syna z 1832 roku; rok urodzenia obliczony z wieku. W 1832 roku już nie żył.",
+        "ur": "ok. 1751"
       },
       "ona": {
         "imie": "Elżbieta",
-        "nazwisko": "Lange",
+        "nazwisko": "Wirtz",
         "fakty": [
           [
             "Nazwisko po mężu",
             "Rau"
+          ],
+          [
+            "W akcie z 1810",
+            "Wirtzin"
+          ],
+          [
+            "W aktach z 1832",
+            "z Langów"
           ]
         ],
-        "uwaga": "Dane według zeznania świadków do ślubu syna z 1832 roku. Wtedy już nie żyła."
+        "uwaga": "Dane według aktu zgonu z 1810 roku; rok urodzenia obliczony z wieku. Nazwisko Lange podali świadkowie w 1832 roku.",
+        "ur": "ok. 1763",
+        "zm": "1810",
+        "zm_data": "30 września 1810",
+        "zm_miejsce": "Truszczanek"
       },
       "lista_dzieci": [
         {
@@ -10788,10 +10810,10 @@
                   "akapit": "Lista osadników z 21 maja 1772 roku wymienia w gospodarstwie nr 1 Elisabeth Rau (Eliesabeth Rauin), lat 50, z trzema synami w wieku 20, 18 i 15 lat, ze wsi Ober-Schmitten w Górnej Hesji, wyznania ewangelickiego. Zestawienie osadników podaje przy gospodarstwie nr 1 Conrada Raua."
                 },
                 {
-                  "akapit": "W gospodarstwie nr 11 był młynarz Johann Georg Lang, lat 35, z Ruppertsburga, z żoną lat 28, synami lat 10 i 2 oraz córką lat 4."
+                  "akapit": "W gospodarstwie nr 9 był Joh. Peter Würtz z Eichelsdorf, lat 35, z żoną i córkami w wieku 10 i 5 lat oraz 9 tygodni. Nazwisko Wirtzin z aktu zgonu Elżbiety to żeńska forma nazwiska Wirtz, więc mogła być jego córką, najpewniej najstarszą (?)."
                 },
                 {
-                  "akapit": "Konrad, mąż Elżbiety z d. Lange, mógł być synem lub wnukiem Elisabeth Rau, a Elżbieta córką lub wnuczką Johanna Georga Langa (?)."
+                  "akapit": "Konrad, urodzony około 1751 roku, mógł być najstarszym synem Elisabeth Rau, który w 1772 roku miał 20 lat (?). W 1832 roku świadkowie podali, że Elżbieta była z Langów; w gospodarstwie nr 11 mieszkał wtedy młynarz Johann Georg Lang."
                 },
                 {
                   "przypis": {
@@ -10806,6 +10828,32 @@
                     "tekst": "Kolonisten des Rentamtes Kupp, Georgenwerk (s. 13)",
                     "url": "https://carlsruhe.net/wp-content/uploads/2026/11/Kolonisten-des-Rentamtes-Kupp.pdf#page=13"
                   }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Śmierć Elżbiety",
+          "lata": "1810",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Elżbiety",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/elzbieta-rau-akt-zgonu-1810.jpg",
+                    "podpis": "Akt nr 52 z 1810 roku, w języku polskim",
+                    "zrodlo": "Akta stanu cywilnego gminy Rozprza, akt zgonu nr 52/1810",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=Qio2Vw8dPX_VG-Ud--xUjp8MSh2eYkf7lWKM55PELmRk7jIYHp4tpbfMxw2BiMnzT3rIndxq2be00e2LxX-j7g,,&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=052-059.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Elżbieta z d. Wirtz, żona Konrada Rau, zmarła 30 września 1810 roku o dziewiątej rano w Truszczanku, w domu nr 2, w wieku 47 lat. Zgon zgłosili nazajutrz mąż, okupnik, lat 59, i sąsiad Godfryd Gramlich, lat 54."
+                },
+                {
+                  "akt": "elzbieta-rau-zgon-1810"
                 }
               ]
             }
