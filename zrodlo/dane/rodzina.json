@@ -1041,6 +1041,19 @@
         "Działo się w mieście Bełchatowie dnia dwudziestego Lipca tysiąc ośmset pięćdziesiątego dziewiątego roku o godzinie południowej. Wiadomo czynimy że w przytomności świadków Marcina Goral lat czterdzieści i Frydryka Lange lat trzydzieści ośm mających, gospodarzy z Deutschlanda, na dniu dzisiejszym zawarte zostało religijne małżeństwo między Bogumiłem Schliefke gospodarzem w Deutschlandzie wdowcem lat czterdzieści cztery mającym synem Jana i Maryanny Gąsiorowskiej małżonków Schliefke gospodarza w Deutschlandzie tamże rodzonym, a Anną Karoliną Laisław (?) wdową po zmarłym w dniu dwudziestym dziewiątym Czerwca roku tysiąc ośmset pięćdziesiątego siódmego Józefie Laisław (?) wyrobniku niegdy w Ludwikowie lat trzydzieści trzy mającą, córką zmarłego Gottfryda i żyjącej Krystyny Kuhn (?) małżonków Robert, wdowy gospodyni w Kurnosie, przy matce w Kurnosie zostającą i tu rodzoną. Małżeństwo to poprzedziły trzy zapowiedzi w dniach trzynastym, dziewiętnastym i dwudziestym szóstym Czerwca roku bieżącego w Parafii tutejszej i Kleszczowskiej. Nowożeńcy oświadczają iż nie zawarli umowy przedślubnej. Akt ten stawającym i świadkom przeczytany przez Nas podpisany został, stawający i świadkowie nie piszą.",
         "X. Gustaw Ludwik Schwarz, Pastor, Urzędnik Stanu Cywilnego."
       ]
+    },
+    "karolina-schulz-zgon-1893": {
+      "jezyk": "rosyjski",
+      "oryginal": [
+        "№ 30. Пождзенице.",
+        "Состоялось въ Пождзеницахъ въ первый /:тринадцатый:/ день Августа тысяча восемьсотъ девяносто третьяго года, въ восемь часовъ утра. Явились Карлъ Шульцъ, пятьдесятъ два года, и Іоаннъ Рау, тридцати лѣтъ, земледѣльцы въ Пождзеницахъ, и объявили Намъ, что въ Пождзеницахъ, завчерашняго числа, въ шесть часовъ вечеромъ умерла Каролина Шульцъ урожденная Рау /: Karolina z Rauów Schulz :/. Жена перваго присутствующаго, тамже и жительствующая, родившаяся въ Гутѣ Порай, дочь Конрада и Маріи урожденной Шульцъ супруговъ Рау, пятьдесятъ два года, оставивъ послѣ себя, кромѣ овдовѣвшаго мужа своего, два сына и пять дочерей. По наочномъ удостовѣреніи о кончинѣ Каролины Шульцъ актъ сей прочитанъ объявляющимъ, мужу и племяннику умершей, Нами только подписанъ, ибо они неграмотны.",
+        "Пасторъ Эдуардъ Фидлеръ."
+      ],
+      "przeklad": [
+        "Nr 30. Pożdżenice.",
+        "Działo się w Pożdżenicach pierwszego (trzynastego) sierpnia tysiąc osiemset dziewięćdziesiątego trzeciego roku o godzinie ósmej rano. Stawili się Karol Schulz, lat pięćdziesiąt dwa, i Johann Rau, lat trzydzieści, rolnicy w Pożdżenicach, i oświadczyli Nam, że w Pożdżenicach przedwczoraj o godzinie szóstej wieczorem umarła Karolina Schulz z domu Rau (Karolina z Rauów Schulz), żona pierwszego stawającego, tamże zamieszkała, urodzona w Hucie Poraj, córka Konrada i Marii z domu Schulz małżonków Rau, lat pięćdziesiąt dwa, pozostawiwszy po sobie, oprócz owdowiałego męża, dwóch synów i pięć córek. Po naocznym przekonaniu się o śmierci Karoliny Schulz akt ten stawającym, mężowi i siostrzeńcowi (lub bratankowi) zmarłej, przeczytany, przez Nas tylko podpisany, ponieważ są niepiśmienni.",
+        "Pastor Edward Fidler."
+      ]
     }
   },
   "pary": [
@@ -10352,7 +10365,8 @@
             "Pożdżenice (1893, 1894)"
           ]
         ],
-        "uwaga": "Dane według aktów ślubu córki Karoline (1893) i syna Adama Augusta (1894)."
+        "uwaga": "Dane według aktu zgonu żony (1893) oraz aktów ślubu córki Karoline (1893) i syna Adama Augusta (1894); rok urodzenia obliczony z wieku.",
+        "ur": "ok. 1841"
       },
       "ona": {
         "imie": "Karolina",
@@ -10363,7 +10377,15 @@
             "Schulz"
           ]
         ],
-        "uwaga": "Dane według aktów ślubu córki Karoline (1893) i syna Adama Augusta (1894). We wrześniu 1893 roku już nie żyła."
+        "uwaga": "Dane według aktu zgonu z 1893 roku oraz aktów ślubu córki Karoline (1893) i syna Adama Augusta (1894); rok urodzenia obliczony z wieku.",
+        "ur": "ok. 1841",
+        "ur_miejsce": "Huta Poraj",
+        "zm": "1893",
+        "zm_data": "11 sierpnia 1893",
+        "zm_miejsce": "Pożdżenice",
+        "ojciec": "Konrad Rau",
+        "matka": "Maria z d. Schulz",
+        "rodzice": "konrad-i-maria"
       },
       "lista_dzieci": [
         {
@@ -10377,6 +10399,32 @@
         }
       ],
       "tresc": [
+        {
+          "tytul": "Śmierć Karoliny",
+          "lata": "1893",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Karoliny",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/karolina-schulz-rau-akt-zgonu-1893.jpg",
+                    "podpis": "Akt nr 30 z 1893 roku, w języku rosyjskim",
+                    "zrodlo": "Parafia ewangelicka Pożdżenice, akt zgonu nr 30/1893. Archiwum Państwowe w Piotrkowie Trybunalskim",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/skan/-/skan/301781888c0977a19a3fe757c1bd3102cea046e6f1126f866d8b3dba2842864c",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Karolina zmarła 11 sierpnia 1893 roku (30 lipca starego stylu) o szóstej wieczorem w Pożdżenicach, w wieku 52 lat. Urodziła się w Hucie Poraj. Zostawiła męża, dwóch synów i pięć córek. Śmierć zgłosili mąż Karol Schulz i Johann Rau, lat 30, jej siostrzeniec lub bratanek."
+                },
+                {
+                  "akt": "karolina-schulz-zgon-1893"
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Ślub syna",
           "lata": "1894",
@@ -10406,6 +10454,36 @@
           ]
         }
       ]
+    },
+    {
+      "id": "konrad-i-maria",
+      "pokolenie": 5,
+      "linia": "her",
+      "podtytul": "rodzice Karoliny Schulz z d. Rau",
+      "on": {
+        "imie": "Konrad",
+        "nazwisko": "Rau",
+        "uwaga": "Dane według aktu zgonu córki z 1893 roku."
+      },
+      "ona": {
+        "imie": "Maria",
+        "nazwisko": "Schulz",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Rau"
+          ]
+        ],
+        "uwaga": "Dane według aktu zgonu córki z 1893 roku."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Karolina",
+          "strona": "karol-i-karolina",
+          "opis": "ur. ok. 1841, Huta Poraj, zm. 11 sierpnia 1893; po mężu Schulz"
+        }
+      ],
+      "tresc": []
     }
   ]
 }
