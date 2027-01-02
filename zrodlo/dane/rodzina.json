@@ -1054,6 +1054,14 @@
         "Działo się w Pożdżenicach pierwszego (trzynastego) sierpnia tysiąc osiemset dziewięćdziesiątego trzeciego roku o godzinie ósmej rano. Stawili się Karol Schulz, lat pięćdziesiąt dwa, i Johann Rau, lat trzydzieści, rolnicy w Pożdżenicach, i oświadczyli Nam, że w Pożdżenicach przedwczoraj o godzinie szóstej wieczorem umarła Karolina Schulz z domu Rau (Karolina z Rauów Schulz), żona pierwszego stawającego, tamże zamieszkała, urodzona w Hucie Poraj, córka Konrada i Marii z domu Schulz małżonków Rau, lat pięćdziesiąt dwa, pozostawiwszy po sobie, oprócz owdowiałego męża, dwóch synów i pięć córek. Po naocznym przekonaniu się o śmierci Karoliny Schulz akt ten stawającym, mężowi i siostrzeńcowi (lub bratankowi) zmarłej, przeczytany, przez Nas tylko podpisany, ponieważ są niepiśmienni.",
         "Pastor Edward Fidler."
       ]
+    },
+    "konrad-rau-zgon-1854": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Nro 86. Poraj.",
+        "Działo się w mieście Bełchatowie dnia trzeciego Sierpnia / dwudziestego drugiego Lipca tysiąc ośmset pięćdziesiątego czwartego roku o godzinie piątej z wieczora. Stawili się Jan Stach lat trzydzieści cztery i Jan Draber lat dwadzieścia cztery mający, gospodarze z Poraju i oświadczyli, iż dnia dzisiejszego o godzinie siódmej rano umarł w Poraju Konrad Rau gospodarz z Poraju lat pięćdziesiąt dwa mający, rodzony na Szlązku, syn Bogumiła i Maryanny Schulz zmarłych małżonków Rau niegdy gospodarza w Poraju, pozostawiwszy po sobie owdowiałą żonę Maryannę Schulz. Po przekonaniu się o zejściu Konrada Rau, akt ten stawającym przeczytany, lecz przez nich podpisany nie został, gdy pisać nie umieją.",
+        "Ks. Gustaw Ludwik Schwarz, Pastor."
+      ]
     }
   },
   "pary": [
@@ -10463,7 +10471,21 @@
       "on": {
         "imie": "Konrad",
         "nazwisko": "Rau",
-        "uwaga": "Dane według aktu zgonu córki z 1893 roku."
+        "uwaga": "Dane według aktu zgonu z 1854 roku; rok urodzenia obliczony z wieku.",
+        "ur": "ok. 1802",
+        "ur_miejsce": "Śląsk",
+        "zm": "1854",
+        "zm_data": "3 sierpnia 1854",
+        "zm_miejsce": "Poraj",
+        "ojciec": "Bogumił Rau",
+        "matka": "Maryanna z d. Schulz",
+        "rodzice": "bogumil-i-maryanna",
+        "fakty": [
+          [
+            "Zawód",
+            "gospodarz"
+          ]
+        ]
       },
       "ona": {
         "imie": "Maria",
@@ -10472,15 +10494,86 @@
           [
             "Nazwisko po mężu",
             "Rau"
+          ],
+          [
+            "W akcie z 1854",
+            "Maryanna"
           ]
         ],
-        "uwaga": "Dane według aktu zgonu córki z 1893 roku."
+        "uwaga": "Dane według aktu zgonu męża (1854) i aktu zgonu córki (1893)."
       },
       "lista_dzieci": [
         {
           "imie": "Karolina",
           "strona": "karol-i-karolina",
           "opis": "ur. ok. 1841, Huta Poraj, zm. 11 sierpnia 1893; po mężu Schulz"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Śmierć Konrada",
+          "lata": "1854",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Konrada",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/konrad-rau-akt-zgonu-1854.jpg",
+                    "podpis": "Akt nr 86 z 1854 roku, w języku polskim",
+                    "zrodlo": "Parafia ewangelicka w Bełchatowie, akt zgonu nr 86/1854",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=VXM3KANfG439tu-bPCGFTRu9io0RqShH8_2NaBQzaMeFB3OigF97WqcQiVBDmBbSgq_IuXdcm2ckreNNIv-nQw,,&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=086-091.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Konrad Rau, gospodarz z Poraja, zmarł tam 3 sierpnia 1854 roku (22 lipca starego stylu) o siódmej rano, w wieku 52 lat. Urodził się na Śląsku i był synem Bogumiła i Maryanny Rau z d. Schulz. Zostawił żonę Maryannę z d. Schulz. Zgon zgłosili Jan Stach i Jan Draber, gospodarze z Poraja."
+                },
+                {
+                  "akt": "konrad-rau-zgon-1854"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bogumil-i-maryanna",
+      "pokolenie": 6,
+      "linia": "her",
+      "podtytul": "rodzice Konrada Rau",
+      "on": {
+        "imie": "Bogumił",
+        "nazwisko": "Rau",
+        "fakty": [
+          [
+            "Zawód",
+            "gospodarz"
+          ],
+          [
+            "Mieszkał",
+            "Poraj"
+          ]
+        ],
+        "uwaga": "Dane według aktu zgonu syna z 1854 roku. Wtedy już nie żył."
+      },
+      "ona": {
+        "imie": "Maryanna",
+        "nazwisko": "Schulz",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Rau"
+          ]
+        ],
+        "uwaga": "Dane według aktu zgonu syna z 1854 roku. Wtedy już nie żyła."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Konrad",
+          "strona": "konrad-i-maria",
+          "opis": "ur. ok. 1802 na Śląsku, zm. 3 sierpnia 1854 w Poraju"
         }
       ],
       "tresc": []
