@@ -1088,6 +1088,13 @@
         "Czego Akt spisaliśmy w przytomności Daniela Rahby (?) Sołtysa we wsi Gieskach Okupnika mieszkaiącego liczącego lat Pięćdziesiąt, Johana Rau na Gospodarstwie osiadłego we wsi Truszczonku liczącego lat Trzydzieści, niemniey Johana Szueydra (?) we wsi Gieskach na Gospodarstwie osiadłego liczącego lat Czterdzieści trzy i Jana Szuberta we wsi Truszczonku na Gospodarstwie osiadłego liczącego lat czterdzieści cztery. Akt ninieyszy został stawaiącym przeczytany, a przez nas samych podpisanym został iże żaden z stawaiących pisać nie umie.",
         "X. Piotr Zdyrkiewicz Proboszcz Rozpierski sprawuiący Obowiązki Urzędnika Stanu Cywilnego."
       ]
+    },
+    "jan-schulz-ur-1821": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Wieś Gieski.",
+        "Roku Tysiąc Ośmset Dwudziestego Pierwszego, dnia Dwudziestego trzeciego Miesiąca Grudnia o godzinie pierwszey po południu, Przed nami Proboszczem Rozpierskim y sprawuiącym obowiązki Urzędnika Stanu Cywilnego Gminy Rozpierskiey Powiatu Piotrkowskiego w Departamencie Kaliskim stawił się Jan Szulz włościanin lat liczący Trzydzieści sześć, Oyciec Dziecięcia we Wsi Gieskach zamieszkały, i okazał nam dziecię płci męskiey które urodziło się w domu iego pod Numerem Dwudziestym na dniu Dwudziestym drugim Miesiąca Grudnia, Roku Tysiąc Ośmset Dwudziestego pierwszego, o godzinie dwunastey w Nocy, Oświadczaiąc iż iest spłodzone z niego i Anny Kopki Trzydzieści cztery lat maiącey iego Małżonki i że życzeniem iego iest nadać mu Imię Jan. Po uczynieniu powyższego Oświadczenia i okazania dziecięcia w przytomności Krystyana Knuka (?) włościanina lat liczącego Czterdzieści we wsi Gieskach zamieszkałego, tudzież Jana Sznayder włościanina ze wsi [nazwa nieczytelna] w Gminie Rozpierskiey położoney, który Rok Sześćdziesiąty liczy; Akt ninieyszy Urodzenia został stawaiącym przeczytany, ale nie umieią pisać, przez nas więc tylko samych podpisanym został."
+      ]
     }
   },
   "pary": [
@@ -10680,14 +10687,14 @@
           ],
           [
             "Mieszkał",
-            "Truszczonek (1812), Gieski (1815)"
+            "Truszczonek (1812), Gieski (1815, 1821)"
           ],
           [
             "W aktach",
-            "Jan Marcin Szulc (1812), Jan Szulc (1815)"
+            "Jan Marcin Szulc (1812), Jan Szulc (1815), Jan Szulz (1821)"
           ]
         ],
-        "uwaga": "Dane według aktu ślubu z 1812 roku, aktu urodzenia córki (1815) i jej aktu zgonu (1855). W 1855 roku już nie żył.",
+        "uwaga": "Dane według aktu ślubu z 1812 roku, aktów urodzenia dzieci (1815, 1821) i aktu zgonu córki (1855). W 1855 roku już nie żył.",
         "ur": "ok. 1785",
         "ur_miejsce": "Herebek (?), Śląsk",
         "ojciec": "Jerzy Schulz",
@@ -10697,7 +10704,7 @@
       "ona": {
         "imie": "Anna",
         "nazwisko": "Kopka",
-        "uwaga": "Dane według aktu ślubu z 1812 roku i aktu urodzenia córki (1815). W 1855 roku już nie żyła.",
+        "uwaga": "Dane według aktu ślubu z 1812 roku i aktów urodzenia dzieci (1815, 1821). W 1855 roku już nie żyła.",
         "ur": "1785",
         "ur_data": "16 marca 1785",
         "ur_miejsce": "Kuźnica, powiat brzeski, Śląsk",
@@ -10719,7 +10726,7 @@
         },
         {
           "imie": "Jan",
-          "opis": "ur. ok. 1827; w 1855 gospodarz w Poraju"
+          "opis": "ur. 22 grudnia 1821, Gieski; najpewniej to on w 1855 w Poraju zgłosił zgon Maryanny (?)"
         }
       ],
       "tresc": [
@@ -10753,6 +10760,32 @@
                 },
                 {
                   "akt": "jan-i-anna-schulz-slub-1812"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Narodziny syna",
+          "lata": "1821",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Jana",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/jan-schulz-akt-ur-1821.jpg",
+                    "podpis": "Akt urodzenia z 1821 roku, w języku polskim",
+                    "zrodlo": "Akta stanu cywilnego gminy Rozprza, 1821",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=9D1VXxFsDve30Jud9oLymZh0_37cK7bsI-Ui_oPF_ey_aAXJynMTp83CgVXOIsvE&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=147-152.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Jan urodził się w Gieskach, w domu nr 20, 22 grudnia 1821 roku o dwunastej w nocy. Ojciec, Jan Szulz, włościanin, miał 36 lat, a matka, Anna z d. Kopka, 34 lata."
+                },
+                {
+                  "akt": "jan-schulz-ur-1821"
                 }
               ]
             }
