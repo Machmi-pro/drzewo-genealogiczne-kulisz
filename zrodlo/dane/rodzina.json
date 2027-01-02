@@ -1062,6 +1062,14 @@
         "Działo się w mieście Bełchatowie dnia trzeciego Sierpnia / dwudziestego drugiego Lipca tysiąc ośmset pięćdziesiątego czwartego roku o godzinie piątej z wieczora. Stawili się Jan Stach lat trzydzieści cztery i Jan Draber lat dwadzieścia cztery mający, gospodarze z Poraju i oświadczyli, iż dnia dzisiejszego o godzinie siódmej rano umarł w Poraju Konrad Rau gospodarz z Poraju lat pięćdziesiąt dwa mający, rodzony na Szlązku, syn Bogumiła i Maryanny Schulz zmarłych małżonków Rau niegdy gospodarza w Poraju, pozostawiwszy po sobie owdowiałą żonę Maryannę Schulz. Po przekonaniu się o zejściu Konrada Rau, akt ten stawającym przeczytany, lecz przez nich podpisany nie został, gdy pisać nie umieją.",
         "Ks. Gustaw Ludwik Schwarz, Pastor."
       ]
+    },
+    "maryanna-rau-zgon-1855": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Nro 53. Poraj.",
+        "Działo się w mieście Bełchatowie dnia piętnastego / trzeciego Marca tysiąc ośmset pięćdziesiątego piątego roku o godzinie trzeciej po południu. Stawili się Michał Kupść (?) szwagier zmarłej lat pięćdziesiąt cztery i Jan Schulz lat dwadzieścia ośm mający, gospodarze z Poraju i oświadczyli, iż dnia wczorajszego o godzinie piątej wieczorem umarła w Poraju Maryanna Rau wdowa gospodyni w Poraju lat czterdzieści jeden mająca, córka Jana i Anny zmarłych małżonków Schulz gospodarza niegdy w Gieskach (?), tamże rodzona. Po przekonaniu się o zejściu Maryanny Rau, akt ten stawającym, z których drugi jest bratem zmarłej, przeczytany, lecz przez nich podpisany nie został, gdy pisać nie umieją.",
+        "Ks. Gustaw Ludwik Schwarz, Pastor."
+      ]
     }
   },
   "pary": [
@@ -10392,7 +10400,7 @@
         "zm_data": "11 sierpnia 1893",
         "zm_miejsce": "Pożdżenice",
         "ojciec": "Konrad Rau",
-        "matka": "Maria z d. Schulz",
+        "matka": "Maryanna z d. Schulz",
         "rodzice": "konrad-i-maria"
       },
       "lista_dzieci": [
@@ -10488,7 +10496,7 @@
         ]
       },
       "ona": {
-        "imie": "Maria",
+        "imie": "Maryanna",
         "nazwisko": "Schulz",
         "fakty": [
           [
@@ -10496,11 +10504,19 @@
             "Rau"
           ],
           [
-            "W akcie z 1854",
-            "Maryanna"
+            "W akcie z 1893",
+            "Maria"
           ]
         ],
-        "uwaga": "Dane według aktu zgonu męża (1854) i aktu zgonu córki (1893)."
+        "uwaga": "Dane według aktu zgonu z 1855 roku, aktu zgonu męża (1854) i córki (1893); rok urodzenia obliczony z wieku.",
+        "ur": "ok. 1814",
+        "ur_miejsce": "Gieski (?)",
+        "zm": "1855",
+        "zm_data": "14 marca 1855",
+        "zm_miejsce": "Poraj",
+        "ojciec": "Jan Schulz",
+        "matka": "Anna Schulz",
+        "rodzice": "jan-i-anna-schulz"
       },
       "lista_dzieci": [
         {
@@ -10531,6 +10547,32 @@
                 },
                 {
                   "akt": "konrad-rau-zgon-1854"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Śmierć Maryanny",
+          "lata": "1855",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Maryanny",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/maryanna-rau-akt-zgonu-1855.jpg",
+                    "podpis": "Akt nr 53 z 1855 roku, w języku polskim",
+                    "zrodlo": "Parafia ewangelicka w Bełchatowie, akt zgonu nr 53/1855",
+                    "url": "https://metbox3.genealodzy.pl/3/metryka_get.php?op=download&dir=VXM3KANfG439tu-bPCGFTRu9io0RqShH8_2NaBQzaMfTU5naiqo6Djt9OX_rrtex17MJt-GDQiwqKHcHuLZ8jw,,&znak=Dr4CEsnE6HaOEhNyb6eRFWWgOzgPdXL701JMqE68ATA,&plik=050-055.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Maryanna Rau, wdowa po Konradzie, gospodyni w Poraju, zmarła tam 14 marca 1855 roku (2 marca starego stylu) o piątej wieczorem, w wieku 41 lat. Urodziła się w Gieskach (?) jako córka Jana i Anny Schulz. Zgon zgłosili jej szwagier Michał Kupść (?), lat 54, i brat Jan Schulz, lat 28."
+                },
+                {
+                  "akt": "maryanna-rau-zgon-1855"
                 }
               ]
             }
@@ -10574,6 +10616,44 @@
           "imie": "Konrad",
           "strona": "konrad-i-maria",
           "opis": "ur. ok. 1802 na Śląsku, zm. 3 sierpnia 1854 w Poraju"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "jan-i-anna-schulz",
+      "pokolenie": 6,
+      "linia": "her",
+      "podtytul": "rodzice Maryanny Rau z d. Schulz",
+      "on": {
+        "imie": "Jan",
+        "nazwisko": "Schulz",
+        "fakty": [
+          [
+            "Zawód",
+            "gospodarz"
+          ],
+          [
+            "Mieszkał",
+            "Gieski (?)"
+          ]
+        ],
+        "uwaga": "Dane według aktu zgonu córki z 1855 roku. Wtedy już nie żył."
+      },
+      "ona": {
+        "imie": "Anna",
+        "nazwisko": "Schulz",
+        "uwaga": "Dane według aktu zgonu córki z 1855 roku (nazwisko po mężu, panieńskiego akt nie podaje). Wtedy już nie żyła."
+      },
+      "lista_dzieci": [
+        {
+          "imie": "Maryanna",
+          "strona": "konrad-i-maria",
+          "opis": "ur. ok. 1814 w Gieskach (?), zm. 14 marca 1855 w Poraju; po mężu Rau"
+        },
+        {
+          "imie": "Jan",
+          "opis": "ur. ok. 1827; w 1855 gospodarz w Poraju"
         }
       ],
       "tresc": []
