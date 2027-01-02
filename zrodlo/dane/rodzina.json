@@ -7903,7 +7903,7 @@
         ],
         "uwaga": "Urodzenie według aktu chrztu, rok śmierci według MyHeritage. W 1924 roku był świadkiem na ślubie Reinholda jako wyrobnik z Zelowa, lat 52.",
         "ur_miejsce": "Daichland (dziś Trząs)",
-        "ojciec": "Jan Schliefke",
+        "ojciec": "Jan Samuel Schliefke",
         "matka": "Rozalia z d. Gros",
         "rodzice": "jan-i-rozalia",
         "ur_data": "27 października 1872"
@@ -7991,7 +7991,7 @@
                   "akapit": "Martin urodził się we wsi Daichland 27 października 1872 roku (15 października starego stylu) o dziesiątej wieczorem. Ochrzczono go 2 listopada, tego samego dnia, w którym spisano akt w Kleszczowie."
                 },
                 {
-                  "akapit": "Jego ojciec, Jan Schliefke, był rolnikiem w Daichland i miał 42 lata, a matka, Rozalia z domu Gross, 36 lat. Świadkami byli Michał Schliefke, brat Jana, lat 39, i Karol Metner, lat 59. Rodzicami chrzestnymi zostali Michał Schliefke i Wilhelmina Hartwig."
+                  "akapit": "Jego ojciec, Jan Samuel Schliefke, był rolnikiem w Daichland i miał 42 lata, a matka, Rozalia z domu Gross, 36 lat. Świadkami byli Michał Schliefke, brat Jana Samuela, lat 39, i Karol Metner, lat 59. Rodzicami chrzestnymi zostali Michał Schliefke i Wilhelmina Hartwig."
                 },
                 {
                   "akt": "martin-1872"
@@ -8395,7 +8395,7 @@
       "id": "jan-i-anna-maryanna",
       "pokolenie": 5,
       "linia": "her",
-      "podtytul": "rodzice Jana Schliefke (?)",
+      "podtytul": "rodzice Jana Samuela Schliefke (?)",
       "on": {
         "imie": "Jan",
         "nazwisko": "Schliefke",
@@ -8462,13 +8462,13 @@
           "opis": "ur. 1 października 1829, Trząs"
         },
         {
-          "imie": "Jan",
+          "imie": "Jan Samuel",
           "strona": "jan-i-rozalia",
           "opis": "ur. 24 marca 1833 (?), Trząs"
         },
         {
           "imie": "Jan Michał",
-          "opis": "ur. 15 września 1835, Trząs; najpewniej Michał, brat Jana (?), akta jego dzieci na stronie Jana"
+          "opis": "ur. 15 września 1835, Trząs; najpewniej Michał, brat Jana Samuela (?), akta jego dzieci na stronie Jana Samuela"
         }
       ],
       "tresc": [
@@ -8621,7 +8621,7 @@
                   }
                 },
                 {
-                  "akapit": "15 września 1835 roku (3 września według starego stylu) w Trząsie urodził się Jan Michał, syn Jana, lat 44, i Maryanny z Gąsiorowskich, lat 45. To najpewniej Michał, brat Jana (?)."
+                  "akapit": "15 września 1835 roku (3 września według starego stylu) w Trząsie urodził się Jan Michał, syn Jana, lat 44, i Maryanny z Gąsiorowskich, lat 45. To najpewniej Michał, brat Jana Samuela (?)."
                 },
                 {
                   "akt": "jan-michal-schliefke-1835"
@@ -10146,7 +10146,7 @@
       "id": "jan-i-rozalia",
       "pokolenie": 4,
       "on": {
-        "imie": "Jan",
+        "imie": "Jan Samuel",
         "nazwisko": "Schliefke",
         "fakty": [
           [
@@ -10230,7 +10230,7 @@
                   "akapit": "24 marca 1833 roku w kolonii Trząs urodził się Jan Samuel, syn kolonisty Jana, lat 48, i Anny Maryanny, lat 38. Nazwisko ojca w akcie wygląda na Śliwka, najpewniej tak zapisano nazwisko Schliefke: w 1859 roku w Bełchatowie żenił się Bogumił Schliefke, syn Jana i Marianny Gąsiorowskiej (Geneteka)."
                 },
                 {
-                  "akapit": "To prawdopodobnie Jan Schliefke: Trząs to późniejszy Daichland, gdzie mieszkał, a ojcem chrzestnym był Gottlieb Gross, noszący to samo nazwisko co żona Jana, Rozalia. Pewności nie ma."
+                  "akapit": "To prawdopodobnie Jan Samuel Schliefke: Trząs to późniejszy Daichland, gdzie mieszkał, a ojcem chrzestnym był Gottlieb Gross, noszący to samo nazwisko co żona Jana Samuela, Rozalia. Pewności nie ma."
                 },
                 {
                   "akt": "jan-schliefke-1833"
@@ -10252,7 +10252,7 @@
                   "akapit": "21 lutego 1834 roku w kolonii Trząs urodziła się Ewa Rosina, córka kolonisty Gottlieba Gross, lat 31, i Anny Luizy, lat 25."
                 },
                 {
-                  "akapit": "Być może to Rozalia, żona Jana. Pewności nie ma: w akcie ma imiona Ewa Rosina, nie Rozalia. Gottlieb Gross był też chrzestnym Jana Samuela w 1833 roku."
+                  "akapit": "Być może to Rozalia, żona Jana Samuela. Pewności nie ma: w akcie ma imiona Ewa Rosina, nie Rozalia. Gottlieb Gross był też chrzestnym Jana Samuela w 1833 roku."
                 },
                 {
                   "akt": "ewa-rosina-gross-1834"
@@ -10262,7 +10262,7 @@
           ]
         },
         {
-          "tytul": "Michał, brat Jana",
+          "tytul": "Michał, brat Jana Samuela",
           "lata": "1870–1873",
           "historie": [
             {
@@ -10277,7 +10277,7 @@
                   }
                 },
                 {
-                  "akapit": "Michał Schliefke, brat Jana, był rolnikiem w Daichlandzie (dziś Trząs) i w 1870 roku miał 30 lat. 1 grudnia urodziła mu się tam córka Emilia. Jej matką była Julianna z domu Goral, lat 32."
+                  "akapit": "Michał Schliefke, brat Jana Samuela, był rolnikiem w Daichlandzie (dziś Trząs) i w 1870 roku miał 30 lat. 1 grudnia urodziła mu się tam córka Emilia. Jej matką była Julianna z domu Goral, lat 32."
                 },
                 {
                   "akapit": "Świadkami byli Martin i Christian Hibnerowie z Daichlandu. Akt nazywa Christiana bratem ciotecznym lub stryjecznym Michała."
@@ -10325,7 +10325,7 @@
                   }
                 },
                 {
-                  "akapit": "23 sierpnia 1885 roku w Bełchatowie Karolina, córka Jana i Rozalii, urodzona w Daichlandzie, wyszła za 25-letniego bednarza Karola Kleindiensta z kolonii Lipy. Miała wtedy 24 i pół roku."
+                  "akapit": "23 sierpnia 1885 roku w Bełchatowie Karolina, córka Jana Samuela i Rozalii, urodzona w Daichlandzie, wyszła za 25-letniego bednarza Karola Kleindiensta z kolonii Lipy. Miała wtedy 24 i pół roku."
                 },
                 {
                   "akt": "karolina-schliefke-1885"
