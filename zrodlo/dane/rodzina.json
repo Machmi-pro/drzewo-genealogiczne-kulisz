@@ -1033,6 +1033,14 @@
         "Działo się w Bełchatowie dnia szesnastego / dwudziestego ósmego Grudnia tysiąc ośmset czterdziestego piątego roku o godzinie piątey wieczorem. Wiadomo czynimy że w obecności świadków: Karola Lange lat dwadzieścia trzy i Gotfryda Heimlich (?) lat dwadzieścia ośm liczących, gospodarzy obydwóch w Deutschlandzie Gminie Kaszewice zamieszkałych, na dniu dzisiejszym w Kościele ewangielickim Parafji Bełchatowskiej zawartem zostało religijne małżeństwo między Janem Wilhelmem Sliwka gospodarzem kawalerem w Deutschlandzie zamieszkałym, synem drugim Jana gospodarza i Anny Marjanny z Gąsiorowskich alias Orłowskich małżonków Sliwków w Deutschlandzie zamieszkałych, tamże urodzonym wyznania ewangielicko-augsburgskiego lat ośmnaście skończonych mającym, a panną Małgorzatą Eppler córką drugą niegdyś Jana Jerzego Eppler gospodarza w kolonji Żłobnicy zmarłego i pozostałej jego owdowiałej małżonki Anny Marjanny z Epplerów Eppler w Deutschlandzie zamieszkałej, urodzoną w kolonji Alexandrowie pod miastem Krzepicami w Powiecie Wielunskim, wyznania ewangielicko-augsburgskiego lat szesnaście skończonych mającą w Deutschlandzie przy matce zostającą. Małżeństwo to poprzedziły trzy zapowiedzi w Kościele ewangielickim Parafji Bełchatowskiej w dniach: siódmego / dziewiętnastego, czternastego / dwudziestego szóstego i dwudziestego pierwszego Października / drugiego Listopada roku bieżącego, jakoteż zezwolenie ustne rodziców nowego małżonka i matki nowej małżonki przed Duchownym tutejszej Parafji nastąpiło. Tamowanie małżeństwa nie było. Małżonkowie nowi oświadczają że nie zawarli żadnej umowy przedślubnej. Akt ten stawającym i świadkom przeczytany przez nich podpisanym nie został, gdyż oświadczyli że pisać nie umieją.",
         "B. Lembke, Pastor Bełchatowski."
       ]
+    },
+    "bogumil-schliefke-slub-1859": {
+      "jezyk": "polski",
+      "oryginal": [
+        "No 23. Kurnos.",
+        "Działo się w mieście Bełchatowie dnia dwudziestego Lipca tysiąc ośmset pięćdziesiątego dziewiątego roku o godzinie południowej. Wiadomo czynimy że w przytomności świadków Marcina Goral lat czterdzieści i Frydryka Lange lat trzydzieści ośm mających, gospodarzy z Deutschlanda, na dniu dzisiejszym zawarte zostało religijne małżeństwo między Bogumiłem Schliefke gospodarzem w Deutschlandzie wdowcem lat czterdzieści cztery mającym synem Jana i Maryanny Gąsiorowskiej małżonków Schliefke gospodarza w Deutschlandzie tamże rodzonym, a Anną Karoliną Laisław (?) wdową po zmarłym w dniu dwudziestym dziewiątym Czerwca roku tysiąc ośmset pięćdziesiątego siódmego Józefie Laisław (?) wyrobniku niegdy w Ludwikowie lat trzydzieści trzy mającą, córką zmarłego Gottfryda i żyjącej Krystyny Kuhn (?) małżonków Robert, wdowy gospodyni w Kurnosie, przy matce w Kurnosie zostającą i tu rodzoną. Małżeństwo to poprzedziły trzy zapowiedzi w dniach trzynastym, dziewiętnastym i dwudziestym szóstym Czerwca roku bieżącego w Parafii tutejszej i Kleszczowskiej. Nowożeńcy oświadczają iż nie zawarli umowy przedślubnej. Akt ten stawającym i świadkom przeczytany przez Nas podpisany został, stawający i świadkowie nie piszą.",
+        "X. Gustaw Ludwik Schwarz, Pastor, Urzędnik Stanu Cywilnego."
+      ]
     }
   },
   "pary": [
@@ -8403,10 +8411,10 @@
           ],
           [
             "W aktach",
-            "Śliwka; Jan Andreas Śliwka (1822)"
+            "Śliwka; Jan Andreas Śliwka (1822), Schliefke (1859)"
           ]
         ],
-        "uwaga": "Dane według aktów dzieci z lat 1819–1845; rok urodzenia obliczony z wieku (w aktach wychodzi od 1782 do 1793)."
+        "uwaga": "Dane według aktów dzieci z lat 1819–1859; rok urodzenia obliczony z wieku (w aktach wychodzi od 1782 do 1793)."
       },
       "ona": {
         "imie": "Anna Maryanna",
@@ -8415,14 +8423,10 @@
         "fakty": [
           [
             "W aktach",
-            "Gędzieronka (?) (1819), Grądzińska (?) (1820), Godzien (?) (1822), z Gaudzianów (?) (1824), z Sikorskich (1826), z Orłowskich (1827), z Gąsiorowskich (1829, 1832, 1835, 1836), z Gąsiorów (?) (1833), z Gąsiorowskich alias Orłowskich (1845)"
-          ],
-          [
-            "W indeksie z 1859",
-            "Marianna Gąsiorowska (Geneteka)"
+            "Gędzieronka (?) (1819), Grądzińska (?) (1820), Godzien (?) (1822), z Gaudzianów (?) (1824), z Sikorskich (1826), z Orłowskich (1827), z Gąsiorowskich (1829, 1832, 1835, 1836), z Gąsiorów (?) (1833), z Gąsiorowskich alias Orłowskich (1845), Gąsiorowska (1859)"
           ]
         ],
-        "uwaga": "Dane według aktów dzieci z lat 1819–1845; rok urodzenia obliczony z wieku (w aktach wychodzi od 1790 do 1795)."
+        "uwaga": "Dane według aktów dzieci z lat 1819–1859; rok urodzenia obliczony z wieku (w aktach wychodzi od 1790 do 1795)."
       },
       "lista_dzieci": [
         {
@@ -8430,8 +8434,8 @@
           "opis": "ur. ok. 1814, Trząs; ślub w 1832 w Kaszewicach z Samuelem Hypsierem"
         },
         {
-          "imie": "Bogusław",
-          "opis": "ur. ok. 1816, Trząs; ślub w 1836 w Kaszewicach z Ewą Langa"
+          "imie": "Bogusław (Bogumił)",
+          "opis": "ur. ok. 1815–1816, Trząs; ślub w 1836 w Kaszewicach z Ewą Langa; drugi ślub w 1859 w Bełchatowie z wdową Anną Karoliną Laisław (?); Bogumił z 1859 to najpewniej ta sama osoba (?)"
         },
         {
           "imie": "Jan Karol",
@@ -8465,10 +8469,6 @@
         {
           "imie": "Jan Michał",
           "opis": "ur. 15 września 1835, Trząs; najpewniej Michał, brat Jana (?), akta jego dzieci na stronie Jana"
-        },
-        {
-          "imie": "Bogumił",
-          "opis": "ślub w 1859 w Bełchatowie z Anną Karoliną Łacisław (Geneteka: akt 23/1859, rodzice Jan i Marianna Gąsiorowska)"
         }
       ],
       "tresc": [
@@ -8632,7 +8632,7 @@
         },
         {
           "tytul": "Śluby dzieci",
-          "lata": "1832–1845",
+          "lata": "1832–1859",
           "historie": [
             {
               "tytul": "Ślub Anny Rozyny z Samuelem Hypsierem",
@@ -8707,6 +8707,25 @@
                 },
                 {
                   "akt": "jan-wilhelm-schliefke-slub-1845"
+                }
+              ]
+            },
+            {
+              "tytul": "Ślub Bogumiła z Anną Karoliną Laisław (?)",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/bogumil-schliefke-akt-slubu-1859.jpg",
+                    "podpis": "Akt nr 23 z 1859 roku, w języku polskim",
+                    "zrodlo": "Księgi parafii ewangelickiej w Bełchatowie, akt nr 23/1859",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "20 lipca 1859 roku w Bełchatowie Bogumił Schliefke, gospodarz w Deutschlandzie, wdowiec, lat 44, syn Jana i Maryanny Gąsiorowskiej, poślubił Annę Karolinę Laisław (?) z d. Robert, lat 33, wdowę po Józefie, zmarłym 29 czerwca 1857 roku. To najpewniej ten sam syn, który w 1836 roku jako Bogusław poślubił Ewę Langa (?)."
+                },
+                {
+                  "akt": "bogumil-schliefke-slub-1859"
                 }
               ]
             }
