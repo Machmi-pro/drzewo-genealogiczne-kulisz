@@ -10773,7 +10773,45 @@
           "opis": "ur. 1803 w Georgenburgu, zm. 3 sierpnia 1854 w Poraju"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Przypuszczalne pochodzenie (?)",
+          "lata": "1772",
+          "historie": [
+            {
+              "tytul": "Kolonia Georgenwerk pod Opolem",
+              "elementy": [
+                {
+                  "akapit": "To przypuszczenie, nie potwierdza go żadna metryka. Georgenburg w obwodzie opolskim, gdzie w 1803 roku urodził się syn Konrada, to najpewniej kolonia Georgenwerk (?), założona w 1772 roku."
+                },
+                {
+                  "akapit": "Lista osadników z 21 maja 1772 roku wymienia w gospodarstwie nr 1 Elisabeth Rau (Eliesabeth Rauin), lat 50, z trzema synami w wieku 20, 18 i 15 lat, ze wsi Ober-Schmitten w Górnej Hesji, wyznania ewangelickiego. Zestawienie osadników podaje przy gospodarstwie nr 1 Conrada Raua."
+                },
+                {
+                  "akapit": "W gospodarstwie nr 11 był młynarz Johann Georg Lang, lat 35, z Ruppertsburga, z żoną lat 28, synami lat 10 i 2 oraz córką lat 4."
+                },
+                {
+                  "akapit": "Konrad, mąż Elżbiety z d. Lange, mógł być synem lub wnukiem Elisabeth Rau, a Elżbieta córką lub wnuczką Johanna Georga Langa (?)."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Schuchs Siedlerlisten, Georgenwerck, 21 maja 1772 (s. 8)",
+                    "url": "https://he-ge-jo.de/name/poppe/Schuchs_Siedlerlisten.pdf"
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Kolonisten des Rentamtes Kupp, Georgenwerk (s. 13)",
+                    "url": "https://carlsruhe.net/wp-content/uploads/2026/11/Kolonisten-des-Rentamtes-Kupp.pdf#page=13"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "jan-i-anna-schulz",
