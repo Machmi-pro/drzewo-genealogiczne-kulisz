@@ -1129,6 +1129,19 @@
         "Xiądz Paweł Hedecki (?) Proboszcz Rozpierski sprawuiący obowiązki Urzędnika Stanu Cywilnego.",
         "Wyznania Luterskiego."
       ]
+    },
+    "konrad-rau-zeznanie-1827": {
+      "jezyk": "polski",
+      "oryginal": [
+        "Do No 2.",
+        "Działo się w Świerczyńsku dnia dwudziestego trzeciego miesiąca Stycznia tysiąc ośmset dwudziestego siódmego roku.",
+        "Woyt Gminy Świerczyńsko.",
+        "Przed niżey podpisanym Woytem Gminy stawiła się Katarzyna Rau Panna we wsi Truszczanku tuteyszey Gminie zamieszkała wraz z Bratem swoim Krystyanem Rau tamże zamieszkałem i żądała spisania Aktu zeyścia Konrada Rau Oyca swego przed lat dziewięciu w Truszczanku zmarłego, którego sepultura w Aktach Stanu Cywilnego Parafii Rozpierskiey nieznaydzie się wcale. Woyt Gminy do żądania takowego przychyliwszy się przystąpił do wysłuchania świadków, to iest: Michała Kordzińskiego Gospodarza tu w Świerczyńsku zamieszkałego lat trzydzieści sześć liczącego, tudzież Woyciecha Rapke Gospodarza w Truszczanku zamieszkałego lat dwadzieścia ośm liczącego, którzy zeznali pod przysięgą:",
+        "„Że Konrad Rau okuppnik z wsi Truszczanka umarł istotnie w Truszczanku w roku tysiąc ośmset ośmnastym w miesiącu Lutym, lecz że dziś podaiące dzieci, podówczas będąc małoletniemi niewiedzieli czy maią meldować i komu śmierć oyca swego, przeto akt ten zeyścia niebył zapisany do Xiąg Cywilnych Parafii Rozpierskiey.”",
+        "Zeznanie takowe akt zeyścia Konrada Rau stanowić maiące, po odczytaniu świadkom przez nich podpisanem zostało.",
+        "Michał Kordziński iako nieumieiący pisać kładzie znak Krzyża świętego XXX. Woyciech Rapka XXX.",
+        "Za rzetelność powyższego zeznania świadcze. (podpis wójta)"
+      ]
     }
   },
   "pary": [
@@ -10782,8 +10795,11 @@
             "Truszczanek"
           ]
         ],
-        "uwaga": "Dane według aktu zgonu żony z 1810 roku i zeznania świadków do ślubu syna z 1832 roku; rok urodzenia obliczony z wieku. W 1832 roku już nie żył.",
-        "ur": "ok. 1751"
+        "uwaga": "Dane według aktu zgonu żony (1810), zeznania o śmierci z 1827 roku i zeznania świadków do ślubu syna (1832); rok urodzenia obliczony z wieku.",
+        "ur": "ok. 1751",
+        "zm": "1818",
+        "zm_data": "luty 1818",
+        "zm_miejsce": "Truszczanek"
       },
       "ona": {
         "imie": "Elżbieta",
@@ -10817,6 +10833,14 @@
           "imie": "Konrad",
           "strona": "konrad-i-maria",
           "opis": "ur. 1803 w Georgenburgu, zm. 3 sierpnia 1854 w Poraju"
+        },
+        {
+          "imie": "Katarzyna",
+          "opis": "w 1818 niepełnoletnia; w 1827 panna w Truszczanku"
+        },
+        {
+          "imie": "Krystian",
+          "opis": "w 1818 niepełnoletni; w 1827 mieszkał w Truszczanku"
         }
       ],
       "tresc": [
@@ -10878,6 +10902,31 @@
                 },
                 {
                   "akt": "elzbieta-rau-zgon-1810"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Śmierć Konrada",
+          "lata": "1818",
+          "historie": [
+            {
+              "tytul": "Zeznanie o śmierci Konrada z 1827 roku",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/konrad-rau-zeznanie-o-zgonie-1827.jpg",
+                    "podpis": "Zeznanie z 23 stycznia 1827, aneks do aktu nr 2, w języku polskim",
+                    "zrodlo": "Zeznanie przed wójtem gminy Świerczyńsk, 1827",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "23 stycznia 1827 roku Katarzyna Rau i jej brat Krystian z Truszczanka poprosili wójta o spisanie aktu zgonu ojca, którego nie było w księgach parafii w Rozprzy. Dwaj świadkowie, Michał Kordziński i Wojciech Rapke, zeznali pod przysięgą, że Konrad Rau, okupnik, zmarł w Truszczanku w lutym 1818 roku. Dzieci były wtedy niepełnoletnie i nie wiedziały, komu śmierć zgłosić."
+                },
+                {
+                  "akt": "konrad-rau-zeznanie-1827"
                 }
               ]
             }
